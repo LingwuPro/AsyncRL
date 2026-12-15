@@ -1,0 +1,2 @@
+PASS raw BF16/mask/token identity, future, stale, out-of-order, invalid and cross-episode rejection, outage fallback
+PASS 100 observation publications and empty reads while S2 is paused; this is an IPC test only

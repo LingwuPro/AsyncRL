@@ -1,0 +1,89 @@
+{
+  "seed": 0,
+  "dim": "Generalization",
+  "base": "push_T",
+  "task": "push_T_random",
+  "episodes": 25,
+  "key": "s0_push_T_random",
+  "n": 25,
+  "video_bytes": 115182005,
+  "sha256": "670228d5a2619a793ee0c27fdd5447a150aa9dffbd101f0145d7329721fef316",
+  "layout_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "trials": [
+    {
+      "gpu": 3,
+      "log_sha256": "41429159b146bd98e4b6c0d1e0aa26bd07fad448eec8cd2173ea2d51a8742780",
+      "simulator_diagnostics": {
+        "plugins": {
+          "rtx.neuraylib.plugin": 2,
+          "omni.usd": 1,
+          "omni.hydra": 2
+        },
+        "physics": 0,
+        "xform": 0,
+        "particle": 0
+      },
+      "property_window_warnings": 0,
+      "usage": {
+        "committed_chunks": 60,
+        "batch_steps": 3000,
+        "actions": 14466,
+        "lane_replans": 290,
+        "empty_replans": 290,
+        "empty_baseline": 290,
+        "episodes_attempted": 25,
+        "episodes_conditioned": 0,
+        "latency_s": {
+          "n": 60,
+          "p50": 0.7295080518815666,
+          "p95": 0.7687844927422702,
+          "mean": 0.726562422242326
+        },
+        "age_wall_s": null,
+        "age_sim_s": null,
+        "prefix_tokens": null,
+        "first_snapshot_s": null,
+        "prefill_s": null,
+        "active_batch_hz": 2.9465431025546147,
+        "active_wall": 1018.1422418016009
+      }
+    }
+  ],
+  "method": "pi05_A_60k",
+  "checkpoint": "base",
+  "verified": 1797251618.9834516,
+  "pear_strata": {
+    "task_outside_recipe": {
+      "n": 25,
+      "successes": 0,
+      "sr_pct": 0,
+      "score": 0.0
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "pi05": {
+    "selected_repo": "Myungkyu/pi0_5_jax_robodojo_vanilla_b128_60k",
+    "revision": "6ed774815dc7effaea8deb73db06302a22d16620",
+    "step": 59999,
+    "train_config": "pi05_base_aloha_full_sim_arx-x5_seed_0",
+    "norm_asset_id": "arx_x5_sim"
+  },
+  "pear": {
+    "pear_repo": "mit-han-lab/Qwen3.8-27B-PEAR",
+    "pear_revision": "65176e435e5fa80a059ebfafaf8215e6ad00a83e",
+    "generation_temperature": 1.0,
+    "generation_top_p": 0.95,
+    "reasoning_effort": "xhigh",
+    "pear_code_revision": "b8dbee647068c3e5bfec389e7236d0b29174e6ef",
+    "max_reasoning_tokens": 256000
+  },
+  "pear_files_sha256": {
+    ".gitattributes": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+    "LICENSE": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+    "chat_template.jinja": "c3cf9e34abf4f9e36c2d72165aa9c132d3e2a725b6c2586aaa3a8af9d7a81041",
+    "config.json": "1800260965c8239502dd9cc52258f92c362d204a39897d8ecf6a1c109c273f8f",
+    "generation_config.json": "9637f94792e17e82fd83297585089af02f5954039e9fcaf22ab96ad6f5a2b784",
+    "model-00001-of-00002.safetensors.verified.json": "aa03b1f879c151af539065107690452d2514d137b24ec39020529ac8d787a1b6",
+    "model-00002-of-00002.safetensors.verified.json": "fbca7dbf4cf11ef4a578a340002bd44f2069225bb4742857ef2f19e6624c2ce9",
+    "model.safetensors.index.json": "62682c0c1e09bf9ea6ed287dd076b2641b1105b27f1224e4cb08b6b89870a10b",
+    "processor_config.json": "d89ef49ce9cd37fbf510158e13c1ef063d9286411c1ec9049932dbe0487143b1",
+    "tokenizer.json": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+    "tokenizer_config.json": "792fa3f0cb88b111e54ef3134c873531008c4df471d108da17903426e308aa7b",
+    "model-00002-of-00002.safetensors": "4f0a55d9f3069ad67cfa60bc3058cf917fddbdf42be5911547b4073b02ac28bb",
+    "model-00001-of-00002.safetensors": "d9a150d119cf966ef8b797fa96fd911c88128c2a5b735a6592a941adda1aa790"
+  },
+  "pi05_files_sha256": {
+    "README.md": "f2145ab2577ea0b7892f62798aa584a54fcbb4174be6ebf774962b544cf85a60",
+    "assets/arx_x5_sim/norm_stats.json": "43e6596fb6b4e773261d9def14bfcbcd4c918b98650484d7487be23bfec10643",
+    "params/_METADATA": "f7b1dbf26ce9466c9d444c3a7f60dfe21767b3abc3380a455e841972eae4f274",
+    "params/_sharding": "77b1fa6b2c8d2a16a94d19eb268bed916c6913565421fdf6312453ac6c4fc621",
+    "params/array_metadatas/process_0": "2b650291cb689bb0504470bf03a071c40ae96e203667b89cead0c6adb2d6288f",
+    "params/d/300330bf5083a7db40a0280839755d8a": "38dd4905ace05d996b67a5489f0e37de2ed2db575881d01bac9c49f9ed061a45",
+    "params/manifest.ocdbt": "746dbb6524a42cc1db18d187d8992349f0df61cd61c2ef077def4167c3a61412",
+    "params/ocdbt.process_0/d/087351f55c2517aff7e69ad7673b26c0": "1e99d5876e6b8db2e12c43c8079f6b98cffac2c26bbd84e59cc505e983d146d2",
+    "params/ocdbt.process_0/d/28aff4c00dbc8cad636632be6cc5a9dc": "f6eb9ba281c5c2cff64b480266bc762108566934d67785b86b9ae46c4277dab0",
+    "params/ocdbt.process_0/d/476bf8e8f83e9eeb602b75d8b395d483": "714495422576aeba5351324ccda893fcba35112c113f8ded9c9af38099a68b9b",
+    "params/ocdbt.process_0/d/7e85ff1d79623aeb8fd027dfd6ce7626": "50b8906e9cc8d2fff4cb39a95657c0386280b6dad14e836ef7e78b266690570e",
+    "params/ocdbt.process_0/d/8c621cfe9780b205e560a9624ddb7d2c": "0378c30f9fb1ba70612d62d795c93d76f02248762f26e2c2b90806771bb35ee9",
+    "params/ocdbt.process_0/d/ad2537e7c76ab59762f01280c9318bc4": "64a890055c92d3a0b8c4da2464118760a583679f7df09f83094ccf659f14e83c",
+    "params/ocdbt.process_0/d/c5f0aa471c0060d3b68a674ccd498723": "8df41aa5bcf7d6129d8a3df5582a06c7be846cfb3390b04e0de481db2005e274",
+    "params/ocdbt.process_0/d/d0cb90e77669893684c308dd6a5d4a2f": "4f8d014c5387121b96a0415ef26c82fe81385c51fdbd7f5e2c49fa60c1a1c89e",
+    "params/ocdbt.process_0/d/ed7699f2484e53180229e1719997dfdb": "ea94c961fb52093f3e256261ae8174c6e8a22da79ad1287eeea1c6932ecd4aa5",
+    "params/ocdbt.process_0/d/ef6b15ea7a9e46d6681c0582f1de1485": "55d633c1b83ad272eee370695442a31095c099d13c6db932f816909ec961f63d",
+    "params/ocdbt.process_0/manifest.ocdbt": "680a9444b3de012664246b0007399e9bc60d9ffd3c5b12c773b5277ad03941ce",
+    "openpi.json": "11acf7def0ab25951c35ad06773f07269cca9eaf099b337f64648832d489ad4d"
+  },
+  "tokenizer": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6"
+}

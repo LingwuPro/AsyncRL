@@ -1,0 +1,34 @@
+{
+  "step": 30000,
+  "sha256": "dd1eb6d184bcb2afeb9245884577f85dce48879b90a74338320671972963fc47",
+  "recipe": {
+    "method": "D",
+    "seed": 0,
+    "base": "pi05jax_robodojo_59999",
+    "optimizer_steps": 30000,
+    "schedule_sha256": "d72646cd03033972f68595f88ceea8b4e9de093960110f25bb1d5fcfb4b5ead7",
+    "pi05_sha_manifest": "53ba0a2e6e0169cd6ab3f386f052000b4cd85bf10454914df424e5d828aa005c",
+    "global_batch": 256,
+    "microbatch": 8,
+    "trainable": 3160576,
+    "frozen_s1": 3353433872,
+    "horizon": 50,
+    "data_hash": "fd48d551d89838c21da3c11ce6f5f475fbbcd86401d8b9458c2c342c77fa715a",
+    "replicas": 4,
+    "hardware": [
+      "NVIDIA RTX 6000D",
+      "NVIDIA RTX 6000D",
+      "NVIDIA RTX 6000D",
+      "NVIDIA RTX 6000D"
+    ],
+    "xla": "--xla_gpu_force_compilation_parallelism=4 --xla_gpu_enable_triton_gemm=false",
+    "fixed_images": "pretrained_eval_preprocess",
+    "adapter": "only",
+    "ema_decay": 0.999,
+    "microbatches_per_device": 8,
+    "selection_sha256": "03bbed03fcf96b22c096e0fd179f2ebc2b997f3e7c56d1179b88bcb553f9ef93",
+    "timing_trajectories": 6,
+    "train_demos": 355,
+    "val_demos": 35
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "seed": 0,
+  "dim": "Generalization",
+  "base": "make_toast",
+  "task": "make_toast_random",
+  "episodes": 25,
+  "key": "s0_make_toast_random",
+  "n": 25,
+  "video_bytes": 275702665,
+  "sha256": "f509d1de7635b109a46fbbafa03f943746f0ab68b692f9b822e0bed694a3bf71",
+  "layout_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "trials": [
+    {
+      "gpu": 3,
+      "log_sha256": "79584a19d0504a274c68db24afafb14259e9bb64c9308cc8dc261c8c6370f2d2",
+      "simulator_diagnostics": {
+        "plugins": {},
+        "physics": 0,
+        "xform": 0,
+        "particle": 0
+      },
+      "property_window_warnings": 19,
+      "usage": {
+        "committed_chunks": 140,
+        "batch_steps": 7000,
+        "actions": 35000,
+        "lane_replans": 700,
+        "empty_replans": 700,
+        "empty_baseline": 700,
+        "episodes_attempted": 25,
+        "episodes_conditioned": 0,
+        "latency_s": {
+          "n": 140,
+          "p50": 0.8905567221809179,
+          "p95": 0.9628714794758705,
+          "mean": 0.8885272950765544
+        },
+        "age_wall_s": null,
+        "age_sim_s": null,
+        "prefix_tokens": null,
+        "first_snapshot_s": null,
+        "prefill_s": null,
+        "active_batch_hz": 2.014281085755793,
+        "active_wall": 3475.1852904250845
+      }
+    }
+  ],
+  "method": "pi05_A_60k",
+  "checkpoint": "base",
+  "verified": 1797259031.9141173,
+  "pear_strata": {
+    "task_outside_recipe": {
+      "n": 25,
+      "successes": 0,
+      "sr_pct": 0,
+      "score": 1.0
+    }
+  }
+}

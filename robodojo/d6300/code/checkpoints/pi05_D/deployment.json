@@ -1,0 +1,21 @@
+{
+  "method": "D",
+  "step": 1000,
+  "training_steps": 30000,
+  "ema_file": "ema_001000.npz",
+  "sha256": "36113a2e44c74c248cbfad7c1a60844d38c4f7071bc066fc0e0359eaf2e25137",
+  "validation": {
+    "event": "validation",
+    "step": 1000,
+    "n_conditioned": 2469,
+    "trace_count": 6,
+    "empty_mse": 0.002574012993124633,
+    "conditioned_mse": 0.00255564626482828,
+    "velocity_change_rms": 0.00673027851778046,
+    "condition_rms": 0.011706796000281515
+  },
+  "rule_sha256": "03bbed03fcf96b22c096e0fd179f2ebc2b997f3e7c56d1179b88bcb553f9ef93",
+  "validation_sha256": "77cd4487fbcd2487dab2df463ba8a8eb65030a22f71d06eca9eef8cd4dd252d8",
+  "completion_sha256": "1bb0568495884afaa7bff8cf2257b4db5355f6f6ec978aab41fd1cbab8e68906",
+  "data_hash": "fd48d551d89838c21da3c11ce6f5f475fbbcd86401d8b9458c2c342c77fa715a"
+}

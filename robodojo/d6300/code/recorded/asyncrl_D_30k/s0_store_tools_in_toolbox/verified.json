@@ -1,0 +1,141 @@
+{
+  "seed": 0,
+  "dim": "Open",
+  "base": "store_tools_in_toolbox",
+  "task": "store_tools_in_toolbox",
+  "episodes": 50,
+  "key": "s0_store_tools_in_toolbox",
+  "n": 50,
+  "video_bytes": 474842607,
+  "sha256": "7a2d317fe33e9423f5ac1bad25fb197b3fb0a09afa51be9ea0c620eb8f325445",
+  "layout_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "trials": [
+    {
+      "gpu": 7,
+      "log_sha256": "9af745e21a88ea1db6951f2b0309248f1ec1e3d38eec1baaba60714fa17c392e",
+      "simulator_diagnostics": {
+        "plugins": {},
+        "physics": 0,
+        "xform": 0,
+        "particle": 0
+      },
+      "property_window_warnings": 0,
+      "usage": {
+        "publications": 7077,
+        "natural": 9,
+        "committed_chunks": 90,
+        "batch_steps": 4500,
+        "actions": 45000,
+        "lane_replans": 900,
+        "empty_replans": 50,
+        "empty_no_snapshot": 50,
+        "conditioned_replans": 850,
+        "prefix_replans": 848,
+        "prefix_conditioned_actions": 42400,
+        "confirmed_before_finish_actions": 41605,
+        "episodes_attempted": 50,
+        "episodes_conditioned": 50,
+        "latency_s": {
+          "n": 90,
+          "p50": 0.8827455437276512,
+          "p95": 1.3174829521914944,
+          "mean": 0.9123997415208982
+        },
+        "age_wall_s": {
+          "n": 850,
+          "p50": 234.77355557051487,
+          "p95": 476.82480292369144,
+          "mean": 246.77066317794296
+        },
+        "age_sim_s": {
+          "n": 850,
+          "p50": 16.0,
+          "p95": 32.0,
+          "mean": 16.771623364827214
+        },
+        "prefix_tokens": {
+          "n": 850,
+          "p50": 1232.0,
+          "p95": 2240.0,
+          "mean": 1196.6576470588236
+        },
+        "first_snapshot_s": {
+          "n": 59,
+          "p50": 9.467857859097421,
+          "p95": 10.131475316593423,
+          "mean": 9.097288149480029
+        },
+        "prefill_s": {
+          "n": 14,
+          "p50": 0.8138005628716201,
+          "p95": 8.103942088107578,
+          "mean": 3.3919554913216934
+        },
+        "active_batch_hz": 1.6960037275467787,
+        "active_wall": 2653.296055256389
+      }
+    }
+  ],
+  "method": "asyncrl_D_30k",
+  "checkpoint": "36113a2e44c74c248cbfad7c1a60844d38c4f7071bc066fc0e0359eaf2e25137",
+  "verified": 1797305053.6583343,
+  "pear_strata": {
+    "task_outside_recipe": {
+      "n": 50,
+      "successes": 0,
+      "sr_pct": 0,
+      "score": 0.0
+    }
+  }
+}

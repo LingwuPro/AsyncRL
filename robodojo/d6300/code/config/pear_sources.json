@@ -1,0 +1,37 @@
+{
+  "revision": "b8dbee647068c3e5bfec389e7236d0b29174e6ef",
+  "files": {
+    "pear/controller.py": {
+      "source": "pear/envs/robodojo/controller.py",
+      "sha256": "b9d30e4ccb31bfd986bb837cb1b4dec40899b8b0b65d05247f7068fab49ed763"
+    },
+    "pear/env.py": {
+      "source": "pear/envs/robodojo/env.py",
+      "sha256": "a24481ed35b89dbf869b917927662eca0857bff82321dfd2232e7bfd7367ca85"
+    },
+    "pear/environment_prompt.md": {
+      "source": "pear/envs/robodojo/environment_prompt.md",
+      "sha256": "2eb7a623d1110af7401bd82fbf5b8f457ef74d7d2230afab85b45111b10ceae5"
+    },
+    "pear/system_prompt.md": {
+      "source": "pear/envs/system_prompt.md",
+      "sha256": "de3e97a8829d4027c8f8e362b66292ee9c5183e5a1bcedc71f3bd713f1fbb1e3"
+    },
+    "exposure/pear_stage3_README.md": {
+      "source": "examples/models/qwen3_8_27b_pear/train/README.md",
+      "sha256": "14ccef027334fd5f80b93b378a82a8e57e04b994fb15120bd53d3b3efbd234fa"
+    },
+    "exposure/pear_stage3_run_stage3.sh": {
+      "source": "examples/models/qwen3_8_27b_pear/train/run_stage3.sh",
+      "sha256": "36b3f0204702c2bfed525fc1dbeabb1f07ed3a260316efcc87598b8ddb213c96"
+    },
+    "exposure/pear_env.py.txt": {
+      "source": "pear/envs/robodojo/env.py",
+      "sha256": "a24481ed35b89dbf869b917927662eca0857bff82321dfd2232e7bfd7367ca85"
+    },
+    "exposure/pickup_align_all.json": {
+      "source": "pear/envs/robodojo/configs/pickup_align_all.json",
+      "sha256": "efe64048b87977313e4792a30e74c4e1244fb80e00c4d08b3062f3a34db87ce4"
+    }
+  }
+}

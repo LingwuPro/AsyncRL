@@ -1,0 +1,118 @@
+{
+  "seed": 0,
+  "dim": "Generalization",
+  "base": "pour_liquid_into_cup",
+  "task": "pour_liquid_into_cup_random",
+  "episodes": 25,
+  "key": "s0_pour_liquid_into_cup_random",
+  "n": 25,
+  "video_bytes": 72416070,
+  "sha256": "db21ae042d175809bff4dcb5c12973e43f02b44b02cf68bd7770104ab32b8da8",
+  "layout_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "trials": [
+    {
+      "gpu": 3,
+      "log_sha256": "80909564dd7862100e844dffaecb00ab615c6d8c00668da149b6f8840d3edfc5",
+      "simulator_diagnostics": {
+        "plugins": {
+          "omni.physicsschema.plugin": 25,
+          "omni.physx.plugin": 12
+        },
+        "physics": 37,
+        "xform": 25,
+        "particle": 12
+      },
+      "property_window_warnings": 0,
+      "usage": {
+        "publications": 2152,
+        "committed_chunks": 40,
+        "batch_steps": 2000,
+        "actions": 9818,
+        "lane_replans": 197,
+        "empty_replans": 25,
+        "empty_no_snapshot": 25,
+        "conditioned_replans": 172,
+        "prefix_replans": 172,
+        "prefix_conditioned_actions": 8568,
+        "confirmed_before_finish_actions": 8447,
+        "episodes_attempted": 25,
+        "episodes_conditioned": 25,
+        "latency_s": {
+          "n": 40,
+          "p50": 0.9574509074445814,
+          "p95": 1.1707031892146913,
+          "mean": 0.9627264166600071
+        },
+        "age_wall_s": {
+          "n": 172,
+          "p50": 116.63380030589178,
+          "p95": 207.70319072364364,
+          "mean": 111.7649886460195
+        },
+        "age_sim_s": {
+          "n": 172,
+          "p50": 8.0,
+          "p95": 14.0,
+          "mean": 7.906511647063632
+        },
+        "prefix_tokens": {
+          "n": 172,
+          "p50": 640.0,
+          "p95": 1264.0,
+          "mean": 660.6511627906976
+        },
+        "first_snapshot_s": {
+          "n": 25,
+          "p50": 5.173030108213425,
+          "p95": 5.970043073873967,
+          "mean": 5.334936866220087
+        },
+        "prefill_s": {
+          "n": 5,
+          "p50": 3.9904456338845193,
+          "p95": 3.9992225443944336,
+          "mean": 3.9877615638077257
+        },
+        "active_batch_hz": 1.7663819606597302,
+        "active_wall": 1132.2579399831593
+      }
+    }
+  ],
+  "method": "asyncrl_D_30k",
+  "checkpoint": "36113a2e44c74c248cbfad7c1a60844d38c4f7071bc066fc0e0359eaf2e25137",
+  "verified": 1797305041.2415037,
+  "pear_strata": {
+    "task_outside_recipe": {
+      "n": 25,
+      "successes": 1,
+      "sr_pct": 4.0,
+      "score": 4.0
+    }
+  }
+}

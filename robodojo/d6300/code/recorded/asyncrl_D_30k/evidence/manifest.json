@@ -1,0 +1,817 @@
+{
+  "mode": "D",
+  "groups": {
+    "s0_stack_bowls": {
+      "sha256": "fc4a45d65179a57349d0fb60439585705ebe5c93342e442489cbfa952ebb9ef5",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_stack_bowls_random": {
+      "sha256": "2cb33bae0db0ffa6e8a959a587fc19c707fadd1ce76254f264b41a61cb22a4f4",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_push_T": {
+      "sha256": "63f6f5897468e6f27a8d97d481082f332fed24e4e91482e2209a324c81b5705c",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_push_T_random": {
+      "sha256": "cbc48280d358248ac0bdd9427e8134f06f973cf631b70e71a284fbe310cd6c11",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_pack_objects_into_box": {
+      "sha256": "8925ca7d8497e507cf1be9e55bddd98733a86833d95748b59b5b5ccc6b8ba2f9",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_pack_objects_into_box_random": {
+      "sha256": "c1157c4046f2433c34f0a8f66bbf6667f757be4c7f020dc93b65ac74a37b0488",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_fold_clothes": {
+      "sha256": "f173d603a461f3eba51ac730156909d6ce49bae8002d567e55778d70928bb1b4",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_fold_clothes_random": {
+      "sha256": "11b22ff75e1e8d59a3a5f77665a6b5c2e9a9c146708c819a1feeb0b0382b5e5d",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_hang_mugs": {
+      "sha256": "7941991fdb914faf07f4e54ad8f041f372a71f8d3412b102dbe504bdaeff0360",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_hang_mugs_random": {
+      "sha256": "913afc25151d06857f4de91bd0a28319b3bcf8275ee7dbc6c26102983ae9d287",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_sweep_blocks": {
+      "sha256": "c3296ae5821504b0c6be6299d21235b80d107ee6bec4d9db2aebf4eae6546117",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_sweep_blocks_random": {
+      "sha256": "cce02a7567926cf2c2a5dfd87698b9363ea62b6b7691301c46dfb25fbee2381c",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_pour_liquid_into_cup": {
+      "sha256": "d38e37b04e5d64203f6d1ab6496ec48f539ea4952b5da75feb9ceab8c5f94d67",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_pour_liquid_into_cup_random": {
+      "sha256": "f1ae326f900133c1f4104fa0e54b8d64b4588c39b3bd14d48e9b11680231a66b",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_make_toast": {
+      "sha256": "f8257c3b23343ba0137b8b58fcf8b9f9e2e40d951f21127fdc775b46ef293cb6",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_make_toast_random": {
+      "sha256": "5f71679f65186de2977770db1cda99581770c104e81f87f0ad6da8b6f9d1e00a",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_arrange_largest_number": {
+      "sha256": "08f37b6e22d4bb7394108bcc5af8557a36a0484111cdddb27c172711d7274627",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_arrange_largest_number_random": {
+      "sha256": "5eedbd8d91fd479316d9ffa7fd2fcaf3c4e149b609e074d1919e9092d1061b1f",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_sort_nesting_dolls_by_size": {
+      "sha256": "cefb73df5d7fbcf2047daaaa9493ce9feabc34591a0ffea5ecd6dc83c0671776",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_sort_nesting_dolls_by_size_random": {
+      "sha256": "16a62c8aa25fa3abd5b70e881c97ec55109545a29c0d7d945dd36f04ad2a2450",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_store_laptop_and_headphones": {
+      "sha256": "cd76a91a3b4aee6ba997ee8238d759fc5f3f74c9bd17f867908c6a421aecf936",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_store_laptop_and_headphones_random": {
+      "sha256": "9e6df5f7bcf3304bd1c097c11717904ea527fa4e52d5ca370d725d2eb5c99124",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_stack_blocks": {
+      "sha256": "1b5ac3fb31d6c8ac2f28f822775539d38e08661c8cd2d70006b3df79e45f53a9",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_stack_blocks_random": {
+      "sha256": "a344e1fd902dc22ed51aea623b568e7229f13117b82f171130172535de0d5145",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_fasten_screws": {
+      "sha256": "55d43b637353dcaf26f6fc2458ceaf04309b22d5fd41aba408ec131f4f6e209d",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_plug_in_charger": {
+      "sha256": "8c1b5707c98b5747cd02eee56d16f10ccc268da92757e030b167e5909b2c05c1",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_insert_tubes": {
+      "sha256": "6fc5599dd5b9fe4471aca1e0eb18299eff4cf930877c7136c457e4dc177c72bb",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_pour_balls_into_vase": {
+      "sha256": "255a5475060ab17696a035b173037483f5fa431726bd4f49d289b795b7a25d7d",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_play_Xylophone": {
+      "sha256": "377145a08bc6d695e7b8acbc8a200b07025c0e11688ede53fdf02a267d8492eb",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_deposit_coin": {
+      "sha256": "9e612805161e83a12a8d5c3d693f0a497236b4229e30f01711d86c896f393c04",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_insert_key": {
+      "sha256": "1d2aa26d9d4c4febea9675940407c60755ebd3205576cbc75265062d370e181e",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_build_tower": {
+      "sha256": "96f1cadb611986d0004d5ab231a0e07615580d7150191d7bef553b0c35277773",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_put_bottles_into_dustbin": {
+      "sha256": "68291db14d48490bc0ddab815ad974dcbc7f38fdaefe38d40e7e9af6e2587e12",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_fill_pen_holder": {
+      "sha256": "b573bb0e0560fcb0af67d17f70cdbe05253b213eded22733e48718ecac90f79f",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_classify_objects": {
+      "sha256": "235876317c5c1c115fd1d7a80c2c13842e3002f72ae8350af63da81e0e3e3dbe",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_play_tic_tac_toe": {
+      "sha256": "412f3212d45473dace91b22b277864ba3840d746116675fe9baeea2fb5bd99cc",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_fill_egg_holder": {
+      "sha256": "7fa220fd7f91ffff4fe950aa8c619d246486192dbb93f4c788cafdef728c1114",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_organize_table": {
+      "sha256": "bc45fe07984abc2d038c2456ee44791f9b60ce50575cb2057846f6b54d51bef6",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_make_kong": {
+      "sha256": "3dfb7ffbbe7595126957929df355f3b36c291b56710ca30ca20408f7aca9ef70",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_play_stacking_toy": {
+      "sha256": "e0549bec93374656f3fc97518ed30055eb5dd96abd4b872e5a04626fe8f42c4b",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_cover_blocks": {
+      "sha256": "90234a0d32b7e4bb2981a65f8b16d0a5849d4c214322b75eb410af419cbcd499",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_match_and_pick_from_conveyor": {
+      "sha256": "fee2a17735df60db06d85c91cc907773b94bfb3a9573620648a0f6c9df392c4f",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_swap_blocks": {
+      "sha256": "10469fa518e71412c5cfddd6995c3c0fe370dd7468bfd153186053851c3b3094",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_swap_T": {
+      "sha256": "10e5dd7db0e36039434f42955315855629aeb162f219326abe03a1ae91640792",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_press_by_number": {
+      "sha256": "6f7ffe643406285c7e806cbe59083a382355f1bbce86bc692d9a8eaf2435c551",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_imitate_sorting_sequence": {
+      "sha256": "693723fade8cdc6abf51d2e2df2cc12b2013f33c0374192750974815446fdff2",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_align_blocks": {
+      "sha256": "7b9b3baa48add0e0235c21d52530d22f9bc999fbcfa9deb4d2ad4acfe4cda5ee",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_general_pickup": {
+      "sha256": "d78508f90670b787ccdf403100059b9390cf30358047cbcb9d1e1743994d35d7",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_stack_blocks_by_language": {
+      "sha256": "3cde18cd47625ec1991c245ea29167425df4209c8228d6a22d716354b365c878",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_solve_equation": {
+      "sha256": "6ec60498dc7ebefdeab45868d8da1773469e3998f5f771179395cb4e4a855146",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_classify_objects_by_language": {
+      "sha256": "1fc0aedda6a4521ce90aa540a789214e0537b3cecbf18fb4414be6084e9d5b1e",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_pick_from_conveyor_by_image": {
+      "sha256": "ba0e3dccb992854ed854c4bec0c9228e0bf953c3e3c613f0e15343cd06db72e8",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_store_tools_in_toolbox": {
+      "sha256": "8cfacc78848e2142d38c7e6ed5870b4df417f7c894416bb221ed312b7a07eab7",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_pour_by_language": {
+      "sha256": "bbe89b5a1cc45012602da9ab03805b8c9b00623430908a3df1a77e3d5923260c",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_stack_bowls": {
+      "sha256": "7abf2887994bfcd46876b8bd61d32d6363a1492653fdd0821111a24e3ce8e1cd",
+      "n": 25,
+      "cameras": 75
+    },
+    "s1_stack_bowls_random": {
+      "sha256": "30f3e4375c11e30b14d1a9e1ce187f791dfb5cb08f1470a723f267f96386a251",
+      "n": 25,
+      "cameras": 75
+    },
+    "s1_push_T": {
+      "sha256": "264946f044b188852c3fb0d974518e9bfda33c107c5f2726022bcf9032811605",
+      "n": 25,
+      "cameras": 75
+    },
+    "s1_push_T_random": {
+      "sha256": "9971c5b9169537e0509411b092822900bcac690cd40fe03bf63c2ce31c08a36a",
+      "n": 25,
+      "cameras": 75
+    },
+    "s1_pack_objects_into_box": {
+      "sha256": "b3430c5cfd281baaaac82ed35b12f7805aad6ac280b39fc0ca416efc5ee6ef30",
+      "n": 25,
+      "cameras": 75
+    },
+    "s1_pack_objects_into_box_random": {
+      "sha256": "ac4614b63530fe8e8f68f3d0ff325a5314e038b3212883462b3d08328f98698f",
+      "n": 25,
+      "cameras": 75
+    },
+    "s1_fold_clothes": {
+      "sha256": "c45b25e5f566118f2208f169f7c218197e1c122fab6fd5f20a0f7793cac5b618",
+      "n": 25,
+      "cameras": 75
+    },
+    "s1_fold_clothes_random": {
+      "sha256": "e6581f450c4583771cbd778239c38a7d7985f451496c329efd79051a3201069d",
+      "n": 25,
+      "cameras": 75
+    },
+    "s1_hang_mugs": {
+      "sha256": "36e701c90930fddb3dff5f2a29f1ce80f92850a5c4bb98827f158d5dd4e0b328",
+      "n": 25,
+      "cameras": 75
+    },
+    "s1_hang_mugs_random": {
+      "sha256": "469bf2f251b695b3642eebf6bf49ce2233cbec0e3626d2d4364d176a8c160c62",
+      "n": 25,
+      "cameras": 75
+    },
+    "s1_sweep_blocks": {
+      "sha256": "3e5f804e3e625e644e31bc600ce3ea5994e1e60481a4aac705f047a4b01e0396",
+      "n": 25,
+      "cameras": 75
+    },
+    "s1_sweep_blocks_random": {
+      "sha256": "c8b74205ee20399e558e32b836c21854b97582cd379e6ca9092ac8decd866d64",
+      "n": 25,
+      "cameras": 75
+    },
+    "s1_pour_liquid_into_cup": {
+      "sha256": "88c6f5ad92a314d7aa5e58d2485574b9b478e46d4466a1b4cff438ae6b6f3751",
+      "n": 25,
+      "cameras": 75
+    },
+    "s1_pour_liquid_into_cup_random": {
+      "sha256": "9fd6e2e25f37130a09e58e223067f0d8ae1a4a4f46c39cac74c04e8b029c9831",
+      "n": 25,
+      "cameras": 75
+    },
+    "s1_make_toast": {
+      "sha256": "2bef7462656ee6ec605bdad6f9d9a2c5dab89744098c9a286b3b308b360a0ee8",
+      "n": 25,
+      "cameras": 75
+    },
+    "s1_make_toast_random": {
+      "sha256": "da9410753f4d1d2605992dae65952e8b57d1d4b9ff36d8cf93882154577c2a6b",
+      "n": 25,
+      "cameras": 75
+    },
+    "s1_arrange_largest_number": {
+      "sha256": "bf7e26b9bd241940adb09651ecc435fbee2e8743ff129d4920702bb29d3e8c26",
+      "n": 25,
+      "cameras": 75
+    },
+    "s1_arrange_largest_number_random": {
+      "sha256": "04cbe3ceb95af113ad15881e2b915c93ce117a9baf9c53a732635db27d902a26",
+      "n": 25,
+      "cameras": 75
+    },
+    "s1_sort_nesting_dolls_by_size": {
+      "sha256": "3edbdaea3085e132a75935b80a8281333b2b132c8e20e6f5c47ba21abc5705df",
+      "n": 25,
+      "cameras": 75
+    },
+    "s1_sort_nesting_dolls_by_size_random": {
+      "sha256": "a9f7838c22855aa5cd4bd8b5b0c56d5ade8ed032e93dd908a5e92332ab630ad5",
+      "n": 25,
+      "cameras": 75
+    },
+    "s1_store_laptop_and_headphones": {
+      "sha256": "2be25c42c11f3929e0866ea444f3fb0a8d33a089f96ebb78e2448e377d44d63a",
+      "n": 25,
+      "cameras": 75
+    },
+    "s1_store_laptop_and_headphones_random": {
+      "sha256": "c96674c92d125431e34d4a7fa31fbff735e0f9b8883181c8ea2c58bad718f1de",
+      "n": 25,
+      "cameras": 75
+    },
+    "s1_stack_blocks": {
+      "sha256": "8994fed1c4e3f56e97e4f4a63a43bf7bb7187e1f52b2c6fa2c24f602d048c2eb",
+      "n": 25,
+      "cameras": 75
+    },
+    "s1_stack_blocks_random": {
+      "sha256": "d0c46b7b8c7d6dc4e74f507c24418cbf39d9bfbcd45fd3e11a91159892bf7d4b",
+      "n": 25,
+      "cameras": 75
+    },
+    "s1_fasten_screws": {
+      "sha256": "8253bf698227536e82d6fee983f97e98dab3718ce2ea4e16281db3bfb2f722e3",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_plug_in_charger": {
+      "sha256": "4ad13c2aca842a428c88f973a4e8741261e691b28f3ebea0d733d5e761ff4ff8",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_insert_tubes": {
+      "sha256": "5142e325cd5f966a53f5da9118337bd3377e7bb40b897ae4fefb2ddf9c3da6eb",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_pour_balls_into_vase": {
+      "sha256": "0b4c7072244d284e6db3af940584ce67cce26eb5d034508ce38e000edffc5967",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_play_Xylophone": {
+      "sha256": "4a99a558fb7e4fc83a8b0f6be30a34758b4fa5a31731914955884cb1c6c2297f",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_deposit_coin": {
+      "sha256": "db54237ed28f52fb0081d1e22cee66896362a1b63cedb2c552e28f39dd352493",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_insert_key": {
+      "sha256": "3f76ddfe76073a5c85610fb94837789c5599c0761ab51c0f838f7a092f83e81f",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_build_tower": {
+      "sha256": "4793f9992206e7bf3db5fb66b9dc77c72215939c9b2ff28ebe986a1871a161dd",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_put_bottles_into_dustbin": {
+      "sha256": "c577e8f67a2f60eed7c3ed8a35db8eda3c54dc7536600c843374764789e2bb0c",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_fill_pen_holder": {
+      "sha256": "5ad79d4c6621f3d954626248421fababf49577e6c483ad6df26d132ff649a6ae",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_classify_objects": {
+      "sha256": "b25d16b78f7e25e9601b152c726cef9362c48dda52ed16dbe8e2e36253bb9476",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_play_tic_tac_toe": {
+      "sha256": "d63fa3803eed403ceb7975f134ad8b268a939cc1ebb79185a2054a8a0876038d",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_fill_egg_holder": {
+      "sha256": "2f6f09c3f22fb88882258f57d6dabdb6d99f466532424b733dcf43d1e6374158",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_organize_table": {
+      "sha256": "f555fb7b0d994c3e9f90c63d529618865fbc8bc86f9a3384e458f89946e52091",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_make_kong": {
+      "sha256": "290a79d15d3000074dd96697c1faf5b60f156f5343e5d50caefeee67814551a4",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_play_stacking_toy": {
+      "sha256": "c072c536dd73931d47e656a4456eee850a68bb260603c48a32cf00dae34f59d4",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_cover_blocks": {
+      "sha256": "57c4908243a66d98900444c230cc00a5189b97e870eb8301afd5d2374c3b2e4f",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_match_and_pick_from_conveyor": {
+      "sha256": "1d8f53fd157afdb926e7c339058f9360e2bb9864f47472f8ac6d5890d0590ad7",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_swap_blocks": {
+      "sha256": "d72ab84f76735b8f7ed1d17330bc0c6a57eb8d4ff12f477b9d382fa5a1983ecc",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_swap_T": {
+      "sha256": "fe189628a95abf9ee17c6d1010877a98504ddfde69ef16f5dcf1322a1d0f8468",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_press_by_number": {
+      "sha256": "455804d033341fb4ed9a3c834540d6482ede99b026d64438906ace8b500282b4",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_imitate_sorting_sequence": {
+      "sha256": "90251150ba9d9b183fecec3d8d72d5319c49b51bb752f7956270a2f0687e3bd4",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_align_blocks": {
+      "sha256": "03de444ea45d6b56cb33d6625e5e3ecc2799c219ade2b28fbaebe31de16161e5",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_general_pickup": {
+      "sha256": "4c7d215679489c5ab5869bf45ae29a83951b112090a6a187b80b35bd5301efaf",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_stack_blocks_by_language": {
+      "sha256": "7920dd316627d94dff9620b7071d42cd4a7edfa270b7e5daaf7ce57f1eaf55b2",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_solve_equation": {
+      "sha256": "3b7e2298d5874068610895bb4948b67c34be83a559131b4d4265fe85499948f3",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_classify_objects_by_language": {
+      "sha256": "0db083f2cdee5a4618ca5c6c6d069b7d2b5d943b44c1569abaedb1b682e9671d",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_pick_from_conveyor_by_image": {
+      "sha256": "5b0d6546162f9c4f066e6d5853735d0dd76743af5793c35bf81f5a23bb3c494a",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_store_tools_in_toolbox": {
+      "sha256": "1d09dc245ae42266dafe920585f401673ea2f582a113aa087933744e0e4a7626",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_pour_by_language": {
+      "sha256": "1720e2e450c3c471512a1ca87d6a17cbebd717a34acbf7f29c150e6e2dab0d0c",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_stack_bowls": {
+      "sha256": "c8a4fbc6e15d8e04555f423c27967139be8384404d96da88b8b543ba22e65d0b",
+      "n": 25,
+      "cameras": 75
+    },
+    "s2_stack_bowls_random": {
+      "sha256": "57c21ad803a15ae99de69708aae666b1d84e9406dda0762ecef058fcf1ff82eb",
+      "n": 25,
+      "cameras": 75
+    },
+    "s2_push_T": {
+      "sha256": "1ba11d2dc3743cd4b40bbd269061a0729f3482f702b04c9b0dd57f68667cf5b0",
+      "n": 25,
+      "cameras": 75
+    },
+    "s2_push_T_random": {
+      "sha256": "1fb81ff049464ee0d29f54046cad49cc989c167ac9a1f4c1d2f2a5579e6de2fd",
+      "n": 25,
+      "cameras": 75
+    },
+    "s2_pack_objects_into_box": {
+      "sha256": "4ac2843a9f75c83251e167f1ccc045ff05fe0a009d749347a2ff7cc29048748f",
+      "n": 25,
+      "cameras": 75
+    },
+    "s2_pack_objects_into_box_random": {
+      "sha256": "3d5e1e6f78bb5679b22838ca80e2d011c40fce09d0d8055c6275e2f0df8b8e71",
+      "n": 25,
+      "cameras": 75
+    },
+    "s2_fold_clothes": {
+      "sha256": "5dddca95e8d655daf16ae28ac65c040b7507970687650bb42c425ae20a9e1b48",
+      "n": 25,
+      "cameras": 75
+    },
+    "s2_fold_clothes_random": {
+      "sha256": "015ce39f09a830fdb76c6d5857d2516ed73dc9e6c8c0afcba60baf4ddb2e51de",
+      "n": 25,
+      "cameras": 75
+    },
+    "s2_hang_mugs": {
+      "sha256": "10c153c08ade72ba1495ef11f592c6fe4541cfe8a24405bb560d7b3756dad74b",
+      "n": 25,
+      "cameras": 75
+    },
+    "s2_hang_mugs_random": {
+      "sha256": "b26fed561f3e9ec182ae849f0cf853089077534fce0e56d010057bb3f9118e51",
+      "n": 25,
+      "cameras": 75
+    },
+    "s2_sweep_blocks": {
+      "sha256": "237ab5fa87bd9e2d7bbdc578e29ed1a00f296b9841c058e2835e7b9286450c7e",
+      "n": 25,
+      "cameras": 75
+    },
+    "s2_sweep_blocks_random": {
+      "sha256": "72028140cb3fcd6fafc29ed164c836fb0e3d2d6d413dfc644f1b1544dc69c5d7",
+      "n": 25,
+      "cameras": 75
+    },
+    "s2_pour_liquid_into_cup": {
+      "sha256": "5da1b02609c08d4d026d6e0fce5eb907b4a2a5b7169c7b4ffd9a481f29075e94",
+      "n": 25,
+      "cameras": 75
+    },
+    "s2_pour_liquid_into_cup_random": {
+      "sha256": "7b4e9487500ee2f66a359d35d0c97f16f12263c3107924b12306d2b13115542a",
+      "n": 25,
+      "cameras": 75
+    },
+    "s2_make_toast": {
+      "sha256": "7b17adcec318560b0560b3d28b6b6b8a573e51e859b8acc2c66a1dca395b448e",
+      "n": 25,
+      "cameras": 75
+    },
+    "s2_make_toast_random": {
+      "sha256": "0eda8f4bfe1dab476b3f78c20ac4db76a0037984c1ff4987697226cdc8eb07b3",
+      "n": 25,
+      "cameras": 75
+    },
+    "s2_arrange_largest_number": {
+      "sha256": "067f5826cad9448911047bbe6103e8f014bc142f76ea956b1d9845741be1b776",
+      "n": 25,
+      "cameras": 75
+    },
+    "s2_arrange_largest_number_random": {
+      "sha256": "fabf6139dbbc64a8a802e40ff38822442b1804b3d8af0ae2b71d5af27d75051a",
+      "n": 25,
+      "cameras": 75
+    },
+    "s2_sort_nesting_dolls_by_size": {
+      "sha256": "4df7bc9dd2d6f395a2d2fe5c0181fed230c3d0c37279d1298942859c5c44a77b",
+      "n": 25,
+      "cameras": 75
+    },
+    "s2_sort_nesting_dolls_by_size_random": {
+      "sha256": "711984c4b76cab321598a5ac9f1d3a2e83bd017fdc1e247ecafa4dfd97ff0ece",
+      "n": 25,
+      "cameras": 75
+    },
+    "s2_store_laptop_and_headphones": {
+      "sha256": "be738fbccb21df83b863e27e83e7acf81954b41fd5aa757c384aee8aa2efea4b",
+      "n": 25,
+      "cameras": 75
+    },
+    "s2_store_laptop_and_headphones_random": {
+      "sha256": "cd0226280effa8ca56dae26a8ec3bb8822d076af4fbed862ae847da7cb7b8164",
+      "n": 25,
+      "cameras": 75
+    },
+    "s2_stack_blocks": {
+      "sha256": "3783663210f4aa96ff694b8390d6021e95d2a50bc23454bad4a9fcae312e250f",
+      "n": 25,
+      "cameras": 75
+    },
+    "s2_stack_blocks_random": {
+      "sha256": "9b00816d78fe962bad53350a98a5bac7d2ed46f988aed8c84b2398e5e6f9a294",
+      "n": 25,
+      "cameras": 75
+    },
+    "s2_fasten_screws": {
+      "sha256": "2cb188aeedc8b3ac67a461093a016aac97e6d1c143b40cd3b030fccb92ca6a28",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_plug_in_charger": {
+      "sha256": "11b2fcff888e5d25438fad3502088aa9a8074227cd4f8397139942ebed582342",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_insert_tubes": {
+      "sha256": "5da3e94e6cda1b899c47fdb50a3c75ea93f669b422e2d6404b81f7eb0c84ddc5",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_pour_balls_into_vase": {
+      "sha256": "4588dd06ea99b3116cca0d29e3bbd9901b25433b4b036371ada183721f0b8c14",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_play_Xylophone": {
+      "sha256": "6fb1766bf768c8d77ecb7a7bb46f743ac997190be2998a61f246e7115bad416b",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_deposit_coin": {
+      "sha256": "9145390d5eaeb3c7e4ddf5f4cc60c3cdebadb4aa2a95744bf54b0eb386c5e722",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_insert_key": {
+      "sha256": "281bcbf0a1f709ed4294a2cbdc75a89b19a09d1a9f01752561ce90cb6dd63c12",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_build_tower": {
+      "sha256": "408a5e2145df0b2ebc9913a849e51eb9a340c73d25b1e65f719b8cb498852b25",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_put_bottles_into_dustbin": {
+      "sha256": "cdd66179e3bca0ff62539445e93732e12fde62c9a5741c11629c5c67bf41d279",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_fill_pen_holder": {
+      "sha256": "c01a2f8e627416067c9d995d2b6c825485d00d9cd5d62ea94a13a6812021d960",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_classify_objects": {
+      "sha256": "8200feadab6cb3ec051e59acae711105dc7b56704173ba68efc833cc99c1e91a",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_play_tic_tac_toe": {
+      "sha256": "07b6ec81fa788787d074e79b684612b7bb723ba9808d960686dbe7fc217d8f6d",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_fill_egg_holder": {
+      "sha256": "7654019d0ff815f55a0417dd20190a4c48ff65a8b66f5bc2f62e4df3c5e5e6f3",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_organize_table": {
+      "sha256": "3ef45fec3bcf5f8dcca51a9a7e3448ebe142ea28a29cfa70b0f262b214efa107",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_make_kong": {
+      "sha256": "8b23226181135eec0992baa39192b8f7b8ef6683b7f66e19106e8675a6f73bee",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_play_stacking_toy": {
+      "sha256": "4cacaeeb3cd5516cfff67a0d91db73895bd943b645fab219f88d5be2e886fa84",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_cover_blocks": {
+      "sha256": "5b843586d90edd55b4cd8ea0130e6d75f5708a2da8a39d7ab1d253f6fb6e7841",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_match_and_pick_from_conveyor": {
+      "sha256": "d96dc8c769a7577f8c383fdd6b768c11e02fa973d4d0afa6edb81999ca82e530",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_swap_blocks": {
+      "sha256": "306c45f48ac7ce764e68e5812f94c95f7c5856c96518ef9ee439ae13027a70c4",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_swap_T": {
+      "sha256": "1223f451e291a4dab94addbe2d9256e7b04ba5883906c7c2b1489db2ab512d1f",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_press_by_number": {
+      "sha256": "cd7341065cdb65c710438b9b93803c219236e86fcf71635f13cdfca538db32a2",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_imitate_sorting_sequence": {
+      "sha256": "32b91c561775202c6206fd3fdba4797f27ba895900d6e0494b0b2c01c0391126",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_align_blocks": {
+      "sha256": "a45863f3560f80c9a99473f1d9134955b8612d747981a48b5f75a366b27490df",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_general_pickup": {
+      "sha256": "7048d6cdfd6ceb1b2b3340a39288622a63c010b9619a0a7146260ffc2a2440a7",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_stack_blocks_by_language": {
+      "sha256": "e0e5f8947cc78946e5ee5d5608dfd9892dcc8cb53e1209ccf7a6ba118e3b2b21",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_solve_equation": {
+      "sha256": "5bc810a174d0c9b077939f4f228cd65a1e5d2e1bb2b2b0b12f055e3d1735507d",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_classify_objects_by_language": {
+      "sha256": "ce3ba2b15ef8aca298f0839736bd74a2b066bf5577e0877142862ccb4847b9b4",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_pick_from_conveyor_by_image": {
+      "sha256": "70a6ac1d27f55acd8cd8f07995549a754888a3391442a1f34362f887a87f73fd",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_store_tools_in_toolbox": {
+      "sha256": "8af15035cddc0b3a9817b55d5c91a4ba896cfa312fc78c81004d06704249be47",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_pour_by_language": {
+      "sha256": "87ac448293786a44a04259f09f941140d2ac866afe51a4d983c52504d070f5d0",
+      "n": 50,
+      "cameras": 150
+    }
+  },
+  "episodes": 6300,
+  "cameras": 18900
+}

@@ -1,0 +1,141 @@
+{
+  "seed": 0,
+  "dim": "Long-Horizon",
+  "base": "put_bottles_into_dustbin",
+  "task": "put_bottles_into_dustbin",
+  "episodes": 50,
+  "key": "s0_put_bottles_into_dustbin",
+  "n": 50,
+  "video_bytes": 278782749,
+  "sha256": "6e0944900a94c14529f493d3ba66c0eee8ea2669f3f5b12cb1f1429c19e2d92c",
+  "layout_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "trials": [
+    {
+      "gpu": 7,
+      "log_sha256": "db61d525535ee487e7b9e3f3c6461d24430dbc0f07d70376388adc05e5c7de62",
+      "simulator_diagnostics": {
+        "plugins": {},
+        "physics": 0,
+        "xform": 0,
+        "particle": 0
+      },
+      "property_window_warnings": 0,
+      "usage": {
+        "publications": 4921,
+        "natural": 5,
+        "committed_chunks": 70,
+        "batch_steps": 3461,
+        "actions": 26669,
+        "lane_replans": 553,
+        "empty_replans": 50,
+        "empty_no_snapshot": 50,
+        "conditioned_replans": 503,
+        "prefix_replans": 501,
+        "prefix_conditioned_actions": 24102,
+        "confirmed_before_finish_actions": 23726,
+        "episodes_attempted": 50,
+        "episodes_conditioned": 50,
+        "latency_s": {
+          "n": 70,
+          "p50": 0.879865413531661,
+          "p95": 1.0515029055066405,
+          "mean": 0.8849655959023429
+        },
+        "age_wall_s": {
+          "n": 503,
+          "p50": 163.4953167522326,
+          "p95": 342.4221807368097,
+          "mean": 171.51163557010366
+        },
+        "age_sim_s": {
+          "n": 503,
+          "p50": 10.0,
+          "p95": 23.959999084472656,
+          "mean": 11.366361706441724
+        },
+        "prefix_tokens": {
+          "n": 503,
+          "p50": 864.0,
+          "p95": 1723.199999999999,
+          "mean": 878.0099403578529
+        },
+        "first_snapshot_s": {
+          "n": 55,
+          "p50": 9.64056044910103,
+          "p95": 9.67718196157366,
+          "mean": 9.203367469180375
+        },
+        "prefill_s": {
+          "n": 10,
+          "p50": 4.37358991545625,
+          "p95": 8.146374512347393,
+          "mean": 4.442112943017856
+        },
+        "active_batch_hz": 1.8084486941024007,
+        "active_wall": 1913.794962105807
+      }
+    }
+  ],
+  "method": "asyncrl_D_30k",
+  "checkpoint": "36113a2e44c74c248cbfad7c1a60844d38c4f7071bc066fc0e0359eaf2e25137",
+  "verified": 1797305046.83605,
+  "pear_strata": {
+    "task_outside_recipe": {
+      "n": 50,
+      "successes": 38,
+      "sr_pct": 76.0,
+      "score": 84.1
+    }
+  }
+}

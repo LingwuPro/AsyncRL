@@ -1,0 +1,46 @@
+{
+  "paused_groups": 70,
+  "held_anchors": 665,
+  "state_bytes": 183965115742,
+  "full_hash": true,
+  "snapshot_bytes": {
+    "prefill": 239325632,
+    "prefix_16": 239325632,
+    "prefix_64": 239325632,
+    "prefix_256": 239325632,
+    "prefix_512": 238996888,
+    "prefix_1024": 235380704,
+    "prefix_2048": 22683336,
+    "prefix_4096": 5588648,
+    "natural": 20710872
+  },
+  "all_bytes": 1480662976,
+  "pairs_sha256": "72e9fb9eedeed19396c7a101921b241daedc961a568d4ce4a490f8a31104186d",
+  "prefixes": 2742,
+  "split": {
+    "train": {
+      "samples": 6341,
+      "demos": 355,
+      "paired_lengths": {
+        "0": 14402,
+        "16": 5290,
+        "64": 8626,
+        "256": 6607,
+        "512": 2588,
+        "1024": 533
+      }
+    },
+    "val": {
+      "samples": 650,
+      "demos": 35,
+      "paired_lengths": {
+        "0": 1431,
+        "16": 509,
+        "64": 877,
+        "256": 692,
+        "512": 305,
+        "1024": 86
+      }
+    }
+  }
+}

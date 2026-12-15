@@ -1,0 +1,141 @@
+{
+  "seed": 1,
+  "dim": "Long-Horizon",
+  "base": "fill_pen_holder",
+  "task": "fill_pen_holder",
+  "episodes": 50,
+  "key": "s1_fill_pen_holder",
+  "n": 50,
+  "video_bytes": 536796318,
+  "sha256": "af6778ca18c259d3b2546bf41cd6f1a6ae303c440940a099044a7bd0b45d52ed",
+  "layout_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "trials": [
+    {
+      "gpu": 7,
+      "log_sha256": "a572b7abd1b90278b2382a7df6e8102edf408b4916d1c76b53e1b65d89163e8e",
+      "simulator_diagnostics": {
+        "plugins": {},
+        "physics": 0,
+        "xform": 0,
+        "particle": 0
+      },
+      "property_window_warnings": 0,
+      "usage": {
+        "publications": 8563,
+        "natural": 6,
+        "committed_chunks": 110,
+        "batch_steps": 5500,
+        "actions": 53233,
+        "lane_replans": 1068,
+        "empty_replans": 50,
+        "empty_no_snapshot": 50,
+        "conditioned_replans": 1018,
+        "prefix_replans": 1018,
+        "prefix_conditioned_actions": 50733,
+        "confirmed_before_finish_actions": 50264,
+        "episodes_attempted": 50,
+        "episodes_conditioned": 50,
+        "latency_s": {
+          "n": 110,
+          "p50": 0.856821452267468,
+          "p95": 0.9581190943950787,
+          "mean": 0.8752358565911312
+        },
+        "age_wall_s": {
+          "n": 1018,
+          "p50": 290.3134587337263,
+          "p95": 579.3710701213917,
+          "mean": 299.9092081636085
+        },
+        "age_sim_s": {
+          "n": 1018,
+          "p50": 20.0,
+          "p95": 40.0,
+          "mean": 20.80495075972235
+        },
+        "prefix_tokens": {
+          "n": 1018,
+          "p50": 1440.0,
+          "p95": 2704.0,
+          "mean": 1431.1512770137524
+        },
+        "first_snapshot_s": {
+          "n": 55,
+          "p50": 9.508471111766994,
+          "p95": 9.73656343226321,
+          "mean": 9.165029776612805
+        },
+        "prefill_s": {
+          "n": 10,
+          "p50": 4.406784867634997,
+          "p95": 8.202895793458447,
+          "mean": 4.467914877086878
+        },
+        "active_batch_hz": 1.7462169279542965,
+        "active_wall": 3149.665950405877
+      }
+    }
+  ],
+  "method": "asyncrl_D_30k",
+  "checkpoint": "36113a2e44c74c248cbfad7c1a60844d38c4f7071bc066fc0e0359eaf2e25137",
+  "verified": 1797305061.7110236,
+  "pear_strata": {
+    "task_outside_recipe": {
+      "n": 50,
+      "successes": 6,
+      "sr_pct": 12.0,
+      "score": 29.2
+    }
+  }
+}

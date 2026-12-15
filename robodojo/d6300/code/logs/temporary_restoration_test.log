@@ -1,0 +1,6 @@
+STAGED D s0_make_toast_random 2 batches 10 rows 115607464 video bytes 66aa454c358ca60f687e652a1aabfb086bbdb0825dd79b7e41cd4c44bc776467
+PASS temp-only native copy, video bytes, trial receipts, scoring offset and double import D s0_make_toast_random
+STAGED D s0_store_laptop_and_headphones 2 batches 20 rows 154430257 video bytes d5eee89aeb7d03eb3e23c937078cbcbcf60e384b34875e4987a1a9c2698d72c6
+PASS temp-only native copy, video bytes, trial receipts, scoring offset and double import D s0_store_laptop_and_headphones
+STAGED A s0_store_laptop_and_headphones 1 batches 10 rows 74541770 video bytes 3b38fabefe6fca64a02dcb85c74d6e11379c04c2926b3b22166120c0d6b4f5e3
+PASS temp-only native copy, video bytes, trial receipts, scoring offset and double import A s0_store_laptop_and_headphones

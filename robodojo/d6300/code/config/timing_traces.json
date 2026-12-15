@@ -1,0 +1,135 @@
+{
+  "mode": "concurrent_simulator_throughput",
+  "nominal_hz": 25,
+  "shared_workers": 3,
+  "source": "shadow PEAR on unconditioned X5 public runs, only step/time metadata retained",
+  "traces": [
+    [
+      {
+        "k": 16,
+        "age_steps": 15,
+        "wall_seconds": 5.2582789938896894
+      },
+      {
+        "k": 64,
+        "age_steps": 40,
+        "wall_seconds": 14.25447386270389
+      },
+      {
+        "k": 256,
+        "age_steps": 139,
+        "wall_seconds": 50.32598138973117
+      },
+      {
+        "k": 512,
+        "age_steps": 266,
+        "wall_seconds": 99.10873011685908
+      }
+    ],
+    [
+      {
+        "k": 16,
+        "age_steps": 24,
+        "wall_seconds": 10.177933549974114
+      },
+      {
+        "k": 64,
+        "age_steps": 108,
+        "wall_seconds": 49.81758370902389
+      },
+      {
+        "k": 256,
+        "age_steps": 186,
+        "wall_seconds": 84.2444305839017
+      },
+      {
+        "k": 512,
+        "age_steps": 301,
+        "wall_seconds": 135.21928341221064
+      }
+    ],
+    [
+      {
+        "k": 16,
+        "age_steps": 36,
+        "wall_seconds": 14.331804100889713
+      },
+      {
+        "k": 64,
+        "age_steps": 110,
+        "wall_seconds": 40.73075209464878
+      }
+    ],
+    [
+      {
+        "k": 16,
+        "age_steps": 17,
+        "wall_seconds": 9.140066933818161
+      },
+      {
+        "k": 64,
+        "age_steps": 38,
+        "wall_seconds": 19.283056993037462
+      },
+      {
+        "k": 256,
+        "age_steps": 91,
+        "wall_seconds": 47.98563686199486
+      },
+      {
+        "k": 512,
+        "age_steps": 187,
+        "wall_seconds": 99.12736777588725
+      },
+      {
+        "k": 1024,
+        "age_steps": 349,
+        "wall_seconds": 179.76936769206077
+      }
+    ],
+    [
+      {
+        "k": 16,
+        "age_steps": 20,
+        "wall_seconds": 9.266139023005962
+      },
+      {
+        "k": 64,
+        "age_steps": 38,
+        "wall_seconds": 18.85789205878973
+      },
+      {
+        "k": 256,
+        "age_steps": 99,
+        "wall_seconds": 52.08764754375443
+      },
+      {
+        "k": 512,
+        "age_steps": 165,
+        "wall_seconds": 88.42195920785889
+      },
+      {
+        "k": 1024,
+        "age_steps": 342,
+        "wall_seconds": 185.3328555370681
+      }
+    ],
+    [
+      {
+        "k": 16,
+        "age_steps": 30,
+        "wall_seconds": 17.654398343991488
+      },
+      {
+        "k": 64,
+        "age_steps": 47,
+        "wall_seconds": 27.682980702258646
+      },
+      {
+        "k": 256,
+        "age_steps": 109,
+        "wall_seconds": 61.123814159072936
+      }
+    ]
+  ]
+}

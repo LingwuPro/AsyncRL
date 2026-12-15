@@ -1,0 +1,2 @@
+﻿pear_group,base,task,seed,layout_id,layout_sha256,ref,D_success,ref_success,D_score,ref_score,D_confirmed_actions,ref_confirmed_actions,same_batch_lane,same_first_noise_key_lane,same_decoded_opening,opening_block_mae,verified_empty_start,first_joint_rms,first_gripper_rms,same_first_action_batch
+listed_task_other_layout,general_pickup,general_pickup,0,29,cf3f857d73d0cef1d86eab6a7e8d7dfe082198f32aa5287ef8337ca62a620783,A,0,0,0.0,0.0,148,0,True,,False,1.3403703703703704,False,,,False

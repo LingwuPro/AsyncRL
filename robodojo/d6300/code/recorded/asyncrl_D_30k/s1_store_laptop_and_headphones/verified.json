@@ -1,0 +1,254 @@
+{
+  "seed": 1,
+  "dim": "Generalization",
+  "base": "store_laptop_and_headphones",
+  "task": "store_laptop_and_headphones",
+  "episodes": 25,
+  "key": "s1_store_laptop_and_headphones",
+  "n": 25,
+  "video_bytes": 179060930,
+  "sha256": "cacc2724dd276936d475a5eb050205fa7dcca1a5b14efddf5205fde0feaaa56f",
+  "layout_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "trials": [
+    {
+      "gpu": 7,
+      "log_sha256": "ca4b8c7fafc52bee21d7df28bad2c7ddfca5aa4af20dbaafc571d9415816627b",
+      "simulator_diagnostics": {
+        "plugins": {},
+        "physics": 0,
+        "xform": 0,
+        "particle": 0
+      },
+      "property_window_warnings": 15,
+      "usage": {
+        "publications": 3045,
+        "committed_chunks": 32,
+        "batch_steps": 1600,
+        "actions": 15334,
+        "lane_replans": 307,
+        "empty_replans": 20,
+        "empty_no_snapshot": 20,
+        "conditioned_replans": 287,
+        "prefix_replans": 287,
+        "prefix_conditioned_actions": 14334,
+        "confirmed_before_finish_actions": 14264,
+        "episodes_attempted": 20,
+        "episodes_conditioned": 20,
+        "latency_s": {
+          "n": 32,
+          "p50": 0.9352584518492222,
+          "p95": 1.0117739170091227,
+          "mean": 0.9286189688136801
+        },
+        "age_wall_s": {
+          "n": 287,
+          "p50": 251.9840661813505,
+          "p95": 467.76112046400084,
+          "mean": 248.7565787227026
+        },
+        "age_sim_s": {
+          "n": 287,
+          "p50": 15.960000038146973,
+          "p95": 29.959999084472656,
+          "mean": 15.576724354813738
+        },
+        "prefix_tokens": {
+          "n": 287,
+          "p50": 1200.0,
+          "p95": 2320.0,
+          "mean": 1203.6794425087107
+        },
+        "first_snapshot_s": {
+          "n": 20,
+          "p50": 9.508304493967444,
+          "p95": 9.597505270387046,
+          "mean": 9.507583961635827
+        },
+        "prefill_s": {
+          "n": 2,
+          "p50": 8.17742132092826,
+          "p95": 8.194824905577116,
+          "mean": 8.17742132092826
+        },
+        "active_batch_hz": 1.583971725284762,
+        "active_wall": 1010.1190409269184
+      },
+      "resumed_batches": {
+        "offset": 0,
+        "count": 20,
+        "digest": "075e82963ab2d29145ddbb301333cba39dad1b0bbc536058b67be3f1ff0874da",
+        "epochs": [
+          "02b0a08f31d1448aa963c04173091e60",
+          "506c376ddd1f4ff1a2a9ac51cdb4af7d"
+        ],
+        "native_sha256": "46b3f62a767d68796cb7e77ef8aee68970179207d0d7138f5e87f8e1842df4c8",
+        "resume_sha256": "ff424598c1182ef5f9bcdd498f6de379a86c3a46083485c41272b5398e65fc49",
+        "log_sha256": "ca4b8c7fafc52bee21d7df28bad2c7ddfca5aa4af20dbaafc571d9415816627b",
+        "restored_from_trial": 1,
+        "initial_videos": {
+          "episode_0000000_cam_head_success.mp4": "4dee6f8ed9e2fbf3e639add9e7a632ae0850518a7fe7b8c454fd639639c53d46",
+          "episode_0000000_cam_left_wrist_success.mp4": "465a0521a4848aca7db76c11058b3ea9b1e3300c6bd19026b42ded7934e0e24f",
+          "episode_0000000_cam_right_wrist_success.mp4": "fe886daf57dcab61c3afb704c46f3d75ccc8fc76aa095d7dff18837774057ecb",
+          "episode_0000001_cam_head_fail.mp4": "1f71c7db3bafc2e99943f28257de28a442476b495db742ec3bfa69cbf6bf0155",
+          "episode_0000001_cam_left_wrist_fail.mp4": "6f2c635bda0d9d1ffc220f029ebf918bf2f5c6e31d313795874ebdca36f68c8b",
+          "episode_0000001_cam_right_wrist_fail.mp4": "bc5f9a7a386523534a5ac4fe0eb399098d34183e187c67a55c262fcabaffd06d",
+          "episode_0000002_cam_head_success.mp4": "0e647abdd3e7b0e53a1f11f11202ba20826fdd39aff5eadc5a73c9541fcaa382",
+          "episode_0000002_cam_left_wrist_success.mp4": "6542ddd0d63e327d45b944d4ce1bd9c46a2390ec87fa405a9f9d7dc417b8f4c9",
+          "episode_0000002_cam_right_wrist_success.mp4": "2187997427a0a23e25710b564930dc4cc3f92da08f2e3fb8c5a06f1cda0456b6",
+          "episode_0000003_cam_head_fail.mp4": "40b854ff3f63718a4b5deaedeb7799306e9b758b3d99585cfae0f2df5b57451d",
+          "episode_0000003_cam_left_wrist_fail.mp4": "21e5238c153e3c88f9d5642cbd3e9eeb77037314631ddf55f737b8867c54918f",
+          "episode_0000003_cam_right_wrist_fail.mp4": "8d0fc88535a234b854ee69efe89e8616d29fa3d315fdb5901faedda824938d9c",
+          "episode_0000004_cam_head_fail.mp4": "49a413d309c933138b68923a4b9c7638ed53afd23ebe9052f14ed94a393d7a14",
+          "episode_0000004_cam_left_wrist_fail.mp4": "6996b855718fb111b4ed2becb6b7eff3cd3c3bd5134a81a566b42c5ffed55cdd",
+          "episode_0000004_cam_right_wrist_fail.mp4": "07affac95dac87965e021a9c960b66ac2fbe9cdb24b795200fd60c43f8c82b75",
+          "episode_0000005_cam_head_fail.mp4": "f49f3921e134b518fb56157b083b70d577552b84da13843fb3a3dc4df17a3a48",
+          "episode_0000005_cam_left_wrist_fail.mp4": "08c42fdef874f05f6e1ea0e3385b68d5411d12792fc9c5236bd89b4ec8e1ee9e",
+          "episode_0000005_cam_right_wrist_fail.mp4": "a1f76a2dddea692e5322a6371df74ef4a3190a9e3e5f6cc2f931fac65ce7bcfc",
+          "episode_0000006_cam_head_fail.mp4": "a14fff2bfae57264023aca86ea804b06c34e4437b64f2a29fe215232a18f6dd3",
+          "episode_0000006_cam_left_wrist_fail.mp4": "dfe0f4a4ff21b3a0eb1295dc0ecc6907e6a9681af6767a24827add24730b4054",
+          "episode_0000006_cam_right_wrist_fail.mp4": "e03c113f8a118f4d29ee28acd9ecb3d0bcc2c60692eff930182daae38f014e19",
+          "episode_0000007_cam_head_fail.mp4": "0165de102cf87f250c6ed4c36af9f9e7b73436b322b132f6672fd362e2b66ea0",
+          "episode_0000007_cam_left_wrist_fail.mp4": "5b7d85fa37f3a36603567000e4f0dc5d40538f126c2fdbd24e9842017ec6ee7a",
+          "episode_0000007_cam_right_wrist_fail.mp4": "f38a52a9ee72446d9b41d62fc095cda6339081ceec8c529abdc321fd924db661",
+          "episode_0000008_cam_head_fail.mp4": "cc3c9a2df1e1e9f00181257ef1456499cdd2906366ff479380908d77a90ada10",
+          "episode_0000008_cam_left_wrist_fail.mp4": "8707b9fd10cca432f9c28de548476c1f36b3d1276b19d02161056487243dcfd7",
+          "episode_0000008_cam_right_wrist_fail.mp4": "bf8c5b3a0839c0186391277b6fdf0096c2a5b18f1f1848974d16466f3c62456f",
+          "episode_0000009_cam_head_fail.mp4": "4b9b00f66006ec1dbd66bf428488b81afbe41a57bc987c4e577043238331b69c",
+          "episode_0000009_cam_left_wrist_fail.mp4": "c4917b0a95916bc093976bbd8cba52d9900eac675f27686138da366d615faa19",
+          "episode_0000009_cam_right_wrist_fail.mp4": "bd656157b214cb292ce55021ca1090fece2066c8e5e96c6ccf8557b156fc65c8",
+          "episode_0000010_cam_head_fail.mp4": "d2ca5b26782290a5e2ab83eff2cc7f7c8f10ae810a809d20a227345ec633fe25",
+          "episode_0000010_cam_left_wrist_fail.mp4": "e640ec26537e13dceb4f61c3332d03acf068af68d96d57b204cef66fcc5cc046",
+          "episode_0000010_cam_right_wrist_fail.mp4": "4fb3deda953be1537a9f732a96ef31e0990ec170021d716bf04508bc02f5fa20",
+          "episode_0000011_cam_head_fail.mp4": "8901c041996d5053361042715a9b210910aabf305d0050df9f86cf4208fb6f5a",
+          "episode_0000011_cam_left_wrist_fail.mp4": "e11b894e1605ead4f9935e205391e0342587c98bb990aedcaa33d7104876fd9f",
+          "episode_0000011_cam_right_wrist_fail.mp4": "a6d39edaa2ae413ed924e6c499577f67f0f1a3fca7142b68994fa6bfaa05e12d",
+          "episode_0000012_cam_head_fail.mp4": "95c32017cc0c8a2f5631c1423479e56ee52a1167c92ee66b127e5b908a0907be",
+          "episode_0000012_cam_left_wrist_fail.mp4": "7575e9abc6b446f023424f0eb3fa99b5fff48b971ba3ce8465c23fb128e66220",
+          "episode_0000012_cam_right_wrist_fail.mp4": "48b5d5d77a95eeab8d03745198ac81a3eeeb1c545dd4a64c6985e3163b257910",
+          "episode_0000013_cam_head_fail.mp4": "2bf29bf1e0d96484ed822341b1563f9a30887bc6fb90ff84f1a1ee42694706f6",
+          "episode_0000013_cam_left_wrist_fail.mp4": "9c79e720363e93f0598a059a71df243fede61d6fec02a6993353b3ef87a3c609",
+          "episode_0000013_cam_right_wrist_fail.mp4": "8e3a4e0c2d55884aeb18888e10d80a7e0f652a072ab5e645111894b3f594961b",
+          "episode_0000014_cam_head_fail.mp4": "fb081aa5961fed36a1429fd742bf5a5f2620a62f2bfcc1e679be0bf5fa18c4a7",
+          "episode_0000014_cam_left_wrist_fail.mp4": "dcc5745e1380771e79ebd2fe96a26ed40d6595fec51f2cc54eff75adc98c3b93",
+          "episode_0000014_cam_right_wrist_fail.mp4": "c8c19d30b95984791934a44e7361b87710441a2bf9f6b5ed866a0d446bf491a7",
+          "episode_0000015_cam_head_fail.mp4": "f7ca71cdbb43ba3763ff5ce6c82070278c3a5c8a1ab307e55e71a058320e2342",
+          "episode_0000015_cam_left_wrist_fail.mp4": "cb014266e760a738cd24a318d1fb5f9b375d3aaae897fffc563418c00a8341eb",
+          "episode_0000015_cam_right_wrist_fail.mp4": "a3e441d84fa8c9fe3d77df3e9df86702b1419481b9b471e500a63a74e3211774",
+          "episode_0000016_cam_head_fail.mp4": "bece186b379fc155a9eec7aa238c1fa0a9e522803dbd14ff84070b8fb209afff",
+          "episode_0000016_cam_left_wrist_fail.mp4": "9ebcfdac4eeb8180eb44d60ac715b97f9745d4b51d506f849de1ada0e0556aac",
+          "episode_0000016_cam_right_wrist_fail.mp4": "dcf1b9a06fca7504499e2c8d8c5c4811c7e51ef2c6feec83c1c1bfe1135970a6",
+          "episode_0000017_cam_head_fail.mp4": "4a6618a9c73644ad3094188b8e2f0a29e58c447cbea23b9184818a14814bdb8b",
+          "episode_0000017_cam_left_wrist_fail.mp4": "235e06bd419eee025963246af5bea7ab56e1decf8e2cb98f9d26307e41f475ac",
+          "episode_0000017_cam_right_wrist_fail.mp4": "cd797fe2215eb9c7ecd41a589fb6dc81c7376a2be024b827b928b7b8ad897422",
+          "episode_0000018_cam_head_fail.mp4": "69098e6700b826d1da7196876f02cb4bfba6bf4e923bcccf884ba1d1c82b586b",
+          "episode_0000018_cam_left_wrist_fail.mp4": "32ef798a125f388fa7aadae416a4502e3a221b04083386b1aaa38fe3d39156f8",
+          "episode_0000018_cam_right_wrist_fail.mp4": "3a231bb0a184dc8af779ab105239834999b90e2e446f045562a09bf5b1e4cc46",
+          "episode_0000019_cam_head_fail.mp4": "07f1c78a05253ba4ade77ac8e186380808ca1929d1b4c03f7344ed18749d547b",
+          "episode_0000019_cam_left_wrist_fail.mp4": "9cebb4816f80c1ca9f3fac6f35e13028b944aeeba1caf5f745c1b39187f69295",
+          "episode_0000019_cam_right_wrist_fail.mp4": "433e3c8738a2645e496cbcbb0468668de26d8d95d8cedd51246be3d97dff14be"
+        }
+      }
+    },
+    {
+      "gpu": 7,
+      "log_sha256": "301cdaead3e720a7b695bafbd9f3c4e375a625d8d3e4f6636f96cdf11e7b730e",
+      "simulator_diagnostics": {
+        "plugins": {},
+        "physics": 0,
+        "xform": 0,
+        "particle": 0
+      },
+      "property_window_warnings": 8,
+      "usage": {
+        "publications": 670,
+        "committed_chunks": 16,
+        "batch_steps": 800,
+        "actions": 4000,
+        "lane_replans": 80,
+        "empty_replans": 5,
+        "empty_no_snapshot": 5,
+        "conditioned_replans": 75,
+        "prefix_replans": 75,
+        "prefix_conditioned_actions": 3750,
+        "confirmed_before_finish_actions": 3725,
+        "episodes_attempted": 5,
+        "episodes_conditioned": 5,
+        "latency_s": {
+          "n": 16,
+          "p50": 0.8351431470364332,
+          "p95": 0.9590620056260377,
+          "mean": 0.8377149473817553
+        },
+        "age_wall_s": {
+          "n": 75,
+          "p50": 191.6509314267896,
+          "p95": 363.84912927020343,
+          "mean": 190.5048358362727
+        },
+        "age_sim_s": {
+          "n": 75,
+          "p50": 16.0,
+          "p95": 30.0,
+          "mean": 16.0
+        },
+        "prefix_tokens": {
+          "n": 75,
+          "p50": 1056.0,
+          "p95": 2016.0,
+          "mean": 1048.5333333333333
+        },
+        "first_snapshot_s": {
+          "n": 5,
+          "p50": 5.526598461903632,
+          "p95": 5.527886086329818,
+          "mean": 5.526556536462158
+        },
+        "prefill_s": {
+          "n": 1,
+          "p50": 4.03207481931895,
+          "p95": 4.03207481931895,
+          "mean": 4.03207481931895
+        },
+        "active_batch_hz": 2.071115731361561,
+        "active_wall": 386.2652327371761
+      }
+    }
+  ],
+  "method": "asyncrl_D_30k",
+  "checkpoint": "36113a2e44c74c248cbfad7c1a60844d38c4f7071bc066fc0e0359eaf2e25137",
+  "verified": 1797305058.208853,
+  "pear_strata": {
+    "task_outside_recipe": {
+      "n": 25,
+      "successes": 2,
+      "sr_pct": 8.0,
+      "score": 20.8
+    }
+  }
+}

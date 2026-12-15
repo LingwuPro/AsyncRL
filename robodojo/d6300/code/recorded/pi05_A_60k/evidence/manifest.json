@@ -1,0 +1,242 @@
+{
+  "mode": "A",
+  "groups": {
+    "s0_stack_bowls": {
+      "sha256": "3c128f6114ad4f4ffb8ffe85c8a5bf03177e60de8da9cc2f10245980885d4440",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_stack_bowls_random": {
+      "sha256": "645f390b5cc9b48fd860134ca1d7b4eeaf3004ff4f70c8e48180a97b654adf7e",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_push_T": {
+      "sha256": "9a95e2cd82c483dc1891ece24947f3ab2c08f9118eae8a0288355f5d904e04da",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_push_T_random": {
+      "sha256": "7a4205674d781538e74b8a4b98cf5fe6c55c49926c209d70e80a4add779d1e44",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_pack_objects_into_box_random": {
+      "sha256": "7f5091f705af7307e3eb77840e3a29e83c1e43281f54fa911be3525d1f4c2065",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_fold_clothes": {
+      "sha256": "1f96975203a5d67f340fc90f173f5ff7d723bf4b62a8a40cea0e31225736de9e",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_fold_clothes_random": {
+      "sha256": "e2441c57bdcada735e72aed3e1a99a5b7a30c1892c3def4e88421d3f139c9ace",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_hang_mugs": {
+      "sha256": "d6c72ecc8e08e2538d3b52f408912b9860e77b04b93808f07458e775ca62a279",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_hang_mugs_random": {
+      "sha256": "316c8d145443b315e0cb6610c19e5c2dd74ef1169a83692c8f1f7a8a86377e47",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_sweep_blocks_random": {
+      "sha256": "d5abffc5d81b343219ee98c4bbeee5cbd86692a84b857f22081967aff1bb0087",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_pour_liquid_into_cup": {
+      "sha256": "809e2926ab31a141e5d3883bf66e67a72cb6a2caa0b82502c5e9067951fa3bb0",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_pour_liquid_into_cup_random": {
+      "sha256": "9e1db81bfa34ef51fc04a4c3f99e767ccea4abb140ca4b842bd5b3ee62d1ab59",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_make_toast_random": {
+      "sha256": "3cbbd10b8e4e4435d7091f67f39ead642c59bf1803c2d20454ac5decc412e8da",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_arrange_largest_number_random": {
+      "sha256": "ed6a386c97a5c8a6b19803198040899caa74fe100ff86430e45886703ddbd777",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_sort_nesting_dolls_by_size": {
+      "sha256": "15a618875ff489d71f80a83aa574f31813d21f0b92809f8316196d721f9c855e",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_sort_nesting_dolls_by_size_random": {
+      "sha256": "f91f22fc29a57e9c519eca5115fbd428eea31f9070e2bb94387f7252e24498ce",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_store_laptop_and_headphones_random": {
+      "sha256": "08676582bc237958fbeea9ee5291157fb3b02fdb369fd81d8b79889fa8595d10",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_stack_blocks": {
+      "sha256": "f4d9a965557b4d58ba6eb9c557d33a69757bb043fa5f9a5d376c1e55a452d8d6",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_stack_blocks_random": {
+      "sha256": "107331025d428ee62e8c920893f299e3ef98dd4e89b1b255f130cfe05e29c7fe",
+      "n": 25,
+      "cameras": 75
+    },
+    "s0_fasten_screws": {
+      "sha256": "30b54b28c0d0e2cf17f60ebc769d605b462d6bea916890c68c6109cc6f9072a8",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_plug_in_charger": {
+      "sha256": "aa61d2683e333fb94801d62d2b4c8213255a10c9d12a1ab59500d1fc5dfb7093",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_insert_tubes": {
+      "sha256": "451af1a733627c63b79787303f19d761f924a0612a39d17c148c380158ff7117",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_deposit_coin": {
+      "sha256": "e90e3f4c5cf518614d4108c89e0e6ad5ccee4fccd120f7088d324fc1b9e2b404",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_insert_key": {
+      "sha256": "acf34ac5cc87620bd5c9c5d4278086c20efcde13132749aa2a34b048282e8716",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_build_tower": {
+      "sha256": "844786c71cbb967221ee0b82378b52932d56aabe52d30dc8d7650035cabd8446",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_fill_pen_holder": {
+      "sha256": "efe586694da65c056b6d8df2a36857505844928e5f0e2e9eb0ba660930d206b0",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_classify_objects": {
+      "sha256": "8fc325706934e79f95141f5587e290fd1d3710335eec900a874500f15b58b8b6",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_play_tic_tac_toe": {
+      "sha256": "1068dec716cbb183df1c154d3eee48618f8d6b3e85fedec926637e7783d4aab2",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_organize_table": {
+      "sha256": "e8fb0aa33d68fab00fe1edded9b5ab819fdbf4c98e2c83c9f1c870218eb06d7b",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_play_stacking_toy": {
+      "sha256": "4d5224f650d3cbae7484e9d80dba54e6919dac9bf17123598c31e8189336d57d",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_cover_blocks": {
+      "sha256": "c84447959cdd0263b7895a07677e18da5f241ef446481959548a6df840ba972f",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_match_and_pick_from_conveyor": {
+      "sha256": "f5c8d9fe3fa425249bf730b2f4f828cfceba7ce1393193aeb69808a1bb672493",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_swap_T": {
+      "sha256": "1a8f4ab89b611730beb31d4ae6966c968af5a49b0604da96e4315fe5e9e67545",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_press_by_number": {
+      "sha256": "de95bf94ecdb5a8f5b22bd7e97dbc82065e828fc356842a71349ddf291682031",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_imitate_sorting_sequence": {
+      "sha256": "f4ddb3aee7808d584c221922c49ee21b3bf41e617eb6981ce9a9cdddf1d46ba5",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_align_blocks": {
+      "sha256": "1812f7a9f2065c2a684ff49ba21d88b40c0ece5f78d65cfbdabe109892196dfa",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_general_pickup": {
+      "sha256": "4edad4d6508ec5c9809e8ff348768150419e6135f1d81c66df089a9fc38421f4",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_stack_blocks_by_language": {
+      "sha256": "377f031aa8b0a2918e8e62749965686005ee77e9d7fd25c47956eb45fb67d9b3",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_solve_equation": {
+      "sha256": "7d15aeca76ccd1e5a75eb951f3eac1ab2581d8fd3377839bfdc2b783f02dd9a4",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_classify_objects_by_language": {
+      "sha256": "ab7531a6deaf0429998854de5200d956762e8eda576076502a2cf64fbd422572",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_pick_from_conveyor_by_image": {
+      "sha256": "5434cec807a147ff974cfad819b59a13b31050911a13145dc6b79abc77ef7571",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_store_tools_in_toolbox": {
+      "sha256": "226ba6eced4b50844ba0637024d7e8d7dba5ee93c4c9eac8293a058bdb7712d5",
+      "n": 50,
+      "cameras": 150
+    },
+    "s0_pour_by_language": {
+      "sha256": "30c2f69152fbcab4b2438e1876d34a1c5a6a452d0ae6931994555bed007f9b59",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_align_blocks": {
+      "sha256": "beff2076f566e2f0b9b10cd682d45bf8016587e5ddf647e5c187ddde2641905f",
+      "n": 50,
+      "cameras": 150
+    },
+    "s1_general_pickup": {
+      "sha256": "04e63ea0cbfa4ae239d677b2e689f9c0b44ee2303b4c7a1732f05895738f2851",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_align_blocks": {
+      "sha256": "d0a1c83fd5f375223c978b62d56aa1af9e22173aac536a8eea28fe4643f9dbe2",
+      "n": 50,
+      "cameras": 150
+    },
+    "s2_general_pickup": {
+      "sha256": "38af5e8b53fdd4926fa6eb2826b38c4d51ce4d2caf857508dd72320bfe404780",
+      "n": 50,
+      "cameras": 150
+    }
+  },
+  "episodes": 1875,
+  "cameras": 5625
+}

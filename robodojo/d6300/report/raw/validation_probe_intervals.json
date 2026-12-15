@@ -1,0 +1,67 @@
+{
+  "interpretation": "Post-selection, descriptive only. One held-out trajectory per task. Resample target tasks with all paired time and delay rows together, holding donor assignments fixed. Positive reductions favor matched D. No rollout or trained B comparison.",
+  "raw_sha256": "bb0d3afe851c4738a9baa0d0fd45baeb25ebe97b58caead11d2fa4e2b774bc5a",
+  "checkpoint": "36113a2e44c74c248cbfad7c1a60844d38c4f7071bc066fc0e0359eaf2e25137",
+  "pairs": 2469,
+  "listed_pear_tasks": [],
+  "demonstration_tasks_without_benchmark_id": [
+    "5"
+  ],
+  "task_clusters": 35,
+  "seed": 20261214,
+  "resamples": 10000,
+  "vs": {
+    "empty": {
+      "lower_mse_tasks": 27,
+      "ties": 0,
+      "relative_reduction_pct": 0.7546450350825906,
+      "task_cluster_interval_pct": [
+        0.3659991137506424,
+        1.2559871364128323
+      ],
+      "leave_one_task_out_pct": [
+        0.6757847508115811,
+        0.8249507271782086
+      ]
+    },
+    "other_task": {
+      "lower_mse_tasks": 21,
+      "ties": 0,
+      "relative_reduction_pct": 0.04168827691896082,
+      "task_cluster_interval_pct": [
+        -0.05912500618323934,
+        0.1531115818713496
+      ],
+      "leave_one_task_out_pct": [
+        0.010679157257964533,
+        0.07263055553837772
+      ]
+    },
+    "age_with_zero_features": {
+      "lower_mse_tasks": 31,
+      "ties": 0,
+      "relative_reduction_pct": 0.2090454190524893,
+      "task_cluster_interval_pct": [
+        0.1145133392230141,
+        0.32271428870177227
+      ],
+      "leave_one_task_out_pct": [
+        0.19444106948295348,
+        0.23428894828747548
+      ]
+    },
+    "prefill_into_D": {
+      "lower_mse_tasks": 25,
+      "ties": 0,
+      "relative_reduction_pct": 0.13784808659184078,
+      "task_cluster_interval_pct": [
+        0.045141407858413085,
+        0.24383434283967384
+      ],
+      "leave_one_task_out_pct": [
+        0.11734061667794116,
+        0.15889591502482592
+      ]
+    }
+  }
+}

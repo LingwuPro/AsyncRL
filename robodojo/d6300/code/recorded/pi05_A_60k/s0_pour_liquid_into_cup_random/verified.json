@@ -1,0 +1,88 @@
+{
+  "seed": 0,
+  "dim": "Generalization",
+  "base": "pour_liquid_into_cup",
+  "task": "pour_liquid_into_cup_random",
+  "episodes": 25,
+  "key": "s0_pour_liquid_into_cup_random",
+  "n": 25,
+  "video_bytes": 74854914,
+  "sha256": "e8791302466e89f748f44b4a2ba9f164a9bf8190a8a9092cac805d0446d12ded",
+  "layout_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "trials": [
+    {
+      "gpu": 3,
+      "log_sha256": "f5480f10a2a6c35b3751e63f3e6d47b1a9c7fb8b14cd413a65ec356b42863272",
+      "simulator_diagnostics": {
+        "plugins": {
+          "omni.physicsschema.plugin": 25,
+          "omni.physx.plugin": 14
+        },
+        "physics": 39,
+        "xform": 25,
+        "particle": 14
+      },
+      "property_window_warnings": 0,
+      "usage": {
+        "committed_chunks": 40,
+        "batch_steps": 2000,
+        "actions": 9803,
+        "lane_replans": 197,
+        "empty_replans": 197,
+        "empty_baseline": 197,
+        "episodes_attempted": 25,
+        "episodes_conditioned": 0,
+        "latency_s": {
+          "n": 40,
+          "p50": 0.9501048023812473,
+          "p95": 1.2184349693823604,
+          "mean": 0.9722605881048366
+        },
+        "age_wall_s": null,
+        "age_sim_s": null,
+        "prefix_tokens": null,
+        "first_snapshot_s": null,
+        "prefill_s": null,
+        "active_batch_hz": 1.7993655559792712,
+        "active_wall": 1111.5028813094832
+      }
+    }
+  ],
+  "method": "pi05_A_60k",
+  "checkpoint": "base",
+  "verified": 1797251619.63589,
+  "pear_strata": {
+    "task_outside_recipe": {
+      "n": 25,
+      "successes": 2,
+      "sr_pct": 8.0,
+      "score": 8.0
+    }
+  }
+}

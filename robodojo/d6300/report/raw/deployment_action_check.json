@@ -1,0 +1,68 @@
+{
+  "checkpoint": "36113a2e44c74c248cbfad7c1a60844d38c4f7071bc066fc0e0359eaf2e25137",
+  "training_steps": 30000,
+  "selected_step": 1000,
+  "rows": [
+    "ep0000_f0050",
+    "ep0148_f0050",
+    "ep0220_f0050",
+    "ep0343_f0050",
+    "ep0403_f0050",
+    "ep0513_f0050",
+    "ep0604_f0050",
+    "ep0714_f0050",
+    "ep0819_f0050",
+    "ep0952_f0050"
+  ],
+  "prefix_lengths": [
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64
+  ],
+  "age_control_seconds": [
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0
+  ],
+  "fallback_vs_A": {
+    "rms": 0.0,
+    "max_abs": 0.0,
+    "changed_lanes": 0
+  },
+  "D_vs_fallback": {
+    "rms": 0.0016144877270773783,
+    "max_abs": 0.023554891347885132,
+    "changed_lanes": 10
+  },
+  "D_vs_rotated_content": {
+    "rms": 0.0011673405398384365,
+    "max_abs": 0.007668495178222656,
+    "changed_lanes": 10
+  },
+  "identical_repeat": {
+    "rms": 0.0,
+    "max_abs": 0.0,
+    "changed_lanes": 0
+  },
+  "flow_steps": 10,
+  "native_shape": [
+    10,
+    50,
+    14
+  ],
+  "note": "Functional sensitivity only. Fixed real images, state, language, age and noise. No success metric."
+}
