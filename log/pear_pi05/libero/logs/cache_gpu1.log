@@ -1,0 +1,257 @@
+Loading weights:   0%|          | 0/1184 [00:00<?, ?it/s]Loading weights:   0%|          | 1/1184 [00:00<06:07,  3.22it/s]Loading weights:   0%|          | 2/1184 [00:00<08:20,  2.36it/s]Loading weights:   1%|          | 14/1184 [00:00<00:53, 21.74it/s]Loading weights:   2%|▏         | 27/1184 [00:01<00:27, 41.69it/s]Loading weights:   3%|▎         | 37/1184 [00:01<00:21, 52.87it/s]Loading weights:   4%|▍         | 46/1184 [00:01<00:20, 55.05it/s]Loading weights:   5%|▍         | 54/1184 [00:01<00:19, 57.93it/s]Loading weights:   6%|▌         | 68/1184 [00:01<00:15, 71.78it/s]Loading weights:   7%|▋         | 81/1184 [00:01<00:13, 84.41it/s]Loading weights:   8%|▊         | 93/1184 [00:01<00:13, 80.97it/s]Loading weights:   9%|▉         | 105/1184 [00:01<00:12, 89.14it/s]Loading weights:  10%|█         | 119/1184 [00:02<00:10, 99.57it/s]Loading weights:  11%|█         | 130/1184 [00:02<00:11, 93.80it/s]Loading weights:  12%|█▏        | 142/1184 [00:02<00:12, 86.35it/s]Loading weights:  13%|█▎        | 153/1184 [00:02<00:12, 84.13it/s]Loading weights:  15%|█▍        | 172/1184 [00:02<00:10, 92.40it/s]Loading weights:  16%|█▌        | 187/1184 [00:02<00:09, 105.12it/s]Loading weights:  17%|█▋        | 200/1184 [00:02<00:09, 101.38it/s]Loading weights:  18%|█▊        | 211/1184 [00:03<00:10, 90.96it/s] Loading weights:  19%|█▉        | 222/1184 [00:03<00:10, 88.42it/s]Loading weights:  20%|██        | 240/1184 [00:03<00:08, 108.97it/s]Loading weights:  21%|██▏       | 252/1184 [00:03<00:09, 95.13it/s] Loading weights:  22%|██▏       | 264/1184 [00:03<00:09, 99.95it/s]Loading weights:  23%|██▎       | 275/1184 [00:03<00:09, 92.33it/s]Loading weights:  24%|██▍       | 285/1184 [00:03<00:09, 91.03it/s]Loading weights:  25%|██▍       | 295/1184 [00:03<00:10, 88.06it/s]Loading weights:  26%|██▌       | 305/1184 [00:04<00:11, 75.84it/s]Loading weights:  26%|██▋       | 313/1184 [00:04<00:13, 64.51it/s]Loading weights:  28%|██▊       | 328/1184 [00:04<00:11, 72.10it/s]Loading weights:  29%|██▉       | 344/1184 [00:04<00:09, 88.42it/s]Loading weights:  30%|███       | 359/1184 [00:04<00:08, 96.08it/s]Loading weights:  31%|███▏      | 370/1184 [00:04<00:09, 87.61it/s]Loading weights:  33%|███▎      | 386/1184 [00:04<00:08, 97.91it/s]Loading weights:  34%|███▎      | 397/1184 [00:05<00:08, 94.36it/s]Loading weights:  35%|███▍      | 414/1184 [00:05<00:07, 105.93it/s]Loading weights:  36%|███▌      | 425/1184 [00:05<00:07, 102.30it/s]Loading weights:  37%|███▋      | 436/1184 [00:05<00:07, 96.62it/s] Loading weights:  38%|███▊      | 452/1184 [00:05<00:06, 105.18it/s]Loading weights:  39%|███▉      | 466/1184 [00:05<00:06, 108.14it/s]Loading weights:  40%|████      | 477/1184 [00:05<00:07, 96.95it/s] Loading weights:  41%|████▏     | 491/1184 [00:06<00:06, 101.45it/s]Loading weights:  43%|████▎     | 504/1184 [00:06<00:06, 106.79it/s]Loading weights:  43%|████▎     | 515/1184 [00:06<00:06, 97.64it/s] Loading weights:  44%|████▍     | 525/1184 [00:06<00:08, 82.16it/s]Loading weights:  46%|████▌     | 542/1184 [00:06<00:06, 93.92it/s]Loading weights:  47%|████▋     | 552/1184 [00:06<00:06, 94.79it/s]Loading weights:  48%|████▊     | 571/1184 [00:06<00:05, 110.76it/s]Loading weights:  49%|████▉     | 583/1184 [00:06<00:06, 94.90it/s] Loading weights:  50%|█████     | 593/1184 [00:07<00:06, 84.87it/s]Loading weights:  52%|█████▏    | 611/1184 [00:07<00:05, 105.61it/s]Loading weights:  53%|█████▎    | 624/1184 [00:07<00:05, 111.07it/s]Loading weights:  54%|█████▎    | 636/1184 [00:07<00:05, 98.95it/s] Loading weights:  55%|█████▍    | 650/1184 [00:07<00:05, 103.52it/s]Loading weights:  56%|█████▌    | 663/1184 [00:07<00:05, 93.18it/s] Loading weights:  57%|█████▋    | 676/1184 [00:07<00:05, 99.28it/s]Loading weights:  58%|█████▊    | 687/1184 [00:08<00:05, 89.01it/s]Loading weights:  59%|█████▉    | 701/1184 [00:08<00:05, 93.65it/s]Loading weights:  60%|██████    | 715/1184 [00:08<00:04, 104.33it/s]Loading weights:  62%|██████▏   | 731/1184 [00:08<00:04, 110.88it/s]Loading weights:  63%|██████▎   | 743/1184 [00:08<00:04, 92.82it/s] Loading weights:  64%|██████▍   | 756/1184 [00:08<00:04, 97.31it/s]Loading weights:  65%|██████▍   | 769/1184 [00:08<00:04, 102.10it/s]Loading weights:  66%|██████▌   | 780/1184 [00:08<00:03, 101.11it/s]Loading weights:  67%|██████▋   | 791/1184 [00:09<00:04, 79.87it/s] Loading weights:  68%|██████▊   | 808/1184 [00:09<00:03, 97.00it/s]Loading weights:  69%|██████▉   | 819/1184 [00:09<00:04, 90.31it/s]Loading weights:  70%|███████   | 831/1184 [00:09<00:04, 83.91it/s]Loading weights:  71%|███████   | 840/1184 [00:09<00:04, 73.23it/s]Loading weights:  76%|███████▋  | 905/1184 [00:09<00:01, 196.67it/s]Loading weights:  96%|█████████▌| 1133/1184 [00:09<00:00, 683.31it/s]Loading weights: 100%|██████████| 1184/1184 [00:10<00:00, 118.30it/s]
+{"event": "startup_warmup", "seconds": 7.3722122819162905}
+{"event": "prefix", "anchor": "86d1a89477228111e8ce", "prefix": 0, "finished": false, "truncated": false, "seconds": 0.14324774593114853}
+{"event": "prefix", "anchor": "86d1a89477228111e8ce", "prefix": 16, "finished": false, "truncated": false, "seconds": 0.9076846642419696}
+{"event": "prefix", "anchor": "86d1a89477228111e8ce", "prefix": 64, "finished": false, "truncated": false, "seconds": 3.206221417989582}
+{"event": "prefix", "anchor": "86d1a89477228111e8ce", "prefix": 256, "finished": false, "truncated": false, "seconds": 12.254882423207164}
+{"event": "decode_progress", "anchor": "86d1a89477228111e8ce", "prefix": 512}
+{"event": "decode_progress", "anchor": "86d1a89477228111e8ce", "prefix": 768}
+{"event": "decode_progress", "anchor": "86d1a89477228111e8ce", "prefix": 1024}
+{"event": "decode_progress", "anchor": "86d1a89477228111e8ce", "prefix": 1280}
+{"event": "decode_progress", "anchor": "86d1a89477228111e8ce", "prefix": 1536}
+{"event": "decode_progress", "anchor": "86d1a89477228111e8ce", "prefix": 1792}
+{"event": "decode_progress", "anchor": "86d1a89477228111e8ce", "prefix": 2048}
+{"event": "decode_progress", "anchor": "86d1a89477228111e8ce", "prefix": 2304}
+{"event": "decode_progress", "anchor": "86d1a89477228111e8ce", "prefix": 2560}
+{"event": "decode_progress", "anchor": "86d1a89477228111e8ce", "prefix": 2816}
+{"event": "decode_progress", "anchor": "86d1a89477228111e8ce", "prefix": 3072}
+{"event": "decode_progress", "anchor": "86d1a89477228111e8ce", "prefix": 3328}
+{"event": "decode_progress", "anchor": "86d1a89477228111e8ce", "prefix": 3584}
+{"event": "decode_progress", "anchor": "86d1a89477228111e8ce", "prefix": 3840}
+{"event": "prefix", "anchor": "86d1a89477228111e8ce", "prefix": 3872, "finished": true, "truncated": false, "seconds": 181.37652879906818}
+{"event": "anchor_complete", "anchor": "86d1a89477228111e8ce", "shard": 1, "ordinal": 1, "total": 13, "verification": {"prefix_length": 16, "consumed_positions": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], "incremental_replay_relative_rmse": 0.014826268501361097, "future_invariance_relative_rmse": 0.0, "relative_rmse_limit": 0.05, "passed": true}}
+{"event": "prefix", "anchor": "d409852ad7291eb76ff3", "prefix": 0, "finished": false, "truncated": false, "seconds": 0.14120168518275023}
+{"event": "prefix", "anchor": "d409852ad7291eb76ff3", "prefix": 16, "finished": false, "truncated": false, "seconds": 0.8998426329344511}
+{"event": "prefix", "anchor": "d409852ad7291eb76ff3", "prefix": 64, "finished": false, "truncated": false, "seconds": 3.16888140514493}
+{"event": "prefix", "anchor": "d409852ad7291eb76ff3", "prefix": 256, "finished": false, "truncated": false, "seconds": 12.175123207271099}
+{"event": "decode_progress", "anchor": "d409852ad7291eb76ff3", "prefix": 512}
+{"event": "decode_progress", "anchor": "d409852ad7291eb76ff3", "prefix": 768}
+{"event": "decode_progress", "anchor": "d409852ad7291eb76ff3", "prefix": 1024}
+{"event": "decode_progress", "anchor": "d409852ad7291eb76ff3", "prefix": 1280}
+{"event": "decode_progress", "anchor": "d409852ad7291eb76ff3", "prefix": 1536}
+{"event": "decode_progress", "anchor": "d409852ad7291eb76ff3", "prefix": 1792}
+{"event": "prefix", "anchor": "d409852ad7291eb76ff3", "prefix": 2027, "finished": true, "truncated": false, "seconds": 94.94677817821503}
+{"event": "anchor_complete", "anchor": "d409852ad7291eb76ff3", "shard": 1, "ordinal": 2, "total": 13, "verification": null}
+{"event": "prefix", "anchor": "a4f161358964bf3825d5", "prefix": 0, "finished": false, "truncated": false, "seconds": 0.15192663902416825}
+{"event": "prefix", "anchor": "a4f161358964bf3825d5", "prefix": 16, "finished": false, "truncated": false, "seconds": 0.9184903330169618}
+{"event": "prefix", "anchor": "a4f161358964bf3825d5", "prefix": 64, "finished": false, "truncated": false, "seconds": 3.2028881879523396}
+{"event": "prefix", "anchor": "a4f161358964bf3825d5", "prefix": 256, "finished": false, "truncated": false, "seconds": 12.204484463203698}
+{"event": "decode_progress", "anchor": "a4f161358964bf3825d5", "prefix": 512}
+{"event": "decode_progress", "anchor": "a4f161358964bf3825d5", "prefix": 768}
+{"event": "decode_progress", "anchor": "a4f161358964bf3825d5", "prefix": 1024}
+{"event": "decode_progress", "anchor": "a4f161358964bf3825d5", "prefix": 1280}
+{"event": "decode_progress", "anchor": "a4f161358964bf3825d5", "prefix": 1536}
+{"event": "decode_progress", "anchor": "a4f161358964bf3825d5", "prefix": 1792}
+{"event": "decode_progress", "anchor": "a4f161358964bf3825d5", "prefix": 2048}
+{"event": "decode_progress", "anchor": "a4f161358964bf3825d5", "prefix": 2304}
+{"event": "decode_progress", "anchor": "a4f161358964bf3825d5", "prefix": 2560}
+{"event": "decode_progress", "anchor": "a4f161358964bf3825d5", "prefix": 2816}
+{"event": "prefix", "anchor": "a4f161358964bf3825d5", "prefix": 2874, "finished": true, "truncated": false, "seconds": 134.5190400951542}
+{"event": "anchor_complete", "anchor": "a4f161358964bf3825d5", "shard": 1, "ordinal": 3, "total": 13, "verification": null}
+{"event": "prefix", "anchor": "eaa17ddced73f3e9e06f", "prefix": 0, "finished": false, "truncated": false, "seconds": 0.14992694929242134}
+{"event": "prefix", "anchor": "eaa17ddced73f3e9e06f", "prefix": 16, "finished": false, "truncated": false, "seconds": 0.9241304979659617}
+{"event": "prefix", "anchor": "eaa17ddced73f3e9e06f", "prefix": 64, "finished": false, "truncated": false, "seconds": 3.1369744460098445}
+{"event": "prefix", "anchor": "eaa17ddced73f3e9e06f", "prefix": 256, "finished": false, "truncated": false, "seconds": 12.098539426922798}
+{"event": "decode_progress", "anchor": "eaa17ddced73f3e9e06f", "prefix": 512}
+{"event": "decode_progress", "anchor": "eaa17ddced73f3e9e06f", "prefix": 768}
+{"event": "decode_progress", "anchor": "eaa17ddced73f3e9e06f", "prefix": 1024}
+{"event": "decode_progress", "anchor": "eaa17ddced73f3e9e06f", "prefix": 1280}
+{"event": "decode_progress", "anchor": "eaa17ddced73f3e9e06f", "prefix": 1536}
+{"event": "decode_progress", "anchor": "eaa17ddced73f3e9e06f", "prefix": 1792}
+{"event": "prefix", "anchor": "eaa17ddced73f3e9e06f", "prefix": 1988, "finished": true, "truncated": false, "seconds": 92.67874796828255}
+{"event": "anchor_complete", "anchor": "eaa17ddced73f3e9e06f", "shard": 1, "ordinal": 4, "total": 13, "verification": null}
+{"event": "prefix", "anchor": "b790ceedaf32c8400a80", "prefix": 0, "finished": false, "truncated": false, "seconds": 0.14945902675390244}
+{"event": "prefix", "anchor": "b790ceedaf32c8400a80", "prefix": 16, "finished": false, "truncated": false, "seconds": 0.9543369677849114}
+{"event": "prefix", "anchor": "b790ceedaf32c8400a80", "prefix": 64, "finished": false, "truncated": false, "seconds": 3.2577002798207104}
+{"event": "prefix", "anchor": "b790ceedaf32c8400a80", "prefix": 256, "finished": false, "truncated": false, "seconds": 12.214033764787018}
+{"event": "decode_progress", "anchor": "b790ceedaf32c8400a80", "prefix": 512}
+{"event": "decode_progress", "anchor": "b790ceedaf32c8400a80", "prefix": 768}
+{"event": "decode_progress", "anchor": "b790ceedaf32c8400a80", "prefix": 1024}
+{"event": "decode_progress", "anchor": "b790ceedaf32c8400a80", "prefix": 1280}
+{"event": "decode_progress", "anchor": "b790ceedaf32c8400a80", "prefix": 1536}
+{"event": "decode_progress", "anchor": "b790ceedaf32c8400a80", "prefix": 1792}
+{"event": "decode_progress", "anchor": "b790ceedaf32c8400a80", "prefix": 2048}
+{"event": "decode_progress", "anchor": "b790ceedaf32c8400a80", "prefix": 2304}
+{"event": "decode_progress", "anchor": "b790ceedaf32c8400a80", "prefix": 2560}
+{"event": "decode_progress", "anchor": "b790ceedaf32c8400a80", "prefix": 2816}
+{"event": "decode_progress", "anchor": "b790ceedaf32c8400a80", "prefix": 3072}
+{"event": "prefix", "anchor": "b790ceedaf32c8400a80", "prefix": 3091, "finished": true, "truncated": false, "seconds": 144.4552335217595}
+{"event": "anchor_complete", "anchor": "b790ceedaf32c8400a80", "shard": 1, "ordinal": 5, "total": 13, "verification": null}
+{"event": "prefix", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 0, "finished": false, "truncated": false, "seconds": 0.15204968815669417}
+{"event": "prefix", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 16, "finished": false, "truncated": false, "seconds": 0.9144151802174747}
+{"event": "prefix", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 64, "finished": false, "truncated": false, "seconds": 3.2920532901771367}
+{"event": "prefix", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 256, "finished": false, "truncated": false, "seconds": 12.218952748924494}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 512}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 768}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 1024}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 1280}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 1536}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 1792}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 2048}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 2304}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 2560}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 2816}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 3072}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 3328}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 3584}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 3840}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 4096}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 4352}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 4608}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 4864}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 5120}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 5376}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 5632}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 5888}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 6144}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 6400}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 6656}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 6912}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 7168}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 7424}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 7680}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 7936}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 8192}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 8448}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 8704}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 8960}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 9216}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 9472}
+{"event": "decode_progress", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 9728}
+{"event": "prefix", "anchor": "1e40b2f786dc2a2b1e45", "prefix": 9754, "finished": true, "truncated": false, "seconds": 455.7270808131434}
+{"event": "anchor_complete", "anchor": "1e40b2f786dc2a2b1e45", "shard": 1, "ordinal": 6, "total": 13, "verification": null}
+{"event": "prefix", "anchor": "3e9a84dcbf81d87f284f", "prefix": 0, "finished": false, "truncated": false, "seconds": 0.14299646578729153}
+{"event": "prefix", "anchor": "3e9a84dcbf81d87f284f", "prefix": 16, "finished": false, "truncated": false, "seconds": 0.9320303658023477}
+{"event": "prefix", "anchor": "3e9a84dcbf81d87f284f", "prefix": 64, "finished": false, "truncated": false, "seconds": 3.2104753865860403}
+{"event": "prefix", "anchor": "3e9a84dcbf81d87f284f", "prefix": 256, "finished": false, "truncated": false, "seconds": 12.106581477914006}
+{"event": "decode_progress", "anchor": "3e9a84dcbf81d87f284f", "prefix": 512}
+{"event": "decode_progress", "anchor": "3e9a84dcbf81d87f284f", "prefix": 768}
+{"event": "decode_progress", "anchor": "3e9a84dcbf81d87f284f", "prefix": 1024}
+{"event": "decode_progress", "anchor": "3e9a84dcbf81d87f284f", "prefix": 1280}
+{"event": "decode_progress", "anchor": "3e9a84dcbf81d87f284f", "prefix": 1536}
+{"event": "decode_progress", "anchor": "3e9a84dcbf81d87f284f", "prefix": 1792}
+{"event": "decode_progress", "anchor": "3e9a84dcbf81d87f284f", "prefix": 2048}
+{"event": "decode_progress", "anchor": "3e9a84dcbf81d87f284f", "prefix": 2304}
+{"event": "decode_progress", "anchor": "3e9a84dcbf81d87f284f", "prefix": 2560}
+{"event": "decode_progress", "anchor": "3e9a84dcbf81d87f284f", "prefix": 2816}
+{"event": "decode_progress", "anchor": "3e9a84dcbf81d87f284f", "prefix": 3072}
+{"event": "decode_progress", "anchor": "3e9a84dcbf81d87f284f", "prefix": 3328}
+{"event": "prefix", "anchor": "3e9a84dcbf81d87f284f", "prefix": 3412, "finished": true, "truncated": false, "seconds": 159.14685037964955}
+{"event": "anchor_complete", "anchor": "3e9a84dcbf81d87f284f", "shard": 1, "ordinal": 7, "total": 13, "verification": null}
+{"event": "prefix", "anchor": "cd3087b9cd84f937e3d8", "prefix": 0, "finished": false, "truncated": false, "seconds": 0.14603473199531436}
+{"event": "prefix", "anchor": "cd3087b9cd84f937e3d8", "prefix": 16, "finished": false, "truncated": false, "seconds": 0.9249076712876558}
+{"event": "prefix", "anchor": "cd3087b9cd84f937e3d8", "prefix": 64, "finished": false, "truncated": false, "seconds": 3.3374710753560066}
+{"event": "prefix", "anchor": "cd3087b9cd84f937e3d8", "prefix": 256, "finished": false, "truncated": false, "seconds": 12.416285467334092}
+{"event": "decode_progress", "anchor": "cd3087b9cd84f937e3d8", "prefix": 512}
+{"event": "decode_progress", "anchor": "cd3087b9cd84f937e3d8", "prefix": 768}
+{"event": "decode_progress", "anchor": "cd3087b9cd84f937e3d8", "prefix": 1024}
+{"event": "decode_progress", "anchor": "cd3087b9cd84f937e3d8", "prefix": 1280}
+{"event": "decode_progress", "anchor": "cd3087b9cd84f937e3d8", "prefix": 1536}
+{"event": "decode_progress", "anchor": "cd3087b9cd84f937e3d8", "prefix": 1792}
+{"event": "decode_progress", "anchor": "cd3087b9cd84f937e3d8", "prefix": 2048}
+{"event": "decode_progress", "anchor": "cd3087b9cd84f937e3d8", "prefix": 2304}
+{"event": "decode_progress", "anchor": "cd3087b9cd84f937e3d8", "prefix": 2560}
+{"event": "decode_progress", "anchor": "cd3087b9cd84f937e3d8", "prefix": 2816}
+{"event": "decode_progress", "anchor": "cd3087b9cd84f937e3d8", "prefix": 3072}
+{"event": "decode_progress", "anchor": "cd3087b9cd84f937e3d8", "prefix": 3328}
+{"event": "decode_progress", "anchor": "cd3087b9cd84f937e3d8", "prefix": 3584}
+{"event": "prefix", "anchor": "cd3087b9cd84f937e3d8", "prefix": 3703, "finished": true, "truncated": false, "seconds": 171.92777880001813}
+{"event": "anchor_complete", "anchor": "cd3087b9cd84f937e3d8", "shard": 1, "ordinal": 8, "total": 13, "verification": null}
+{"event": "prefix", "anchor": "2add5eeecdd1632b7ea6", "prefix": 0, "finished": false, "truncated": false, "seconds": 0.14565672306343913}
+{"event": "prefix", "anchor": "2add5eeecdd1632b7ea6", "prefix": 16, "finished": false, "truncated": false, "seconds": 0.967160128057003}
+{"event": "prefix", "anchor": "2add5eeecdd1632b7ea6", "prefix": 64, "finished": false, "truncated": false, "seconds": 3.171970392111689}
+{"event": "prefix", "anchor": "2add5eeecdd1632b7ea6", "prefix": 256, "finished": false, "truncated": false, "seconds": 12.056143315974623}
+{"event": "decode_progress", "anchor": "2add5eeecdd1632b7ea6", "prefix": 512}
+{"event": "decode_progress", "anchor": "2add5eeecdd1632b7ea6", "prefix": 768}
+{"event": "decode_progress", "anchor": "2add5eeecdd1632b7ea6", "prefix": 1024}
+{"event": "decode_progress", "anchor": "2add5eeecdd1632b7ea6", "prefix": 1280}
+{"event": "decode_progress", "anchor": "2add5eeecdd1632b7ea6", "prefix": 1536}
+{"event": "decode_progress", "anchor": "2add5eeecdd1632b7ea6", "prefix": 1792}
+{"event": "decode_progress", "anchor": "2add5eeecdd1632b7ea6", "prefix": 2048}
+{"event": "decode_progress", "anchor": "2add5eeecdd1632b7ea6", "prefix": 2304}
+{"event": "decode_progress", "anchor": "2add5eeecdd1632b7ea6", "prefix": 2560}
+{"event": "decode_progress", "anchor": "2add5eeecdd1632b7ea6", "prefix": 2816}
+{"event": "prefix", "anchor": "2add5eeecdd1632b7ea6", "prefix": 2830, "finished": true, "truncated": false, "seconds": 129.85270035732538}
+{"event": "anchor_complete", "anchor": "2add5eeecdd1632b7ea6", "shard": 1, "ordinal": 9, "total": 13, "verification": null}
+{"event": "prefix", "anchor": "061dc3ea2ad923186f3a", "prefix": 0, "finished": false, "truncated": false, "seconds": 0.14565178891643882}
+{"event": "prefix", "anchor": "061dc3ea2ad923186f3a", "prefix": 16, "finished": false, "truncated": false, "seconds": 0.961468877736479}
+{"event": "prefix", "anchor": "061dc3ea2ad923186f3a", "prefix": 64, "finished": false, "truncated": false, "seconds": 3.1800921917892992}
+{"event": "prefix", "anchor": "061dc3ea2ad923186f3a", "prefix": 256, "finished": false, "truncated": false, "seconds": 11.979445972945541}
+{"event": "decode_progress", "anchor": "061dc3ea2ad923186f3a", "prefix": 512}
+{"event": "decode_progress", "anchor": "061dc3ea2ad923186f3a", "prefix": 768}
+{"event": "decode_progress", "anchor": "061dc3ea2ad923186f3a", "prefix": 1024}
+{"event": "decode_progress", "anchor": "061dc3ea2ad923186f3a", "prefix": 1280}
+{"event": "decode_progress", "anchor": "061dc3ea2ad923186f3a", "prefix": 1536}
+{"event": "decode_progress", "anchor": "061dc3ea2ad923186f3a", "prefix": 1792}
+{"event": "decode_progress", "anchor": "061dc3ea2ad923186f3a", "prefix": 2048}
+{"event": "decode_progress", "anchor": "061dc3ea2ad923186f3a", "prefix": 2304}
+{"event": "decode_progress", "anchor": "061dc3ea2ad923186f3a", "prefix": 2560}
+{"event": "decode_progress", "anchor": "061dc3ea2ad923186f3a", "prefix": 2816}
+{"event": "decode_progress", "anchor": "061dc3ea2ad923186f3a", "prefix": 3072}
+{"event": "prefix", "anchor": "061dc3ea2ad923186f3a", "prefix": 3305, "finished": true, "truncated": false, "seconds": 151.7180932960473}
+{"event": "anchor_complete", "anchor": "061dc3ea2ad923186f3a", "shard": 1, "ordinal": 10, "total": 13, "verification": null}
+{"event": "prefix", "anchor": "1747e5cb15799f9c021e", "prefix": 0, "finished": false, "truncated": false, "seconds": 0.14639092609286308}
+{"event": "prefix", "anchor": "1747e5cb15799f9c021e", "prefix": 16, "finished": false, "truncated": false, "seconds": 0.8988336129114032}
+{"event": "prefix", "anchor": "1747e5cb15799f9c021e", "prefix": 64, "finished": false, "truncated": false, "seconds": 3.1295939520932734}
+{"event": "prefix", "anchor": "1747e5cb15799f9c021e", "prefix": 256, "finished": false, "truncated": false, "seconds": 11.96156569197774}
+{"event": "decode_progress", "anchor": "1747e5cb15799f9c021e", "prefix": 512}
+{"event": "decode_progress", "anchor": "1747e5cb15799f9c021e", "prefix": 768}
+{"event": "decode_progress", "anchor": "1747e5cb15799f9c021e", "prefix": 1024}
+{"event": "decode_progress", "anchor": "1747e5cb15799f9c021e", "prefix": 1280}
+{"event": "decode_progress", "anchor": "1747e5cb15799f9c021e", "prefix": 1536}
+{"event": "decode_progress", "anchor": "1747e5cb15799f9c021e", "prefix": 1792}
+{"event": "decode_progress", "anchor": "1747e5cb15799f9c021e", "prefix": 2048}
+{"event": "decode_progress", "anchor": "1747e5cb15799f9c021e", "prefix": 2304}
+{"event": "decode_progress", "anchor": "1747e5cb15799f9c021e", "prefix": 2560}
+{"event": "decode_progress", "anchor": "1747e5cb15799f9c021e", "prefix": 2816}
+{"event": "decode_progress", "anchor": "1747e5cb15799f9c021e", "prefix": 3072}
+{"event": "decode_progress", "anchor": "1747e5cb15799f9c021e", "prefix": 3328}
+{"event": "decode_progress", "anchor": "1747e5cb15799f9c021e", "prefix": 3584}
+{"event": "decode_progress", "anchor": "1747e5cb15799f9c021e", "prefix": 3840}
+{"event": "decode_progress", "anchor": "1747e5cb15799f9c021e", "prefix": 4096}
+{"event": "prefix", "anchor": "1747e5cb15799f9c021e", "prefix": 4139, "finished": true, "truncated": false, "seconds": 190.14067160291597}
+{"event": "anchor_complete", "anchor": "1747e5cb15799f9c021e", "shard": 1, "ordinal": 11, "total": 13, "verification": null}
+{"event": "prefix", "anchor": "fc38f39dd5efdbb88a2a", "prefix": 0, "finished": false, "truncated": false, "seconds": 0.14582431176677346}
+{"event": "prefix", "anchor": "fc38f39dd5efdbb88a2a", "prefix": 16, "finished": false, "truncated": false, "seconds": 0.902619217056781}
+{"event": "prefix", "anchor": "fc38f39dd5efdbb88a2a", "prefix": 64, "finished": false, "truncated": false, "seconds": 3.1214051940478384}
+{"event": "prefix", "anchor": "fc38f39dd5efdbb88a2a", "prefix": 256, "finished": false, "truncated": false, "seconds": 11.931678633671254}
+{"event": "decode_progress", "anchor": "fc38f39dd5efdbb88a2a", "prefix": 512}
+{"event": "decode_progress", "anchor": "fc38f39dd5efdbb88a2a", "prefix": 768}
+{"event": "decode_progress", "anchor": "fc38f39dd5efdbb88a2a", "prefix": 1024}
+{"event": "decode_progress", "anchor": "fc38f39dd5efdbb88a2a", "prefix": 1280}
+{"event": "decode_progress", "anchor": "fc38f39dd5efdbb88a2a", "prefix": 1536}
+{"event": "decode_progress", "anchor": "fc38f39dd5efdbb88a2a", "prefix": 1792}
+{"event": "decode_progress", "anchor": "fc38f39dd5efdbb88a2a", "prefix": 2048}
+{"event": "decode_progress", "anchor": "fc38f39dd5efdbb88a2a", "prefix": 2304}
+{"event": "decode_progress", "anchor": "fc38f39dd5efdbb88a2a", "prefix": 2560}
+{"event": "prefix", "anchor": "fc38f39dd5efdbb88a2a", "prefix": 2655, "finished": true, "truncated": false, "seconds": 121.35386964399368}
+{"event": "anchor_complete", "anchor": "fc38f39dd5efdbb88a2a", "shard": 1, "ordinal": 12, "total": 13, "verification": null}
+{"event": "prefix", "anchor": "f32dba2f350984c35cfd", "prefix": 0, "finished": false, "truncated": false, "seconds": 0.1488844291307032}
+{"event": "prefix", "anchor": "f32dba2f350984c35cfd", "prefix": 16, "finished": false, "truncated": false, "seconds": 0.9267550851218402}
+{"event": "prefix", "anchor": "f32dba2f350984c35cfd", "prefix": 64, "finished": false, "truncated": false, "seconds": 3.16555592790246}
+{"event": "prefix", "anchor": "f32dba2f350984c35cfd", "prefix": 256, "finished": false, "truncated": false, "seconds": 12.00730668194592}
+{"event": "decode_progress", "anchor": "f32dba2f350984c35cfd", "prefix": 512}
+{"event": "decode_progress", "anchor": "f32dba2f350984c35cfd", "prefix": 768}
+{"event": "decode_progress", "anchor": "f32dba2f350984c35cfd", "prefix": 1024}
+{"event": "decode_progress", "anchor": "f32dba2f350984c35cfd", "prefix": 1280}
+{"event": "decode_progress", "anchor": "f32dba2f350984c35cfd", "prefix": 1536}
+{"event": "decode_progress", "anchor": "f32dba2f350984c35cfd", "prefix": 1792}
+{"event": "decode_progress", "anchor": "f32dba2f350984c35cfd", "prefix": 2048}
+{"event": "decode_progress", "anchor": "f32dba2f350984c35cfd", "prefix": 2304}
+{"event": "decode_progress", "anchor": "f32dba2f350984c35cfd", "prefix": 2560}
+{"event": "decode_progress", "anchor": "f32dba2f350984c35cfd", "prefix": 2816}
+{"event": "decode_progress", "anchor": "f32dba2f350984c35cfd", "prefix": 3072}
+{"event": "decode_progress", "anchor": "f32dba2f350984c35cfd", "prefix": 3328}
+{"event": "decode_progress", "anchor": "f32dba2f350984c35cfd", "prefix": 3584}
+{"event": "decode_progress", "anchor": "f32dba2f350984c35cfd", "prefix": 3840}
+{"event": "decode_progress", "anchor": "f32dba2f350984c35cfd", "prefix": 4096}
+{"event": "decode_progress", "anchor": "f32dba2f350984c35cfd", "prefix": 4352}
+{"event": "decode_progress", "anchor": "f32dba2f350984c35cfd", "prefix": 4608}
+{"event": "decode_progress", "anchor": "f32dba2f350984c35cfd", "prefix": 4864}
+{"event": "decode_progress", "anchor": "f32dba2f350984c35cfd", "prefix": 5120}
+{"event": "decode_progress", "anchor": "f32dba2f350984c35cfd", "prefix": 5376}
+{"event": "decode_progress", "anchor": "f32dba2f350984c35cfd", "prefix": 5632}
+{"event": "decode_progress", "anchor": "f32dba2f350984c35cfd", "prefix": 5888}
+{"event": "decode_progress", "anchor": "f32dba2f350984c35cfd", "prefix": 6144}
+{"event": "prefix", "anchor": "f32dba2f350984c35cfd", "prefix": 6187, "finished": true, "truncated": false, "seconds": 281.5548603828065}
+{"event": "anchor_complete", "anchor": "f32dba2f350984c35cfd", "shard": 1, "ordinal": 13, "total": 13, "verification": null}

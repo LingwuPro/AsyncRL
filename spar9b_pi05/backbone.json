@@ -1,0 +1,7 @@
+{
+  "backend": "spar",
+  "actor": "pi05",
+  "reasoner": "spar_think",
+  "interval": 4,
+  "budget": 512
+}

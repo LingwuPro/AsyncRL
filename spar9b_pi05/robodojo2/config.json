@@ -1,0 +1,15 @@
+{
+  "sim": "robodojo",
+  "checkpoint": "pi05_robodojo",
+  "pi_config": "pi05_x5",
+  "seeds": [
+    0,
+    1
+  ],
+  "batch": 256,
+  "updates": 30000,
+  "horizon": 50,
+  "action_dim": 14,
+  "hz": 25,
+  "layout": "robodojo2"
+}

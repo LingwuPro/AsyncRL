@@ -1,0 +1,10 @@
+{
+  "optimizer_updates": 200,
+  "planned_optimizer_updates": 30000,
+  "checkpoint": "/mnt/dolphinfs/ssd_pool/docker/user/hadoop-mlm-hlsc/hadoop-mlm/zhaochen/AsyncRL/work_dirs/runs/C_seed1/checkpoint.pkl",
+  "checkpoint_step": 200,
+  "training_complete": false,
+  "evaluation_status": "not_run",
+  "condition": "C",
+  "seed": 1
+}

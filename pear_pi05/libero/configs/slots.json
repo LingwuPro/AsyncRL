@@ -1,0 +1,8 @@
+{
+  "B_seed0": {"condition": "B", "gpu": 1},
+  "C_seed0": {"condition": "C", "gpu": 2},
+  "D_seed0": {"condition": "D", "gpu": 3},
+  "B_seed1": {"condition": "B", "gpu": 5},
+  "C_seed1": {"condition": "C", "gpu": 6},
+  "D_seed1": {"condition": "D", "gpu": 7}
+}

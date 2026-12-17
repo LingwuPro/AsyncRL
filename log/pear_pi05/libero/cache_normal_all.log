@@ -1,0 +1,361 @@
+{"event": "started", "gpu": 0, "pid": 110345, "command": ["/mnt/dolphinfs/ssd_pool/docker/user/hadoop-mlm-hlsc/hadoop-mlm/zhaochen/AsyncRL/.venv-s2/bin/python", "-u", "cache.py", "--shard", "0", "--shards", "8"], "log": "work_dirs/logs/cache_gpu0.log"}
+{"event": "started", "gpu": 1, "pid": 110346, "command": ["/mnt/dolphinfs/ssd_pool/docker/user/hadoop-mlm-hlsc/hadoop-mlm/zhaochen/AsyncRL/.venv-s2/bin/python", "-u", "cache.py", "--shard", "1", "--shards", "8"], "log": "work_dirs/logs/cache_gpu1.log"}
+{"event": "started", "gpu": 2, "pid": 110347, "command": ["/mnt/dolphinfs/ssd_pool/docker/user/hadoop-mlm-hlsc/hadoop-mlm/zhaochen/AsyncRL/.venv-s2/bin/python", "-u", "cache.py", "--shard", "2", "--shards", "8"], "log": "work_dirs/logs/cache_gpu2.log"}
+{"event": "started", "gpu": 3, "pid": 110348, "command": ["/mnt/dolphinfs/ssd_pool/docker/user/hadoop-mlm-hlsc/hadoop-mlm/zhaochen/AsyncRL/.venv-s2/bin/python", "-u", "cache.py", "--shard", "3", "--shards", "8"], "log": "work_dirs/logs/cache_gpu3.log"}
+{"event": "started", "gpu": 4, "pid": 110349, "command": ["/mnt/dolphinfs/ssd_pool/docker/user/hadoop-mlm-hlsc/hadoop-mlm/zhaochen/AsyncRL/.venv-s2/bin/python", "-u", "cache.py", "--shard", "4", "--shards", "8"], "log": "work_dirs/logs/cache_gpu4.log"}
+{"event": "started", "gpu": 5, "pid": 110350, "command": ["/mnt/dolphinfs/ssd_pool/docker/user/hadoop-mlm-hlsc/hadoop-mlm/zhaochen/AsyncRL/.venv-s2/bin/python", "-u", "cache.py", "--shard", "5", "--shards", "8"], "log": "work_dirs/logs/cache_gpu5.log"}
+{"event": "started", "gpu": 6, "pid": 110351, "command": ["/mnt/dolphinfs/ssd_pool/docker/user/hadoop-mlm-hlsc/hadoop-mlm/zhaochen/AsyncRL/.venv-s2/bin/python", "-u", "cache.py", "--shard", "6", "--shards", "8"], "log": "work_dirs/logs/cache_gpu6.log"}
+{"event": "started", "gpu": 7, "pid": 110352, "command": ["/mnt/dolphinfs/ssd_pool/docker/user/hadoop-mlm-hlsc/hadoop-mlm/zhaochen/AsyncRL/.venv-s2/bin/python", "-u", "cache.py", "--shard", "7", "--shards", "8"], "log": "work_dirs/logs/cache_gpu7.log"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "starting"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "starting"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "starting"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "starting"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": null, "last_output": "starting"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "starting"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "starting"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "starting"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"7e9ebe7156fdfcab1a50\", \"prefix\": 64, \"finished\": false, \"truncated\": false, \"seconds\": 3.177621663082391}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"86d1a89477228111e8ce\", \"prefix\": 64, \"finished\": false, \"truncated\": false, \"seconds\": 3.206221417989582}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"5ac306dcbf96c1b654f9\", \"prefix\": 64, \"finished\": false, \"truncated\": false, \"seconds\": 3.2172449892386794}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"2bede9b362f84b9df972\", \"prefix\": 64, \"finished\": false, \"truncated\": false, \"seconds\": 3.2748609976843}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"e8de6ae0c018db3ad583\", \"prefix\": 64, \"finished\": false, \"truncated\": false, \"seconds\": 3.2573987250216305}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"fe26523a7262b338c02a\", \"prefix\": 64, \"finished\": false, \"truncated\": false, \"seconds\": 3.2314649671316147}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"775fefe9824bbfce50e5\", \"prefix\": 64, \"finished\": false, \"truncated\": false, \"seconds\": 3.3442332833074033}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"f95a68731ee3bd57c442\", \"prefix\": 64, \"finished\": false, \"truncated\": false, \"seconds\": 3.3201736230403185}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"7e9ebe7156fdfcab1a50\", \"prefix\": 1280}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"86d1a89477228111e8ce\", \"prefix\": 1280}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"5ac306dcbf96c1b654f9\", \"prefix\": 1280}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"2bede9b362f84b9df972\", \"prefix\": 1280}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"e8de6ae0c018db3ad583\", \"prefix\": 1280}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"fe26523a7262b338c02a\", \"prefix\": 1280}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"775fefe9824bbfce50e5\", \"prefix\": 1280}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"f95a68731ee3bd57c442\", \"prefix\": 1280}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"7e9ebe7156fdfcab1a50\", \"prefix\": 2560}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"86d1a89477228111e8ce\", \"prefix\": 2560}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"5ac306dcbf96c1b654f9\", \"prefix\": 2560}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"870098d214d22bdc1d73\", \"prefix\": 512}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"8c25627b97469220184d\", \"prefix\": 512}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"fe26523a7262b338c02a\", \"prefix\": 2560}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"775fefe9824bbfce50e5\", \"prefix\": 2560}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"f95a68731ee3bd57c442\", \"prefix\": 2560}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"0568804b85b7bdbfc77b\", \"prefix\": 1024}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"d409852ad7291eb76ff3\", \"prefix\": 64, \"finished\": false, \"truncated\": false, \"seconds\": 3.16888140514493}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"e8ba18633e1df5c22ff9\", \"prefix\": 256, \"finished\": false, \"truncated\": false, \"seconds\": 12.1608816543594}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"870098d214d22bdc1d73\", \"prefix\": 1792}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"8c25627b97469220184d\", \"prefix\": 1792}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"6e08c483d171c464f1ad\", \"prefix\": 768}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"2b8e2cc298e1c9f801bc\", \"prefix\": 512}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"b4a552f3347ef63ada75\", \"prefix\": 1024}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"fcb8fe30aa8ae7a54af2\", \"prefix\": 256, \"finished\": false, \"truncated\": false, \"seconds\": 12.011250691022724}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"d409852ad7291eb76ff3\", \"prefix\": 1280}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"e8ba18633e1df5c22ff9\", \"prefix\": 1536}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"4dc4e4ea3e7cd5ce7366\", \"prefix\": 512}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"ddd5ca9937c4eb14946f\", \"prefix\": 768}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"e146635dcb8b9c8fb138\", \"prefix\": 256, \"finished\": false, \"truncated\": false, \"seconds\": 12.321675674058497}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"2b8e2cc298e1c9f801bc\", \"prefix\": 1792}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"b4a552f3347ef63ada75\", \"prefix\": 2304}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"fcb8fe30aa8ae7a54af2\", \"prefix\": 1536}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"a4f161358964bf3825d5\", \"prefix\": 512}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"e8ba18633e1df5c22ff9\", \"prefix\": 2816}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"4dc4e4ea3e7cd5ce7366\", \"prefix\": 2048}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"0093155e3266dc41d58a\", \"prefix\": 64, \"finished\": false, \"truncated\": false, \"seconds\": 3.2184824752621353}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"e146635dcb8b9c8fb138\", \"prefix\": 1536}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"121e392baaf98970db7a\", \"prefix\": 1024}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"049dc416ded349fe3808\", \"prefix\": 64, \"finished\": false, \"truncated\": false, \"seconds\": 3.2859036326408386}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"fcb8fe30aa8ae7a54af2\", \"prefix\": 2816}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"a4f161358964bf3825d5\", \"prefix\": 1792}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"e8ba18633e1df5c22ff9\", \"prefix\": 4352}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"bd15acd46f7b503fe2c3\", \"prefix\": 1024}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"0093155e3266dc41d58a\", \"prefix\": 1280}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"e146635dcb8b9c8fb138\", \"prefix\": 2816}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"121e392baaf98970db7a\", \"prefix\": 2304}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"049dc416ded349fe3808\", \"prefix\": 1280}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"117cdc4bc0332ea5ac0d\", \"prefix\": 512}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"eaa17ddced73f3e9e06f\", \"prefix\": 256, \"finished\": false, \"truncated\": false, \"seconds\": 12.098539426922798}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"e8ba18633e1df5c22ff9\", \"prefix\": 5632}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"bd15acd46f7b503fe2c3\", \"prefix\": 2304}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"3d1782efb86fbcda4776\", \"prefix\": 768}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"e146635dcb8b9c8fb138\", \"prefix\": 4096}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"121e392baaf98970db7a\", \"prefix\": 3328}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"049dc416ded349fe3808\", \"prefix\": 2560}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"117cdc4bc0332ea5ac0d\", \"prefix\": 1792}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"eaa17ddced73f3e9e06f\", \"prefix\": 1536}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"5679b18f7d76d8e62dc9\", \"prefix\": 768}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"bd15acd46f7b503fe2c3\", \"prefix\": 3584}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"5a95b092b3697ed5031c\", \"prefix\": 512}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"e146635dcb8b9c8fb138\", \"prefix\": 5376}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"3611283c82f9e68e5a9c\", \"prefix\": 64, \"finished\": false, \"truncated\": false, \"seconds\": 3.3200714653357863}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"e073092aed027c5e0d2a\", \"prefix\": 1024}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"117cdc4bc0332ea5ac0d\", \"prefix\": 3072}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"b790ceedaf32c8400a80\", \"prefix\": 768}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"22ef1d8b667f58a6937f\", \"prefix\": 64, \"finished\": false, \"truncated\": false, \"seconds\": 3.188977344892919}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"bd15acd46f7b503fe2c3\", \"prefix\": 4864}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"5a95b092b3697ed5031c\", \"prefix\": 1792}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"e146635dcb8b9c8fb138\", \"prefix\": 6656}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"3611283c82f9e68e5a9c\", \"prefix\": 1280}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"e073092aed027c5e0d2a\", \"prefix\": 2304}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"117cdc4bc0332ea5ac0d\", \"prefix\": 4352}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"b790ceedaf32c8400a80\", \"prefix\": 2048}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"22ef1d8b667f58a6937f\", \"prefix\": 1536}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"bd15acd46f7b503fe2c3\", \"prefix\": 6144}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"5a95b092b3697ed5031c\", \"prefix\": 3072}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"e146635dcb8b9c8fb138\", \"prefix\": 7936}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"a9995d1b1333df682228\", \"prefix\": 512}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"04951aaf0b4297f743fb\", \"prefix\": 256, \"finished\": false, \"truncated\": false, \"seconds\": 12.395743565168232}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"117cdc4bc0332ea5ac0d\", \"prefix\": 5632}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"1e40b2f786dc2a2b1e45\", \"prefix\": 256, \"finished\": false, \"truncated\": false, \"seconds\": 12.218952748924494}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"22ef1d8b667f58a6937f\", \"prefix\": 2816}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"bd15acd46f7b503fe2c3\", \"prefix\": 7424}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"5a95b092b3697ed5031c\", \"prefix\": 4352}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"e146635dcb8b9c8fb138\", \"prefix\": 9216}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"a9995d1b1333df682228\", \"prefix\": 1792}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"04951aaf0b4297f743fb\", \"prefix\": 1536}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"117cdc4bc0332ea5ac0d\", \"prefix\": 6912}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"1e40b2f786dc2a2b1e45\", \"prefix\": 1536}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"22ef1d8b667f58a6937f\", \"prefix\": 4096}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"bd15acd46f7b503fe2c3\", \"prefix\": 8704}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"453e5403e8ddbbfbb67e\", \"prefix\": 256, \"finished\": false, \"truncated\": false, \"seconds\": 12.498815667815506}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"e146635dcb8b9c8fb138\", \"prefix\": 10496}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"a9995d1b1333df682228\", \"prefix\": 3072}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"04951aaf0b4297f743fb\", \"prefix\": 2816}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"60e9b0c28330d7a700ed\", \"prefix\": 1024}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"1e40b2f786dc2a2b1e45\", \"prefix\": 2816}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"6c13a158e476aa340054\", \"prefix\": 512}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"bd15acd46f7b503fe2c3\", \"prefix\": 9984}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"453e5403e8ddbbfbb67e\", \"prefix\": 1536}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"e146635dcb8b9c8fb138\", \"prefix\": 11776}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"677266d2305d0814d099\", \"prefix\": 512}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"e2204b6a55d7ecdcd0c4\", \"prefix\": 768}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"60e9b0c28330d7a700ed\", \"prefix\": 2304}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"1e40b2f786dc2a2b1e45\", \"prefix\": 4096}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"6c13a158e476aa340054\", \"prefix\": 1792}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"bd15acd46f7b503fe2c3\", \"prefix\": 11264}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"76cf59701bf5dec00070\", \"prefix\": 768}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"e33f628adebd10b803b5\", \"prefix\": 256, \"finished\": false, \"truncated\": false, \"seconds\": 12.272739227861166}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"677266d2305d0814d099\", \"prefix\": 1792}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"e2204b6a55d7ecdcd0c4\", \"prefix\": 2048}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"7e9218ce6e311d137513\", \"prefix\": 1024}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"1e40b2f786dc2a2b1e45\", \"prefix\": 5376}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"8fade4438a03cb520968\", \"prefix\": 512}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"bd15acd46f7b503fe2c3\", \"prefix\": 12544}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"76cf59701bf5dec00070\", \"prefix\": 2048}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"e33f628adebd10b803b5\", \"prefix\": 1536}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"677266d2305d0814d099\", \"prefix\": 3072}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"e2204b6a55d7ecdcd0c4\", \"prefix\": 3328}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"7e9218ce6e311d137513\", \"prefix\": 2560}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"1e40b2f786dc2a2b1e45\", \"prefix\": 6656}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"8fade4438a03cb520968\", \"prefix\": 1792}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"bd15acd46f7b503fe2c3\", \"prefix\": 13824}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"c044b2ac1fb000e0c2eb\", \"prefix\": 512}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"01d35c29ce6bc5d0e357\", \"prefix\": 512}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"677266d2305d0814d099\", \"prefix\": 4352}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"6044d66a72688256d601\", \"prefix\": 768}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"df03b24dac07a37b3d27\", \"prefix\": 256, \"finished\": false, \"truncated\": false, \"seconds\": 12.15650444664061}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"1e40b2f786dc2a2b1e45\", \"prefix\": 7936}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"8fade4438a03cb520968\", \"prefix\": 3072}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"bd15acd46f7b503fe2c3\", \"prefix\": 15104}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"c044b2ac1fb000e0c2eb\", \"prefix\": 1792}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"01d35c29ce6bc5d0e357\", \"prefix\": 1792}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"384153d266c8cc13458d\", \"prefix\": 256, \"finished\": false, \"truncated\": false, \"seconds\": 12.438673932105303}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"6044d66a72688256d601\", \"prefix\": 2048}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"df03b24dac07a37b3d27\", \"prefix\": 1536}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"1e40b2f786dc2a2b1e45\", \"prefix\": 9216}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"8fade4438a03cb520968\", \"prefix\": 4352}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"56a28bdb5f01fd298e01\", \"prefix\": 512}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"ac5c790b00596088d202\", \"prefix\": 256, \"finished\": false, \"truncated\": false, \"seconds\": 12.39116283506155}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"89cbe0623dba71397ca6\", \"prefix\": 768}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"384153d266c8cc13458d\", \"prefix\": 1536}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"6044d66a72688256d601\", \"prefix\": 3328}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"df03b24dac07a37b3d27\", \"prefix\": 2816}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"3e9a84dcbf81d87f284f\", \"prefix\": 768}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"072187e501d22c26b1cf\", \"prefix\": 768}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"56a28bdb5f01fd298e01\", \"prefix\": 1792}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"83a4ea533ca55d8a7a77\", \"prefix\": 0, \"finished\": false, \"truncated\": false, \"seconds\": 0.15126518299803138}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"3eb4572d46b65da42346\", \"prefix\": 512}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"ec0b5b67821c5037b22c\", \"prefix\": 1024}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"2aa349816f0267bbd948\", \"prefix\": 1024}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"417019d9409eedd2aa0f\", \"prefix\": 256, \"finished\": false, \"truncated\": false, \"seconds\": 12.322051738854498}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"3e9a84dcbf81d87f284f\", \"prefix\": 2048}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"072187e501d22c26b1cf\", \"prefix\": 2048}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"56a28bdb5f01fd298e01\", \"prefix\": 3072}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"83a4ea533ca55d8a7a77\", \"prefix\": 1024}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"3eb4572d46b65da42346\", \"prefix\": 1792}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"ec0b5b67821c5037b22c\", \"prefix\": 2304}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"2aa349816f0267bbd948\", \"prefix\": 2304}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"417019d9409eedd2aa0f\", \"prefix\": 1536}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"cd3087b9cd84f937e3d8\", \"prefix\": 64, \"finished\": false, \"truncated\": false, \"seconds\": 3.3374710753560066}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"072187e501d22c26b1cf\", \"prefix\": 3328}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"ee32c172d60178f2d477\", \"prefix\": 768}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"83a4ea533ca55d8a7a77\", \"prefix\": 2304}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"3280e44a93116c5a82b1\", \"prefix\": 256, \"finished\": false, \"truncated\": false, \"seconds\": 12.300949294585735}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"0569073e4c00a0c7cbb7\", \"prefix\": 256, \"finished\": false, \"truncated\": false, \"seconds\": 12.627670933958143}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"2aa349816f0267bbd948\", \"prefix\": 3584}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"417019d9409eedd2aa0f\", \"prefix\": 2816}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"cd3087b9cd84f937e3d8\", \"prefix\": 1280}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"14757a0aea5bb51768de\", \"prefix\": 768}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"ee32c172d60178f2d477\", \"prefix\": 2048}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"91a5598df0ad1fee1bb7\", \"prefix\": 512}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"9164fe04135c134269a7\", \"prefix\": 64, \"finished\": false, \"truncated\": false, \"seconds\": 3.184247531928122}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"0569073e4c00a0c7cbb7\", \"prefix\": 1280}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"3bcd2b01ce8d9302e24f\", \"prefix\": 256, \"finished\": false, \"truncated\": false, \"seconds\": 12.427020871080458}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"4f90469340ec378786a7\", \"prefix\": 768}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"cd3087b9cd84f937e3d8\", \"prefix\": 2560}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"14757a0aea5bb51768de\", \"prefix\": 2048}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"ee32c172d60178f2d477\", \"prefix\": 3328}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"91a5598df0ad1fee1bb7\", \"prefix\": 1792}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"9164fe04135c134269a7\", \"prefix\": 1280}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"0569073e4c00a0c7cbb7\", \"prefix\": 2560}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"3bcd2b01ce8d9302e24f\", \"prefix\": 1536}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"6991bacddbf4d7289211\", \"prefix\": 64, \"finished\": false, \"truncated\": false, \"seconds\": 3.1531441379338503}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"2add5eeecdd1632b7ea6\", \"prefix\": 256, \"finished\": false, \"truncated\": false, \"seconds\": 12.056143315974623}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"14757a0aea5bb51768de\", \"prefix\": 3328}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"214fd9fec4e49f30b59b\", \"prefix\": 768}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"91a5598df0ad1fee1bb7\", \"shard\": 4, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"fe183a793ac42393fa96\", \"prefix\": 768}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"4ae8c6af0fa21b11dbb6\", \"prefix\": 1024}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"c448ca565b3878aa0259\", \"prefix\": 256, \"finished\": false, \"truncated\": false, \"seconds\": 12.321550379041582}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"6991bacddbf4d7289211\", \"prefix\": 1280}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"2add5eeecdd1632b7ea6\", \"prefix\": 1536}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"5b056f4a1bfc2101cebf\", \"prefix\": 512}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"214fd9fec4e49f30b59b\", \"prefix\": 2048}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"91a5598df0ad1fee1bb7\", \"shard\": 4, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"fe183a793ac42393fa96\", \"prefix\": 2048}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"4ae8c6af0fa21b11dbb6\", \"prefix\": 2304}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"c448ca565b3878aa0259\", \"prefix\": 1536}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"ddbc79684f1d619149a8\", \"prefix\": 512}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"061dc3ea2ad923186f3a\", \"prefix\": 64, \"finished\": false, \"truncated\": false, \"seconds\": 3.1800921917892992}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"5b056f4a1bfc2101cebf\", \"prefix\": 1792}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"214fd9fec4e49f30b59b\", \"prefix\": 3328}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"91a5598df0ad1fee1bb7\", \"shard\": 4, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"fe183a793ac42393fa96\", \"prefix\": 3328}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"f86655ea2ddcbedd9281\", \"prefix\": 256, \"finished\": false, \"truncated\": false, \"seconds\": 12.41411944385618}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"c448ca565b3878aa0259\", \"prefix\": 2816}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"ddbc79684f1d619149a8\", \"prefix\": 1792}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"061dc3ea2ad923186f3a\", \"prefix\": 1280}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"5b056f4a1bfc2101cebf\", \"prefix\": 3072}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"e37f02fa0bbbf0d09721\", \"prefix\": 768}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"91a5598df0ad1fee1bb7\", \"shard\": 4, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"28b06b8f8c0576a7affa\", \"prefix\": 1024}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"f86655ea2ddcbedd9281\", \"prefix\": 1536}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"c448ca565b3878aa0259\", \"prefix\": 4096}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"ddbc79684f1d619149a8\", \"prefix\": 3072}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"061dc3ea2ad923186f3a\", \"prefix\": 2560}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"40c978b2b8d51781566a\", \"prefix\": 512}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"e37f02fa0bbbf0d09721\", \"prefix\": 2048}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"91a5598df0ad1fee1bb7\", \"shard\": 4, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"28b06b8f8c0576a7affa\", \"prefix\": 2304}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"2d95d6fd4479ae1bece5\", \"prefix\": 768}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"c448ca565b3878aa0259\", \"prefix\": 5376}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"ddbc79684f1d619149a8\", \"prefix\": 4352}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"1747e5cb15799f9c021e\", \"prefix\": 512}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"40c978b2b8d51781566a\", \"prefix\": 1792}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"e37f02fa0bbbf0d09721\", \"prefix\": 3328}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"91a5598df0ad1fee1bb7\", \"shard\": 4, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"b8f5605762b772412298\", \"prefix\": 768}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"2d95d6fd4479ae1bece5\", \"prefix\": 2048}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"f6dce68e669647fb96b0\", \"prefix\": 768}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"eef786dd476633a11f0c\", \"prefix\": 768}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"1747e5cb15799f9c021e\", \"prefix\": 1792}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"6005d051fce1c4f90d9b\", \"prefix\": 512}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"e37f02fa0bbbf0d09721\", \"prefix\": 4608}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"91a5598df0ad1fee1bb7\", \"shard\": 4, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"b8f5605762b772412298\", \"prefix\": 2048}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"2d95d6fd4479ae1bece5\", \"prefix\": 3328}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"f6dce68e669647fb96b0\", \"prefix\": 2048}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"eef786dd476633a11f0c\", \"prefix\": 2048}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"1747e5cb15799f9c021e\", \"prefix\": 3072}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"6005d051fce1c4f90d9b\", \"prefix\": 1792}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"fcd30c8d1d5c0ceca535\", \"prefix\": 1024}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"91a5598df0ad1fee1bb7\", \"shard\": 4, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"b8f5605762b772412298\", \"prefix\": 3328}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"2d95d6fd4479ae1bece5\", \"shard\": 6, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"3567e504b6b1ce66a838\", \"prefix\": 64, \"finished\": false, \"truncated\": false, \"seconds\": 3.229376363568008}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"eef786dd476633a11f0c\", \"prefix\": 3328}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"fc38f39dd5efdbb88a2a\", \"prefix\": 256, \"finished\": false, \"truncated\": false, \"seconds\": 11.931678633671254}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"6005d051fce1c4f90d9b\", \"prefix\": 3072}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"115e7f5deaa4d37ad717\", \"prefix\": 768}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"91a5598df0ad1fee1bb7\", \"shard\": 4, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"b8f5605762b772412298\", \"prefix\": 4608}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"2d95d6fd4479ae1bece5\", \"shard\": 6, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"3567e504b6b1ce66a838\", \"prefix\": 1280}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"4e55825f24cbd2163105\", \"prefix\": 1024}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"fc38f39dd5efdbb88a2a\", \"prefix\": 1792}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"6005d051fce1c4f90d9b\", \"prefix\": 4352}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"115e7f5deaa4d37ad717\", \"prefix\": 2048}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"91a5598df0ad1fee1bb7\", \"shard\": 4, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"b8f5605762b772412298\", \"prefix\": 5888}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"2d95d6fd4479ae1bece5\", \"shard\": 6, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"3567e504b6b1ce66a838\", \"prefix\": 2816}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"4e55825f24cbd2163105\", \"prefix\": 2304}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"f32dba2f350984c35cfd\", \"prefix\": 256, \"finished\": false, \"truncated\": false, \"seconds\": 12.00730668194592}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"32908fa94d05e23095a8\", \"prefix\": 768}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"115e7f5deaa4d37ad717\", \"prefix\": 3328}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"91a5598df0ad1fee1bb7\", \"shard\": 4, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"b8f5605762b772412298\", \"shard\": 5, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"2d95d6fd4479ae1bece5\", \"shard\": 6, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"3567e504b6b1ce66a838\", \"prefix\": 4096}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"4e55825f24cbd2163105\", \"prefix\": 3584}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"f32dba2f350984c35cfd\", \"prefix\": 1536}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"32908fa94d05e23095a8\", \"prefix\": 2304}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"8bfbffd1e19f43b87d1c\", \"prefix\": 256, \"finished\": false, \"truncated\": false, \"seconds\": 12.031279535032809}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"91a5598df0ad1fee1bb7\", \"shard\": 4, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"b8f5605762b772412298\", \"shard\": 5, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"2d95d6fd4479ae1bece5\", \"shard\": 6, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"3567e504b6b1ce66a838\", \"prefix\": 5376}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"4e55825f24cbd2163105\", \"prefix\": 5120}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"f32dba2f350984c35cfd\", \"prefix\": 3072}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"prefix\", \"anchor\": \"f295b1d0a0c74a6e7070\", \"prefix\": 256, \"finished\": false, \"truncated\": false, \"seconds\": 11.936654580757022}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"8bfbffd1e19f43b87d1c\", \"prefix\": 1536}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"91a5598df0ad1fee1bb7\", \"shard\": 4, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"b8f5605762b772412298\", \"shard\": 5, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"2d95d6fd4479ae1bece5\", \"shard\": 6, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"3567e504b6b1ce66a838\", \"shard\": 7, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"4e55825f24cbd2163105\", \"shard\": 0, \"ordinal\": 13, \"total\": 13, \"verification\": null}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"f32dba2f350984c35cfd\", \"prefix\": 4352}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"f295b1d0a0c74a6e7070\", \"prefix\": 1536}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"8bfbffd1e19f43b87d1c\", \"prefix\": 2816}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"91a5598df0ad1fee1bb7\", \"shard\": 4, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"b8f5605762b772412298\", \"shard\": 5, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"2d95d6fd4479ae1bece5\", \"shard\": 6, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"3567e504b6b1ce66a838\", \"shard\": 7, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"4e55825f24cbd2163105\", \"shard\": 0, \"ordinal\": 13, \"total\": 13, \"verification\": null}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"f32dba2f350984c35cfd\", \"prefix\": 5632}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"f295b1d0a0c74a6e7070\", \"prefix\": 2816}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"8bfbffd1e19f43b87d1c\", \"prefix\": 4096}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"91a5598df0ad1fee1bb7\", \"shard\": 4, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"b8f5605762b772412298\", \"shard\": 5, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"2d95d6fd4479ae1bece5\", \"shard\": 6, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"3567e504b6b1ce66a838\", \"shard\": 7, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"4e55825f24cbd2163105\", \"shard\": 0, \"ordinal\": 13, \"total\": 13, \"verification\": null}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"f32dba2f350984c35cfd\", \"shard\": 1, \"ordinal\": 13, \"total\": 13, \"verification\": null}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"f295b1d0a0c74a6e7070\", \"prefix\": 4352}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"fb869c7e0b74d485803b\", \"prefix\": 768}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"91a5598df0ad1fee1bb7\", \"shard\": 4, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"b8f5605762b772412298\", \"shard\": 5, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"2d95d6fd4479ae1bece5\", \"shard\": 6, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"3567e504b6b1ce66a838\", \"shard\": 7, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"4e55825f24cbd2163105\", \"shard\": 0, \"ordinal\": 13, \"total\": 13, \"verification\": null}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"f32dba2f350984c35cfd\", \"shard\": 1, \"ordinal\": 13, \"total\": 13, \"verification\": null}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"f295b1d0a0c74a6e7070\", \"prefix\": 5632}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"fb869c7e0b74d485803b\", \"prefix\": 2304}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"91a5598df0ad1fee1bb7\", \"shard\": 4, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"b8f5605762b772412298\", \"shard\": 5, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"2d95d6fd4479ae1bece5\", \"shard\": 6, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"3567e504b6b1ce66a838\", \"shard\": 7, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"4e55825f24cbd2163105\", \"shard\": 0, \"ordinal\": 13, \"total\": 13, \"verification\": null}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"f32dba2f350984c35cfd\", \"shard\": 1, \"ordinal\": 13, \"total\": 13, \"verification\": null}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"f295b1d0a0c74a6e7070\", \"prefix\": 6912}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"55814e5ed98e25d1a361\", \"prefix\": 768}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"91a5598df0ad1fee1bb7\", \"shard\": 4, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"b8f5605762b772412298\", \"shard\": 5, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"2d95d6fd4479ae1bece5\", \"shard\": 6, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"3567e504b6b1ce66a838\", \"shard\": 7, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 0, "pid": 110345, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"4e55825f24cbd2163105\", \"shard\": 0, \"ordinal\": 13, \"total\": 13, \"verification\": null}"}
+{"event": "monitor", "gpu": 1, "pid": 110346, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"f32dba2f350984c35cfd\", \"shard\": 1, \"ordinal\": 13, \"total\": 13, \"verification\": null}"}
+{"event": "monitor", "gpu": 2, "pid": 110347, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"f295b1d0a0c74a6e7070\", \"shard\": 2, \"ordinal\": 13, \"total\": 13, \"verification\": null}"}
+{"event": "monitor", "gpu": 3, "pid": 110348, "exit_code": null, "last_output": "{\"event\": \"decode_progress\", \"anchor\": \"55814e5ed98e25d1a361\", \"prefix\": 2048}"}
+{"event": "monitor", "gpu": 4, "pid": 110349, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"91a5598df0ad1fee1bb7\", \"shard\": 4, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 5, "pid": 110350, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"b8f5605762b772412298\", \"shard\": 5, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 6, "pid": 110351, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"2d95d6fd4479ae1bece5\", \"shard\": 6, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "monitor", "gpu": 7, "pid": 110352, "exit_code": 0, "last_output": "{\"event\": \"anchor_complete\", \"anchor\": \"3567e504b6b1ce66a838\", \"shard\": 7, \"ordinal\": 12, \"total\": 12, \"verification\": null}"}
+{"event": "phase_processes_finished", "phase": "cache", "goal_complete": false}

@@ -1,2 +1,0 @@
-PASS s0_make_toast_random 2 batches 10 rows 14000 actions; bad layout and pre-checkpoint crash both rejected
-PASS s0_store_laptop_and_headphones 1 batches 10 rows 8000 actions; bad layout and pre-checkpoint crash both rejected

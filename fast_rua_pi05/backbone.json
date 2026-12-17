@@ -1,0 +1,7 @@
+{
+  "backend": "rua",
+  "actor": "pi05",
+  "reasoner": "fast_rua",
+  "interval": 16,
+  "budget": 4096
+}

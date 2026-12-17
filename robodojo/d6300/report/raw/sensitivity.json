@@ -1,7 +1,0 @@
-{
-  "declared_utc": "2026-12-14T11:46:10.333781+00:00",
-  "main": "Keep all official scored layouts, by PEAR exposure.",
-  "sensitivity": "Within each PEAR stratum, exclude each entire task family once any accepted run in the comparison has a PhysX or PhysicsSchema plugin error. Exclude both randomized and standard variants in each method.",
-  "diagnostic": "A sensitivity estimate. No change to simulator, training, official flags, or rollout denominator.",
-  "paired": "Re-intersect exact layout IDs and file hashes after exclusions."
-}

@@ -1,0 +1,56 @@
+{
+  "libero_plus": {
+    "url": "https://github.com/sylvestf/LIBERO-plus.git",
+    "commit": "4976dc30028e805ff8094b55501d532c48fec182"
+  },
+  "openpi": {
+    "url": "https://github.com/Physical-Intelligence/openpi.git",
+    "commit": "215abfb217dbac7d5f1273282331b9b1866c0479"
+  },
+  "spar": {
+    "url": "https://github.com/manyuan97/spar.git",
+    "commit": "57390605e3de04851cff0aa4efe01c2970a2bf5df1e766998bf6c7f030b2774d"
+  },
+  "libero": {
+    "url": "https://github.com/Lifelong-Robot-Learning/LIBERO.git",
+    "commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01"
+  },
+  "libero_pro": {
+    "url": "https://github.com/Zxy-MLlab/LIBERO-PRO.git",
+    "commit": "eafdb809426b13153aa1e4c42d6601844217dfec"
+  },
+  "fast_rua": {
+    "url": "https://github.com/roboterax/Fast-RUA.git",
+    "commit": "51f1db0f397e14f58b8ea71bb647a7cfe8ed28bd"
+  },
+  "robocasa": {
+    "url": "https://github.com/robocasa/robocasa.git",
+    "commit": "8471065f52d088a0070d310c0d6ed599d099089e"
+  },
+  "robotwin": {
+    "url": "https://github.com/RoboTwin-Platform/RoboTwin.git",
+    "commit": "11702113eb0ef07d57222e2de88770d020b925c5"
+  },
+  "calvin": {
+    "url": "https://github.com/mees/calvin.git",
+    "commit": "fa03f01f19c65920e18cf37398a9ce859274af76"
+  },
+  "robolab": {
+    "url": "https://github.com/NVlabs/RoboLab.git",
+    "commit": "364f1b8888b6e15f45a87bc918f815cc5ac845ab"
+  },
+  "rmbench": {
+    "workspace": "rmbench_benchmark"
+  },
+  "robodojo": {
+    "workspace": "RoboDojo",
+    "commit": "09bd5f5e762b949f5858ece31347ce62057b3a5e"
+  },
+  "robocasa24": {
+    "url": "https://github.com/robocasa/robocasa.git",
+    "commit": "756598a5be52e052339bb2d957426e39015c2afb"
+  },
+  "robotwin_legacy": {
+    "workspace": "mr-starvla-deps/RoboTwin"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "pear": {
+    "repo_id": "mit-han-lab/Qwen3.8-27B-PEAR",
+    "revision": "65176e435e5fa80a059ebfafaf8215e6ad00a83e",
+    "status": "downloaded_sha256_verified",
+    "loaded": true
+  },
+  "qwen_base": {
+    "repo_id": "Qwen/Qwen3.8-27B",
+    "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+    "status": "not_downloaded",
+    "loaded": false
+  },
+  "pear_libero_only": {
+    "repo_id": "mit-han-lab/Qwen3.8-27B-PEAR-LIBERO_only",
+    "revision": "63e96d966ad0af83f4eb63b79b94cadb06289bea",
+    "status": "not_downloaded",
+    "loaded": false
+  },
+  "pear_fast": {
+    "repo_id": "mit-han-lab/Qwen3.8-27B-PEAR-Fast",
+    "revision": "5fef32e1a7011f473ee3fc3fce0f427c09e87f26",
+    "status": "not_downloaded",
+    "loaded": false
+  },
+  "roborsi": {
+    "repo_id": "sensenova/SenseNova-RoboRSI-27B",
+    "revision": "673ec9ed0cf403468f46504c1c5a6afe4ac0663f",
+    "status": "not_downloaded",
+    "loaded": false
+  },
+  "qwen_8b_thinking": {
+    "repo_id": "Qwen/Qwen3-VL-8B-Thinking",
+    "revision": "92f3c4b4feadd3a016ef468d103bb5f58b2a2c6b",
+    "status": "not_downloaded",
+    "loaded": false
+  }
+}

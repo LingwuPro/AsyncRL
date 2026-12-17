@@ -1,0 +1,15 @@
+{
+  "sim": "calvin",
+  "checkpoint": "spar_fast",
+  "pi_config": null,
+  "seeds": [
+    0,
+    1
+  ],
+  "batch": 256,
+  "updates": 30000,
+  "horizon": 50,
+  "action_dim": 7,
+  "hz": 20,
+  "trials": 1000
+}

@@ -1,0 +1,29 @@
+{
+  "configuration": "normal_v2_default_xhigh",
+  "anchors": 100,
+  "natural_ends": 100,
+  "truncated": 0,
+  "verified_anchors": 8,
+  "all_verifications_passed": true,
+  "prefix16_seconds_p50_p95": [
+    0.9232058951165527,
+    0.9757926276419312
+  ],
+  "prefill_seconds_p50_p95": [
+    0.14833418419584632,
+    0.15603721227962525
+  ],
+  "natural_end_seconds_p50_p95": [
+    151.47477909503505,
+    331.2097845103359
+  ],
+  "reasoning_length_min_median_max": [
+    1339.0,
+    3222.0,
+    15813.0
+  ],
+  "peak_gpu_memory_GiB": 52.15840291976929,
+  "natural_end_available_before_demonstration_end": 0,
+  "cached_npz_bytes": 329404556,
+  "timing_scope": "single frozen reasoner per GPU, after compilation warmup; online co-residency measured separately"
+}

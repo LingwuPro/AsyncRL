@@ -1,0 +1,29 @@
+{
+  "sim": "rmbench",
+  "checkpoint": "pi05_rmbench",
+  "pi_config": "pi05_robotwin",
+  "seeds": [
+    0,
+    1
+  ],
+  "batch": 256,
+  "updates": 30000,
+  "horizon": 50,
+  "action_dim": 14,
+  "hz": 25,
+  "tasks": [
+    "battery_try",
+    "blocks_ranking_try",
+    "cover_blocks",
+    "observe_and_pickup",
+    "place_block_mat",
+    "press_button",
+    "put_back_block",
+    "rearrange_blocks",
+    "swap_blocks",
+    "swap_T"
+  ],
+  "task_required": true,
+  "task_config": "demo_clean",
+  "instruction_type": "unseen"
+}

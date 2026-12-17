@@ -1,0 +1,7 @@
+{
+  "backend": "spar",
+  "actor": "fast",
+  "reasoner": "spar_think",
+  "interval": 4,
+  "budget": 512
+}

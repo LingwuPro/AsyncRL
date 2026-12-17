@@ -1,0 +1,55 @@
+[
+  {
+    "episode_id": "6f006f532f694321a53f3dab22c3f2c9-14",
+    "publication_condition": "D",
+    "task": 0,
+    "success": true,
+    "steps": 85,
+    "initial": {
+      "reset_seed": 14,
+      "sampling_seed": 14,
+      "sim_state_sha256": "2f7a4d5f7a0a3bf2f47efd53cd4199542b23ff1238a5a3ce635bfc753a51ff17",
+      "image_sha256": "c11e3cdd39160f9d3c03ebd82409c6114066e5691c67fba7bbccaa0e12b0cdf1",
+      "wrist_sha256": "2aaa3154b51c49ac461cb9de00e3a8fd8d75928993c16906a9668d35b91b1c22"
+    },
+    "sim_seconds": 4.25,
+    "wall_seconds": 4.240374435670674,
+    "video": "rtx-D0-demo.mp4",
+    "captured_frames": 86,
+    "video_frames": 86,
+    "display_fps": 20,
+    "prefix_conditioned_actions": 37,
+    "prefix_lengths_used": [
+      16,
+      32
+    ],
+    "checkpoint_step": 200,
+    "seed": 0,
+    "paired_initial_exact": true
+  },
+  {
+    "episode_id": "6f006f532f694321a53f3dab22c3f2c9-15",
+    "publication_condition": "E",
+    "task": 0,
+    "success": true,
+    "steps": 84,
+    "initial": {
+      "reset_seed": 14,
+      "sampling_seed": 14,
+      "sim_state_sha256": "2f7a4d5f7a0a3bf2f47efd53cd4199542b23ff1238a5a3ce635bfc753a51ff17",
+      "image_sha256": "c11e3cdd39160f9d3c03ebd82409c6114066e5691c67fba7bbccaa0e12b0cdf1",
+      "wrist_sha256": "2aaa3154b51c49ac461cb9de00e3a8fd8d75928993c16906a9668d35b91b1c22"
+    },
+    "sim_seconds": 4.2,
+    "wall_seconds": 4.194326440803707,
+    "video": "rtx-E0-demo.mp4",
+    "captured_frames": 85,
+    "video_frames": 85,
+    "display_fps": 20,
+    "prefix_conditioned_actions": 0,
+    "prefix_lengths_used": [],
+    "checkpoint_step": 200,
+    "seed": 0,
+    "paired_initial_exact": true
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "label": "pi05_A_60k",
+  "updated": 1797321868.235424,
+  "started": 1797310898.056865,
+  "completed_groups": 32,
+  "verified_episodes": 1200,
+  "active": {},
+  "pending": 0,
+  "failed": {},
+  "log": "/mnt/dolphinfs/ssd_pool/docker/user/hadoop-mlm-hlsc/hadoop-mlm/zhaochen/AsyncRL-RoboDojo/logs/pi05_A_60k/run-1797310898",
+  "memory": 249102012416,
+  "stopping": false
+}

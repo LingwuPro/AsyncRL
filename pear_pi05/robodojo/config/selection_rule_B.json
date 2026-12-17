@@ -1,0 +1,17 @@
+{
+  "declared_utc": "2026-12-14T10:40:00Z",
+  "training_method": "B",
+  "optimizer_updates": 30000,
+  "global_batch": 256,
+  "microbatch": 8,
+  "optimizer_seed": 0,
+  "ema_decay": 0.999,
+  "heldout": "one trajectory per public demonstration task selected by within-shard order, separate from adapter training",
+  "candidate_steps": "1000, 2000, ..., 30000, no update 0",
+  "metric": "paired flow velocity MSE on 14 real X5 channels over the 50-step target, with fixed noise and flow time, restricted to held-out nonempty contexts",
+  "trace_policy": "once per measured trace per observation, prompt image and labels identical across candidates and empty reference, RNG seeds 8127+i",
+  "selection": "minimize conditioned_mse, prefer later on exact ties",
+  "controls": "Separate adapter trained only on prefill. Same held-out split and EMA selection as D.",
+  "required_training_demo_tasks": 35,
+  "candidate_demos_per_task": 12
+}

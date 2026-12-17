@@ -1,0 +1,805 @@
+{
+  "updated_utc": "2026-12-03T20:59:35.796769+00:00",
+  "runs": [
+    {
+      "name": "A_seed0",
+      "worker": "A_seed0",
+      "condition": "A",
+      "seed": 0,
+      "gpu": 0,
+      "alive": false,
+      "status": "completed",
+      "checkpoint_step": 200,
+      "reasoner_failed": false,
+      "completed_episodes": 500,
+      "planned_episodes": 500,
+      "successes": 493,
+      "policy_steps": 51779,
+      "tasks": [
+        {
+          "task": 0,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 1,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 2,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 3,
+          "episodes": 50,
+          "successes": 49
+        },
+        {
+          "task": 4,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 5,
+          "episodes": 50,
+          "successes": 48
+        },
+        {
+          "task": 6,
+          "episodes": 50,
+          "successes": 49
+        },
+        {
+          "task": 7,
+          "episodes": 50,
+          "successes": 47
+        },
+        {
+          "task": 8,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 9,
+          "episodes": 50,
+          "successes": 50
+        }
+      ],
+      "window": {
+        "steps": 500,
+        "policy_steps": 488,
+        "prefix_steps": 0,
+        "fallback_steps": 12,
+        "latency_p50": 0.3488358650356531,
+        "latency_p95": 0.6050748282577841,
+        "lateness_p95": 0.6060351603198794,
+        "misses_50ms": 136
+      },
+      "source_modified_utc": "2026-12-03T08:07:53+00:00"
+    },
+    {
+      "name": "B_seed0",
+      "worker": "B_seed0",
+      "condition": "B",
+      "seed": 0,
+      "gpu": 1,
+      "alive": false,
+      "status": "completed",
+      "checkpoint_step": 200,
+      "reasoner_failed": false,
+      "completed_episodes": 500,
+      "planned_episodes": 500,
+      "successes": 491,
+      "policy_steps": 52008,
+      "tasks": [
+        {
+          "task": 0,
+          "episodes": 50,
+          "successes": 49
+        },
+        {
+          "task": 1,
+          "episodes": 50,
+          "successes": 49
+        },
+        {
+          "task": 2,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 3,
+          "episodes": 50,
+          "successes": 49
+        },
+        {
+          "task": 4,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 5,
+          "episodes": 50,
+          "successes": 49
+        },
+        {
+          "task": 6,
+          "episodes": 50,
+          "successes": 48
+        },
+        {
+          "task": 7,
+          "episodes": 50,
+          "successes": 49
+        },
+        {
+          "task": 8,
+          "episodes": 50,
+          "successes": 49
+        },
+        {
+          "task": 9,
+          "episodes": 50,
+          "successes": 49
+        }
+      ],
+      "window": {
+        "steps": 500,
+        "policy_steps": 488,
+        "prefix_steps": 0,
+        "fallback_steps": 12,
+        "latency_p50": 0.33084147330373526,
+        "latency_p95": 0.4807397131808102,
+        "lateness_p95": 0.03523905500769585,
+        "misses_50ms": 22
+      },
+      "source_modified_utc": "2026-12-03T08:17:08+00:00"
+    },
+    {
+      "name": "C_seed0",
+      "worker": "C_seed0",
+      "condition": "C",
+      "seed": 0,
+      "gpu": 2,
+      "alive": false,
+      "status": "completed",
+      "checkpoint_step": 200,
+      "reasoner_failed": false,
+      "completed_episodes": 500,
+      "planned_episodes": 500,
+      "successes": 495,
+      "policy_steps": 51529,
+      "tasks": [
+        {
+          "task": 0,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 1,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 2,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 3,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 4,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 5,
+          "episodes": 50,
+          "successes": 47
+        },
+        {
+          "task": 6,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 7,
+          "episodes": 50,
+          "successes": 49
+        },
+        {
+          "task": 8,
+          "episodes": 50,
+          "successes": 49
+        },
+        {
+          "task": 9,
+          "episodes": 50,
+          "successes": 50
+        }
+      ],
+      "window": {
+        "steps": 500,
+        "policy_steps": 488,
+        "prefix_steps": 0,
+        "fallback_steps": 12,
+        "latency_p50": 0.331102411262691,
+        "latency_p95": 0.5060420167166739,
+        "lateness_p95": 0.32264296268112946,
+        "misses_50ms": 55
+      },
+      "source_modified_utc": "2026-12-03T08:16:23+00:00"
+    },
+    {
+      "name": "D_seed0",
+      "worker": "D_seed0",
+      "condition": "D",
+      "seed": 0,
+      "gpu": 3,
+      "alive": false,
+      "status": "completed",
+      "checkpoint_step": 200,
+      "reasoner_failed": false,
+      "completed_episodes": 500,
+      "planned_episodes": 500,
+      "successes": 493,
+      "policy_steps": 51903,
+      "tasks": [
+        {
+          "task": 0,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 1,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 2,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 3,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 4,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 5,
+          "episodes": 50,
+          "successes": 48
+        },
+        {
+          "task": 6,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 7,
+          "episodes": 50,
+          "successes": 47
+        },
+        {
+          "task": 8,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 9,
+          "episodes": 50,
+          "successes": 48
+        }
+      ],
+      "window": {
+        "steps": 162,
+        "policy_steps": 159,
+        "prefix_steps": 124,
+        "fallback_steps": 3,
+        "latency_p50": 0.3308886708691716,
+        "latency_p95": 0.48172211516648533,
+        "lateness_p95": 0.0020249813795089667,
+        "misses_50ms": 0
+      },
+      "source_modified_utc": "2026-12-03T09:45:23+00:00"
+    },
+    {
+      "name": "E_seed0",
+      "worker": "D_seed0",
+      "condition": "E",
+      "seed": 0,
+      "gpu": 3,
+      "alive": false,
+      "status": "completed",
+      "checkpoint_step": 200,
+      "reasoner_failed": false,
+      "completed_episodes": 500,
+      "planned_episodes": 500,
+      "successes": 494,
+      "policy_steps": 51584,
+      "tasks": [
+        {
+          "task": 0,
+          "episodes": 50,
+          "successes": 48
+        },
+        {
+          "task": 1,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 2,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 3,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 4,
+          "episodes": 50,
+          "successes": 49
+        },
+        {
+          "task": 5,
+          "episodes": 50,
+          "successes": 49
+        },
+        {
+          "task": 6,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 7,
+          "episodes": 50,
+          "successes": 49
+        },
+        {
+          "task": 8,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 9,
+          "episodes": 50,
+          "successes": 49
+        }
+      ],
+      "window": {
+        "steps": 338,
+        "policy_steps": 326,
+        "prefix_steps": 0,
+        "fallback_steps": 12,
+        "latency_p50": 0.3303335476666689,
+        "latency_p95": 0.4810053266119212,
+        "lateness_p95": 0.001141591230407356,
+        "misses_50ms": 0
+      },
+      "source_modified_utc": "2026-12-03T09:45:23+00:00"
+    },
+    {
+      "name": "A_seed1",
+      "worker": "A_seed1",
+      "condition": "A",
+      "seed": 1,
+      "gpu": 4,
+      "alive": false,
+      "status": "completed",
+      "checkpoint_step": 200,
+      "reasoner_failed": false,
+      "completed_episodes": 500,
+      "planned_episodes": 500,
+      "successes": 493,
+      "policy_steps": 51393,
+      "tasks": [
+        {
+          "task": 0,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 1,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 2,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 3,
+          "episodes": 50,
+          "successes": 48
+        },
+        {
+          "task": 4,
+          "episodes": 50,
+          "successes": 49
+        },
+        {
+          "task": 5,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 6,
+          "episodes": 50,
+          "successes": 49
+        },
+        {
+          "task": 7,
+          "episodes": 50,
+          "successes": 49
+        },
+        {
+          "task": 8,
+          "episodes": 50,
+          "successes": 48
+        },
+        {
+          "task": 9,
+          "episodes": 50,
+          "successes": 50
+        }
+      ],
+      "window": {
+        "steps": 500,
+        "policy_steps": 488,
+        "prefix_steps": 0,
+        "fallback_steps": 12,
+        "latency_p50": 0.3309429078362882,
+        "latency_p95": 0.49076503971591584,
+        "lateness_p95": 0.10026113935746216,
+        "misses_50ms": 28
+      },
+      "source_modified_utc": "2026-12-03T08:16:55+00:00"
+    },
+    {
+      "name": "B_seed1",
+      "worker": "B_seed1",
+      "condition": "B",
+      "seed": 1,
+      "gpu": 5,
+      "alive": false,
+      "status": "completed",
+      "checkpoint_step": 200,
+      "reasoner_failed": false,
+      "completed_episodes": 500,
+      "planned_episodes": 500,
+      "successes": 494,
+      "policy_steps": 51536,
+      "tasks": [
+        {
+          "task": 0,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 1,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 2,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 3,
+          "episodes": 50,
+          "successes": 48
+        },
+        {
+          "task": 4,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 5,
+          "episodes": 50,
+          "successes": 48
+        },
+        {
+          "task": 6,
+          "episodes": 50,
+          "successes": 49
+        },
+        {
+          "task": 7,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 8,
+          "episodes": 50,
+          "successes": 49
+        },
+        {
+          "task": 9,
+          "episodes": 50,
+          "successes": 50
+        }
+      ],
+      "window": {
+        "steps": 500,
+        "policy_steps": 488,
+        "prefix_steps": 0,
+        "fallback_steps": 12,
+        "latency_p50": 0.3314966601319611,
+        "latency_p95": 0.49430966726504255,
+        "lateness_p95": 0.30764136854559143,
+        "misses_50ms": 64
+      },
+      "source_modified_utc": "2026-12-03T08:16:47+00:00"
+    },
+    {
+      "name": "C_seed1",
+      "worker": "C_seed1",
+      "condition": "C",
+      "seed": 1,
+      "gpu": 6,
+      "alive": false,
+      "status": "completed",
+      "checkpoint_step": 200,
+      "reasoner_failed": false,
+      "completed_episodes": 500,
+      "planned_episodes": 500,
+      "successes": 489,
+      "policy_steps": 52079,
+      "tasks": [
+        {
+          "task": 0,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 1,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 2,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 3,
+          "episodes": 50,
+          "successes": 48
+        },
+        {
+          "task": 4,
+          "episodes": 50,
+          "successes": 48
+        },
+        {
+          "task": 5,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 6,
+          "episodes": 50,
+          "successes": 49
+        },
+        {
+          "task": 7,
+          "episodes": 50,
+          "successes": 48
+        },
+        {
+          "task": 8,
+          "episodes": 50,
+          "successes": 47
+        },
+        {
+          "task": 9,
+          "episodes": 50,
+          "successes": 49
+        }
+      ],
+      "window": {
+        "steps": 500,
+        "policy_steps": 488,
+        "prefix_steps": 0,
+        "fallback_steps": 12,
+        "latency_p50": 0.3308281940408051,
+        "latency_p95": 0.48115721116773785,
+        "lateness_p95": 0.004570528538897615,
+        "misses_50ms": 0
+      },
+      "source_modified_utc": "2026-12-03T08:17:19+00:00"
+    },
+    {
+      "name": "D_seed1",
+      "worker": "D_seed1",
+      "condition": "D",
+      "seed": 1,
+      "gpu": 7,
+      "alive": false,
+      "status": "completed",
+      "checkpoint_step": 200,
+      "reasoner_failed": false,
+      "completed_episodes": 500,
+      "planned_episodes": 500,
+      "successes": 489,
+      "policy_steps": 52019,
+      "tasks": [
+        {
+          "task": 0,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 1,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 2,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 3,
+          "episodes": 50,
+          "successes": 48
+        },
+        {
+          "task": 4,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 5,
+          "episodes": 50,
+          "successes": 49
+        },
+        {
+          "task": 6,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 7,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 8,
+          "episodes": 50,
+          "successes": 47
+        },
+        {
+          "task": 9,
+          "episodes": 50,
+          "successes": 45
+        }
+      ],
+      "window": {
+        "steps": 235,
+        "policy_steps": 221,
+        "prefix_steps": 148,
+        "fallback_steps": 14,
+        "latency_p50": 0.3308873102068901,
+        "latency_p95": 0.4804956177249551,
+        "lateness_p95": 0.03432838050648566,
+        "misses_50ms": 3
+      },
+      "source_modified_utc": "2026-12-03T09:45:15+00:00"
+    },
+    {
+      "name": "E_seed1",
+      "worker": "D_seed1",
+      "condition": "E",
+      "seed": 1,
+      "gpu": 7,
+      "alive": false,
+      "status": "completed",
+      "checkpoint_step": 200,
+      "reasoner_failed": false,
+      "completed_episodes": 500,
+      "planned_episodes": 500,
+      "successes": 488,
+      "policy_steps": 52276,
+      "tasks": [
+        {
+          "task": 0,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 1,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 2,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 3,
+          "episodes": 50,
+          "successes": 45
+        },
+        {
+          "task": 4,
+          "episodes": 50,
+          "successes": 49
+        },
+        {
+          "task": 5,
+          "episodes": 50,
+          "successes": 49
+        },
+        {
+          "task": 6,
+          "episodes": 50,
+          "successes": 49
+        },
+        {
+          "task": 7,
+          "episodes": 50,
+          "successes": 50
+        },
+        {
+          "task": 8,
+          "episodes": 50,
+          "successes": 48
+        },
+        {
+          "task": 9,
+          "episodes": 50,
+          "successes": 48
+        }
+      ],
+      "window": {
+        "steps": 265,
+        "policy_steps": 259,
+        "prefix_steps": 0,
+        "fallback_steps": 6,
+        "latency_p50": 0.33092011976987123,
+        "latency_p95": 0.48323537791147825,
+        "lateness_p95": 0.15401625782251352,
+        "misses_50ms": 37
+      },
+      "source_modified_utc": "2026-12-03T09:45:15+00:00"
+    }
+  ],
+  "pairs": [
+    {
+      "seed": 0,
+      "pairs": 500,
+      "initial_equal": true,
+      "both_success": 490,
+      "d_only": 3,
+      "e_only": 4,
+      "both_fail": 3
+    },
+    {
+      "seed": 1,
+      "pairs": 500,
+      "initial_equal": true,
+      "both_success": 480,
+      "d_only": 9,
+      "e_only": 8,
+      "both_fail": 3
+    }
+  ]
+}

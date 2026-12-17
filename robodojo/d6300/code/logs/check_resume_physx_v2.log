@@ -1,3 +1,0 @@
-PASS D s0_make_toast_random 2 committed batches 10 rows. Rejected mismatched layouts, crash order, spurious 700, seed and offset.
-PASS D s0_store_laptop_and_headphones 2 committed batches 20 rows. Rejected mismatched layouts, crash order, spurious 700, seed and offset.
-PASS A s0_store_laptop_and_headphones 1 committed batches 10 rows. Rejected mismatched layouts, crash order, spurious 700, seed and offset.

@@ -1,0 +1,84 @@
+{
+  "checkpoints": {
+    "fast_rua": "checkpoints/Fast-RUA-27B-RL",
+    "spar_think": "checkpoints/SPAR-9B-RL-LIBERO-Think",
+    "spar_fast": "checkpoints/SPAR-9B-RL-LIBERO-Fast",
+    "pi05_libero": "../mr-starvla/work_dirs/astra_deploy/models/checkpoints/pi05_libero",
+    "pi05_rmbench": "checkpoints/pi05_rmbench/{task}",
+    "pi05_robodojo": "checkpoints/pi05_robodojo",
+    "pi05_robotwin": "checkpoints/pi05_robotwin",
+    "pi05_robocasa": "checkpoints/pi05_robocasa",
+    "pi05_robocasa24": "checkpoints/pi05_robocasa24",
+    "pi05_calvin": "checkpoints/pi05_calvin",
+    "pi05_droid": "checkpoints/pi05_droid"
+  },
+  "simulators": {
+    "libero": "../mr-starvla/work_dirs/astra_deploy/repos/LIBERO-master",
+    "libero_pro": "third_party/libero_pro",
+    "libero_plus": "third_party/libero_plus",
+    "rmbench": "../rmbench_benchmark",
+    "robotwin": "../mr-starvla-deps/RoboTwin",
+    "robodojo": "../RoboDojo",
+    "robocasa": "../mr-starvla/playground/Code/robocasa365",
+    "robocasa24": "third_party/robocasa24",
+    "robolab": "third_party/robolab",
+    "calvin": "../mr-starvla-deps/calvin/dataset",
+    "robosuite": "third_party/spar"
+  },
+  "python": {
+    "vlm": [
+      ".envs/vlm/bin/python"
+    ],
+    "pi05": [
+      ".envs/pi05/bin/python",
+      "../conda_env/openpi/bin/python"
+    ],
+    "libero": [
+      ".envs/libero/bin/python",
+      "../AsyncRL/.venv/bin/python"
+    ],
+    "libero_pro": [
+      ".envs/libero/bin/python",
+      "../AsyncRL/.venv/bin/python"
+    ],
+    "libero_plus": [
+      ".envs/libero/bin/python",
+      "../AsyncRL/.venv/bin/python"
+    ],
+    "rmbench": [
+      ".envs/rmbench/bin/python",
+      "../conda_env/rmbench/bin/python"
+    ],
+    "robotwin": [
+      ".envs/robotwin/bin/python",
+      "../conda_env/robotwin/bin/python"
+    ],
+    "robodojo": [
+      ".envs/robodojo/bin/python",
+      "../RoboDojo/.venv/bin/python",
+      "/isaac-sim/python.sh"
+    ],
+    "robocasa": [
+      ".envs/robocasa/bin/python",
+      "../conda_env/robocasa365/bin/python"
+    ],
+    "robocasa24": [
+      ".envs/robocasa24/bin/python",
+      "../conda_env/robocasa/bin/python"
+    ],
+    "robolab": [
+      ".envs/robolab/bin/python",
+      "../conda_env/robolab/bin/python"
+    ],
+    "calvin": [
+      ".envs/calvin/bin/python",
+      "../conda_env/calvin/bin/python"
+    ],
+    "robosuite": [
+      ".envs/libero/bin/python",
+      ".envs/robosuite/bin/python",
+      "../AsyncRL/.venv/bin/python"
+    ]
+  },
+  "openpi_cache": "../mr-starvla/work_dirs/astra_deploy/cache/openpi"
+}

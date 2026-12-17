@@ -1,0 +1,13 @@
+{
+  "label": "asyncrl_E_30k",
+  "updated": 1797326867.311263,
+  "started": 1797308775.955965,
+  "completed_groups": 54,
+  "verified_episodes": 2100,
+  "active": {},
+  "pending": 0,
+  "failed": {},
+  "log": "/mnt/dolphinfs/ssd_pool/docker/user/hadoop-mlm-hlsc/hadoop-mlm/zhaochen/AsyncRL-RoboDojo/logs/asyncrl_E_30k/run-1797308775",
+  "memory": 152296173568,
+  "stopping": false
+}

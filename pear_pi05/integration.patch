@@ -1,0 +1,565 @@
+--- a/libero/actor.py
++++ b/libero/actor.py
+@@ -39,7 +39,7 @@
+     parser.add_argument("--seed", type=int, required=True)
+     parser.add_argument("--checkpoint", type=Path)
+     parser.add_argument("--base", type=Path, default=Path(os.environ.get(
+-        "ASYNC_BASE_CHECKPOINT", "../mr-starvla/work_dirs/astra_deploy/models/checkpoints/pi05_libero")))
++        "ASYNC_BASE_CHECKPOINT", "../../../mr-starvla/work_dirs/astra_deploy/models/checkpoints/pi05_libero")))
+     args = parser.parse_args()
+     for name in ("ipc", "checkpoint", "base"):
+         value = getattr(args, name)
+--- a/libero/dashboard.py
++++ b/libero/dashboard.py
+@@ -109,7 +109,7 @@
+ # Authorized fixed remote reader -> aggregate metrics without credentials or arbitrary browser commands.
+ def remote_results(directory: str = "evaluation_rtx_triton_invalid") -> dict[str, Any]:
+     payload = json.dumps({"code": REMOTE_CODE.replace("EVALUATION_DIRECTORY", repr(directory)), "timeout": 40})
+-    request = Request("http://33.229.204.241:8080/execute", data=json.dumps({"payload_json": payload}).encode(),
++    request = Request(os.environ["PEAR_DASHBOARD_URL"], data=json.dumps({"payload_json": payload}).encode(),
+                       headers={"Content-Type": "application/json"})
+     with build_opener(ProxyHandler({})).open(request, timeout=50) as response:
+         result = json.loads(response.read())
+@@ -192,16 +192,18 @@
+             previous = self.data
+         remote = previous.get("evaluation")
+         try:
+-            remote = remote_results()
++            if os.environ.get("PEAR_DASHBOARD_URL"):
++                remote = remote_results()
+         except (OSError, RuntimeError, ValueError) as error:
+             errors.append(f"RTX 数据刷新失败：{type(error).__name__}；保留上次成功快照。")
+         repaired = previous.get("repaired")
+         try:
+-            repaired = remote_results("evaluation")
++            if os.environ.get("PEAR_DASHBOARD_URL"):
++                repaired = remote_results("evaluation")
+         except (OSError, RuntimeError, ValueError):
+             errors.append("修复后 RTX 数据暂不可用，保留上次快照。")
+         data = {"updated_utc": now(), "evaluation": remote, "repaired": repaired, "training": self.training(),
+-                "h100": self.history(), "project_status": json.loads((ROOT / "work_dirs/progress.json").read_text()),
++                "h100": self.history(), "project_status": json.loads((ROOT / "work_dirs/progress.json").read_text()) if (ROOT / "work_dirs/progress.json").is_file() else {},
+                 "config": json.loads((ROOT / "configs/pilot.json").read_text()),
+                 "models": json.loads((ROOT / "configs/models.json").read_text()), "errors": errors,
+                 "collection_seconds": time.monotonic() - start}
+--- a/libero/env.sh
++++ b/libero/env.sh
+@@ -1,7 +1,8 @@
+ #!/usr/bin/env bash
+ ASYNC_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+-ASYNC_WORKSPACE="$(dirname "$ASYNC_ROOT")"
++ASYNC_WORKSPACE="${ASYNC_WORKSPACE:-$(cd "$ASYNC_ROOT/../../.." && pwd)}"
+ export ASYNC_ROOT ASYNC_WORKSPACE
++mkdir -p "$ASYNC_ROOT/work_dirs"
+ source "$ASYNC_ROOT/.venv/bin/activate"
+ export OPENPI_ROOT="$ASYNC_WORKSPACE/mr-starvla/work_dirs/astra_deploy/repos/openpi"
+ export LIBERO_ROOT="$ASYNC_WORKSPACE/mr-starvla/work_dirs/astra_deploy/repos/LIBERO-master"
+--- a/libero/remote_reasoner.py
++++ b/libero/remote_reasoner.py
+@@ -253,7 +253,7 @@
+     parser.add_argument("--token-file", type=Path, required=True)
+     parser.add_argument("--directory", type=Path)
+     parser.add_argument("--slots", type=Path)
+-    parser.add_argument("--host", default="10.238.13.78")
++    parser.add_argument("--host", default="127.0.0.1")
+     parser.add_argument("--port", type=int, default=18082)
+     parser.add_argument("--ipc", type=Path)
+     parser.add_argument("--url")
+--- a/libero/run_rtx.py
++++ b/libero/run_rtx.py
+@@ -27,7 +27,7 @@
+ def main() -> None:
+     parser = argparse.ArgumentParser()
+     parser.add_argument("--gpus", type=int, nargs="+", choices=range(8), default=list(range(8)))
+-    parser.add_argument("--reasoner-url", default="http://10.238.13.78:18082")
++    parser.add_argument("--reasoner-url", required=True)
+     parser.add_argument("--token-file", type=Path, default=Path("work_dirs/reasoner.token"))
+     args = parser.parse_args()
+     root = Path(__file__).resolve().parent
+--- a/libero/train.py
++++ b/libero/train.py
+@@ -130,7 +130,7 @@
+     parser.add_argument("--seed", type=int, required=True)
+     parser.add_argument("--cache", type=Path, default=Path("work_dirs/cache"))
+     parser.add_argument("--output", type=Path, required=True)
+-    parser.add_argument("--checkpoint", type=Path, default=Path("../mr-starvla/work_dirs/astra_deploy/models/checkpoints/pi05_libero"))
++    parser.add_argument("--checkpoint", type=Path, default=Path(os.environ.get("ASYNC_BASE_CHECKPOINT", "../../../mr-starvla/work_dirs/astra_deploy/models/checkpoints/pi05_libero")))
+     parser.add_argument("--resume", type=Path)
+     parser.add_argument("--checkpoint-boundary", type=int)
+     args = parser.parse_args()
+--- a/robodojo/scripts/audit_prefix.py
++++ b/robodojo/scripts/audit_prefix.py
+@@ -143,8 +143,10 @@
+                     r["finished"] or r["truncated"] or r["prefix_length"] % CONFIG["publish_interval"] == 0,
+                     "irregular publication position",
+                 )
+-                if mode == "E":
+-                    required(not r["published"] or r["finished"], "E published an unfinished prefix")
++                if mode == "B":
++                    required(r["kind"] == "prefill", "B requires prefill")
++                if mode in ("C", "E"):
++                    required(not r["published"] or r["finished"], f"{mode} published an unfinished prefix")
+                 if r["finished"]:
+                     counters["natural"] += 1
+                 if r["truncated"]:
+@@ -234,7 +236,8 @@
+                     cond["observation_wall"] <= cond["publish"] <= cond["taken"] <= a["wall"],
+                     "late publication",
+                 )
+-                required(mode != "E" or cond["finished"], "E used unfinished reasoning")
++                required(mode not in ("C", "E") or cond["finished"], f"{mode} used unfinished reasoning")
++                required(mode != "B" or cond["kind"] == "prefill", "B used generated reasoning")
+                 tag = (epoch, i, rid)
+                 required(
+                     tag + (sid, k, s, cond["payload_sha256"], cond["finished"], cond["truncated"]) in proof,
+--- a/robodojo/scripts/bootstrap_runtime.sh
++++ b/robodojo/scripts/bootstrap_runtime.sh
+@@ -2,7 +2,7 @@
+ # Recreate the disposable runtime using the same workspace sibling snapshots as the recorded run.
+ set -euo pipefail
+ project=$(realpath "$(dirname "$0")/..")
+-export PROJECT_ROOT="${PROJECT_ROOT:-$(dirname "$project")}"
++export PROJECT_ROOT="${PROJECT_ROOT:-$(cd "$project/../../.." && pwd)}"
+ export ASYNC_DOJO_PROJECT="$project"
+ export DOJO_TMP="${DOJO_TMP:-/tmp/asyncrl_dojo}"
+ export DOJO_RAM="${DOJO_RAM:-/dev/shm/asyncrl_dojo}"
+--- a/robodojo/scripts/entry_prefix.py
++++ b/robodojo/scripts/entry_prefix.py
+@@ -13,7 +13,7 @@
+ 
+ 
+ def method_name(mode):
+-    return {"A": "pi05_A_60k", "D": "asyncrl_D_30k", "E": "asyncrl_E_30k", "B": "asyncrl_B_30k"}[mode]
++    return {"A": "pi05_A_60k", "D": "asyncrl_D_30k", "E": "asyncrl_E_30k", "B": "asyncrl_B_30k", "C": "asyncrl_C_30k"}[mode]
+ 
+ 
+ def inbox(slot):
+--- a/robodojo/scripts/episode_trace.py
++++ b/robodojo/scripts/episode_trace.py
+@@ -124,7 +124,7 @@
+         traces["age_wall_s"].append(cond["taken"] - cond["observation_wall"])
+         traces["tokens"].append(cond["prefix_length"])
+         counts["conditioned_actions"] += n
+-        if not cond["finished"] and not cond["truncated"]:
++        if reset["mode"] == "D" and not cond["finished"] and not cond["truncated"]:
+             counts["prefix_chunks"] += 1
+             counts["prefix_actions"] += n
+             until = last.get(cond["round_id"], -1)
+@@ -283,7 +283,7 @@
+ 
+ if __name__ == "__main__":
+     p = argparse.ArgumentParser()
+-    p.add_argument("--mode", choices=("A", "D", "E"), required=True)
++    p.add_argument("--mode", choices=("A", "D", "E", "B", "C"), required=True)
+     p.add_argument("--refresh", action="store_true")
+     p.add_argument("--workers", type=int, default=4)
+     a = p.parse_args()
+--- a/robodojo/scripts/pairing.py
++++ b/robodojo/scripts/pairing.py
+@@ -2,6 +2,7 @@
+ 
+ import argparse
+ import hashlib
++import os
+ import json
+ from collections import Counter, defaultdict
+ from functools import lru_cache
+@@ -9,12 +10,14 @@
+ 
+ import numpy as np
+ 
++from control_groups import available, config_file, control_event, training_method
+ from runtime import LOCAL, PROJ, RAM, atomic, sha
+ 
+ CFG = json.loads((PROJ / "config/dojo.json").read_text())
+ SELECT = json.loads((PROJ / "data/selection.json").read_text())
+-OBS = PROJ / "cache/observations"
+-S2 = PROJ / "cache/pear"
++DEMO_ROOT = Path(os.environ.get("PEAR_DEMO_ROOT", PROJ))
++OBS = DEMO_ROOT / "cache/observations"
++S2 = DEMO_ROOT / "cache/pear"
+ TRACES = PROJ / "config/timing_traces.json"
+ LENGTHS = (16, 64, 256, 512, 1024, 2048, 4096)
+ 
+@@ -118,7 +121,7 @@
+ 
+ 
+ def verified_observations(ep):
+-    record = json.loads((PROJ / "data/verified" / f"ep{ep['episode']:04d}.json").read_text())
++    record = json.loads((DEMO_ROOT / "data/verified" / f"ep{ep['episode']:04d}.json").read_text())
+     assert record["revision"] == SELECT["revision"] and record["episode"] == ep["episode"]
+     assert record["task"] == ep["task_index"] and record["split"] == ep["split"]
+     expected = {demo_name(ep, t) for t in targets(ep)}
+@@ -162,7 +165,7 @@
+ def check_shards(episodes):
+     keys = sorted({f for ep in episodes for f in [ep["data"], *ep["videos"]]})
+     for f in keys:
+-        path = PROJ / "data" / f
++        path = DEMO_ROOT / "data" / f
+         idx = json.loads(path.with_suffix(path.suffix + ".json").read_text())
+         assert (
+             idx["sha256"] == idx["expected"]
+@@ -186,6 +189,7 @@
+ 
+ 
+ def build(episodes, formal=True):
++    method = training_method()
+     traces = json.loads(TRACES.read_text())["traces"]
+     samples = []
+     snapshots: list[dict | None] = [None]
+@@ -203,8 +207,11 @@
+             path = S2 / demo_name(ep, t)
+             idx = json.loads((path / "index.json").read_text())
+             opts = prefix_candidates(idx, path, ep, t)
+-            assert (1024 if formal else 256) in opts or idx["snapshots"][-1]["finished"]
+-            matches[t] = opts
++            if method == "D":
++                assert (1024 if formal else 256) in opts or idx["snapshots"][-1]["finished"]
++                matches[t] = opts
++            else:
++                matches[t] = control_event(idx, path, S2, method)
+         for t in targets(ep):
+             name = demo_name(ep, t)
+             assert (OBS / f"{name}.npz").is_file() and t + 50 <= ep["length"]
+@@ -218,7 +225,10 @@
+                 for a, opts in sorted(matches.items(), reverse=True):
+                     if a >= t:
+                         continue
+-                    c = choose(opts, trace, t - a)
++                    if method == "D":
++                        c = choose(opts, trace, t - a)
++                    elif available(opts, trace, t - a):
++                        c = opts
+                     if c is not None:
+                         anchor = a
+                         break
+@@ -247,6 +257,7 @@
+     assert splitsets["train"].isdisjoint(splitsets["val"]) and splitsets["val"] and splitsets["train"]
+     print("pairing", len(samples), {k: len(v) for k, v in splitsets.items()}, dict(hist), flush=True)
+     return dict(
++        **({"method": method} if method != "D" else {}),
+         version=2,
+         verified_shards=formal,
+         observation_sha256=observation_hashes,
+@@ -270,8 +281,16 @@
+                 continue
+             snap = plan["snapshots"][i]
+             assert snap["episode"] == row["episode"] and row["t"] - snap["anchor"] == ds > 0
++            if plan.get("method") in ("B", "C"):
++                assert snap["kind"] == {"B": "prefill", "C": "natural"}[plan["method"]]
++                assert available(snap, trace, ds)
++                continue
+             measured = next(z for z in trace if z["k"] == snap["k"])
+             assert measured["age_steps"] < ds and measured["wall_seconds"] >= snap["elapsed"]
++    if plan.get("method") in ("B", "C"):
++        for split in ("train", "val"):
++            if not any(any(r["choices"]) for r in plan["samples"] if r["split"] == split):
++                raise ValueError(f"No causal {plan['method']} snapshots in {split}. Keep this group pending.")
+     assert any(any(r["choices"]) for r in plan["samples"] if r["split"] == "train")
+     return True
+ 
+@@ -282,7 +301,7 @@
+     p.add_argument("--num-tasks", type=int, default=35)
+     p.add_argument("--per-task", type=int, default=12)
+     p.add_argument("--inspect-only", action="store_true")
+-    p.add_argument("--out", type=Path, default=PROJ / "config/pairs.json")
++    p.add_argument("--out", type=Path, default=config_file("pairs", training_method()))
+     args = p.parse_args()
+     if args.traces:
+         derive_traces()
+--- a/robodojo/scripts/prepare_local.py
++++ b/robodojo/scripts/prepare_local.py
+@@ -15,17 +15,14 @@
+ 
+ CONFIG = PROJ / "config"
+ MODELS = json.loads((CONFIG / "models.json").read_text())
+-PI_SOURCE = PROJ.parent / "work_dirs/robodojo_pi05"
+-OP_SOURCE = PROJ.parent / "RoboDojo/XPolicyLab/policy/Pi_05/openpi"
+-ASYNC_SOURCE = PROJ.parent / "AsyncRL"
++PI_SOURCE = ROOT / "work_dirs/robodojo_pi05"
++OP_SOURCE = ROOT / "RoboDojo/XPolicyLab/policy/Pi_05/openpi"
++ASYNC_SOURCE = ROOT / "AsyncRL"
+ PEAR_SOURCE = ASYNC_SOURCE / "assets/pear"
+ 
+ 
+ def prepare():
+     """Read-only workspace sources -> disposable working tree, CUDA dependencies and staged models."""
+-    assert ROOT.resolve() == PROJ.parent.resolve(), (
+-        "set PROJECT_ROOT to the directory containing RoboDojo and AsyncRL"
+-    )
+     LOCAL.mkdir(parents=True, exist_ok=True)
+     RAM.mkdir(parents=True, exist_ok=True)
+     for src, dst in [(PROJ, "project"), (PI_SOURCE, "pi05"), (OP_SOURCE, "op"), (ASYNC_SOURCE, "source")]:
+@@ -44,7 +41,7 @@
+     link(LOCAL / "cudalib/nvidia", LOCAL / "pyshared/nvidia")
+     for p in (RAM / "Assets/Robots").glob("*/curobo.yml"):
+         assert not p.is_symlink()
+-        p.write_text(p.read_text().replace(str(PROJ.parent / "RoboDojo"), str(R)))
++        p.write_text(p.read_text().replace(str(ROOT / "RoboDojo"), str(R)))
+     d = R / "XPolicyLab/policy/AsyncRL"
+     d.mkdir(exist_ok=True, parents=True)
+     (d / "__init__.py").touch()
+--- a/robodojo/scripts/recheck.py
++++ b/robodojo/scripts/recheck.py
+@@ -45,7 +45,7 @@
+ 
+ if __name__ == "__main__":
+     parser = argparse.ArgumentParser()
+-    parser.add_argument("--mode", choices=("A", "D", "E"), required=True)
++    parser.add_argument("--mode", choices=("A", "D", "E", "B", "C"), required=True)
+     parser.add_argument("--require-complete", action="store_true")
+     args = parser.parse_args()
+     recheck(args.mode, args.require_complete)
+--- a/robodojo/scripts/report_metrics.py
++++ b/robodojo/scripts/report_metrics.py
+@@ -372,6 +372,10 @@
+     plans = planned()
+     support = training_support()
+     data = {mode: observed(mode, recorded) for mode in ("D", "A", "E")}
++    for extra in ("B", "C"):
++        control = observed(extra, recorded)
++        if control:
++            data[extra] = control
+     coverage = {}
+     for mode, rows in data.items():
+         actual = {identity(r): r for r in rows}
+@@ -410,7 +414,7 @@
+             methods={method: breakdown(v) for method, v in members.items()},
+             paired={},
+         )
+-        for mode in ("A", "E"):
++        for mode in (m for m in data if m != "D"):
+             section["paired_sensitivity"][mode] = paired(filtered["D"], filtered[mode])[0]
+             match, table = paired(members["D"], members[mode])
+             if match is None:
+--- a/robodojo/scripts/restore_committed.py
++++ b/robodojo/scripts/restore_committed.py
+@@ -94,7 +94,7 @@
+ 
+ if __name__ == "__main__":
+     parser = argparse.ArgumentParser()
+-    parser.add_argument("--mode", choices=["D", "A", "E"], required=True)
++    parser.add_argument("--mode", choices=["D", "A", "E", "B", "C"], required=True)
+     parser.add_argument(
+         "--install", action="store_true", help="Stage the verified native checkpoint with an idle suite."
+     )
+--- a/robodojo/scripts/runtime.py
++++ b/robodojo/scripts/runtime.py
+@@ -19,6 +19,7 @@
+         else (LOCAL / "project").resolve(),
+     )
+ )
++WORKSPACE = Path(os.environ.get("PROJECT_ROOT", PROJ.parent))
+ R = LOCAL / "RoboDojo"
+ SV = LOCAL / "starvla"
+ PY = LOCAL / "py"
+@@ -79,7 +80,7 @@
+         link(LOCAL / "cudalib/nvidia", LOCAL / "pyshared/nvidia")
+     for filename in ("config.yaml", "config.full.yaml"):
+         p = RAM / "model" / filename
+-        original = (PROJ.parent / "work_dirs/robodojo_b22/model" / filename).read_text()
++        original = (WORKSPACE / "work_dirs/robodojo_b22/model" / filename).read_text()
+         template, count = re.subn(
+             r"(?m)^(\s*base_vlm:\s*).*$", lambda m: m.group(1) + str(RAM / "Qwen3.5-4B-Action"), original
+         )
+@@ -88,7 +89,7 @@
+         p.write_text(template)
+     # The absolute path in these generated robot configurations is local to the source host.
+     for path in (RAM / "Assets/Robots").glob("*/curobo.yml"):
+-        path.write_text(path.read_text().replace(str(PROJ.parent / "RoboDojo"), str(R)))
++        path.write_text(path.read_text().replace(str(WORKSPACE / "RoboDojo"), str(R)))
+     g = gpu_map()
+     atomic(LOCAL / "gpu.json", g)
+     atomic(PROJ / "config/gpu.json", g)
+@@ -249,9 +250,9 @@
+         },
+         source_revisions={
+             n: subprocess.check_output(
+-                ["git", "-C", str(PROJ.parent / n), "rev-parse", "HEAD"], text=True
++                ["git", "-C", str(WORKSPACE / n), "rev-parse", "HEAD"], text=True
+             ).strip()
+-            if (PROJ.parent / n / ".git").exists()
++            if (WORKSPACE / n / ".git").exists()
+             else "snapshot-by-sha256"
+             for n in ("RoboDojo", "RoboDojo/XPolicyLab", "starvla")
+         },
+--- a/robodojo/scripts/select_ema.py
++++ b/robodojo/scripts/select_ema.py
+@@ -4,17 +4,19 @@
+ import math
+ from pathlib import Path
+ 
++from control_groups import adapter_dir, config_file, training_method
+ from runtime import PROJ, atomic, sha
+ 
+-RULE = PROJ / "config/selection_rule.json"
+-ROOT = PROJ / "checkpoints/pi05_D"
++METHOD = training_method()
++RULE = config_file("selection_rule", METHOD)
++ROOT = adapter_dir(METHOD)
+ 
+ 
+ def lock_ema(root: Path = ROOT):
+     """Pick the trained EMA with minimal held-out paired physical-channel flow error."""
+     rule = json.loads(RULE.read_text())
+     done = json.loads((root / "complete.json").read_text())
+-    assert done["method"] == "D" and done["global_batch"] == 256
++    assert done["method"] == rule["training_method"] == METHOD and done["global_batch"] == 256
+     assert done["step"] == done["optimizer_steps"] == rule["optimizer_updates"] == 30000
+     assert sha(RULE) == done["selection_sha256"] and done["microbatch"] == 8
+     assert done["replicas"] * done["microbatch"] * done["microbatches_per_device"] == 256
+@@ -36,7 +38,7 @@
+     assert info["step"] == step and all(done[k] == v for k, v in info["recipe"].items())
+     assert sha(path) == info["sha256"] and sha(root / done["ema_file"]) == done["sha256"]
+     select = dict(
+-        method="D",
++        method=METHOD,
+         step=step,
+         training_steps=done["step"],
+         ema_file=path.name,
+--- a/robodojo/scripts/serve_pear.py
++++ b/robodojo/scripts/serve_pear.py
+@@ -150,7 +150,7 @@
+         )
+         now = self.box.peek()
+         age = now.get("step", -1) - meta["observation_step"] if now.get("epoch") == meta["epoch"] else None
+-        eligible = (prefill or n > 0) and (self.mode != "E" or finished)
++        eligible = (prefill or n > 0) and (self.mode not in ("C", "E") or finished)
+         published = False
+         if eligible:
+             published = self.box.publish(meta, arr["hidden"], arr["attention_mask"], arr["token_ids"])
+@@ -223,7 +223,7 @@
+ def main():
+     p = argparse.ArgumentParser()
+     p.add_argument("--slots", type=int, nargs="+", required=True)
+-    p.add_argument("--mode", choices=["D", "E", "B"], default="D")
++    p.add_argument("--mode", choices=["D", "E", "B", "C"], default="D")
+     p.add_argument("--shadow", action="store_true")
+     args = p.parse_args()
+     r = Reasoner()
+--- a/robodojo/scripts/serve_pi05.py
++++ b/robodojo/scripts/serve_pi05.py
+@@ -119,7 +119,8 @@
+             meta, h[j], m[j] = got
+             assert meta["method"] == self.mode and meta["epoch"] == self.epoch
+             assert meta["observation_step"] <= msg["step"] and meta["observation_wall"] <= meta["publish"]
+-            assert self.mode != "E" or meta["finished"]
++            assert self.mode not in ("C", "E") or meta["finished"]
++            assert self.mode != "B" or meta["kind"] == "prefill"
+             self.last[i] = (meta["round_id"], meta["snapshot_id"])
+             age[j] = (msg["step"] - meta["observation_step"]) / 25.0
+             used.append(dict(**meta, empty=False, age=float(age[j]), taken=time.monotonic()))
+@@ -149,7 +150,7 @@
+ 
+ if __name__ == "__main__":
+     p = argparse.ArgumentParser()
+-    p.add_argument("--mode", choices=["A", "D", "E", "B"], required=True)
++    p.add_argument("--mode", choices=["A", "D", "E", "B", "C"], required=True)
+     p.add_argument("--checkpoint")
+     p.add_argument("--port", type=int, required=True)
+     p.add_argument("--box", type=Path, required=True)
+--- a/robodojo/scripts/suite_prefix.py
++++ b/robodojo/scripts/suite_prefix.py
+@@ -17,6 +17,7 @@
+ import psutil
+ 
+ from audit_prefix import FATAL_GPU, BASE_INFO, folder, gather, load_native, outputs, verify_case, verify_log
++from control_groups import config_file, deployed_dir
+ from committed_batches import CRASH, retain_checkpoint
+ from dojo_ipc import Inbox, log
+ from entry_prefix import copy_logs, inbox, method_name, policy, port, sim
+@@ -88,14 +89,16 @@
+ def checkpoint_for(mode):
+     if mode == "A":
+         return None, "base"
+-    folder = PROJ / "checkpoints/pi05_D"
++    method = "D" if mode == "E" else mode
++    folder = deployed_dir(method)
+     data = json.loads((folder / "complete.json").read_text())
+     path = folder / data["ema_file"]
+-    assert data["method"] == "D" and data["step"] == data["optimizer_steps"] == 30000
++    assert data["method"] == method and data["step"] == data["optimizer_steps"] == 30000
+     assert sha(path) == data["sha256"] and data["global_batch"] == 256
+     selected = json.loads((folder / "deployment.json").read_text())
++    assert selected["method"] == method
+     assert selected["completion_sha256"] == sha(folder / "complete.json")
+-    assert selected["rule_sha256"] == sha(PROJ / "config/selection_rule.json")
++    assert selected["rule_sha256"] == sha(config_file("selection_rule", method))
+     assert selected["validation_sha256"] == sha(folder / "validation.jsonl")
+     assert selected["training_steps"] == 30000 and selected["data_hash"] == data["data_hash"]
+     path = folder / selected["ema_file"]
+@@ -563,7 +566,7 @@
+ 
+ if __name__ == "__main__":
+     p = argparse.ArgumentParser()
+-    p.add_argument("--mode", choices=("D", "A", "E"), default="D")
++    p.add_argument("--mode", choices=("D", "A", "B", "C", "E"), default="D")
+     p.add_argument("--gpus", default="0,1,2,3,3,2,7,7,0")
+     p.add_argument("--pear", default="4,5,6")
+     p.add_argument("--keys", nargs="+")
+--- a/robodojo/scripts/train_adapter.py
++++ b/robodojo/scripts/train_adapter.py
+@@ -10,6 +10,7 @@
+ import time
+ from pathlib import Path
+ 
++from control_groups import adapter_dir, config_file, training_method
+ from distributed import count, cpu_copy, make_step, pack_params, replicate
+ from dojo_ipc import log
+ from dojo_pi import DojoPolicy, DojoTransforms
+@@ -19,7 +20,8 @@
+ from runtime import PROJ, RAM, atomic
+ from training_data import make_validation, prepare, validation_report
+ 
+-DEFAULT = PROJ / "checkpoints/pi05_D"
++METHOD = training_method()
++DEFAULT = adapter_dir(METHOD)
+ 
+ 
+ def save(path, step, state, recipe):
+@@ -51,6 +53,7 @@
+ 
+ 
+ def run(plan, path, seed, resume, check=False):
++    assert plan.get("method", "D") == METHOD
+     if not check:
+         assert plan["verified_shards"]
+     tf = DojoTransforms()
+@@ -59,7 +62,7 @@
+     tx, schedule = opt()
+     init = (a, a, tx.init(a))
+     recipe = dict(
+-        method="D",
++        method=METHOD,
+         seed=seed,
+         base="pi05jax_robodojo_59999",
+         optimizer_steps=CFG["optimizer_updates"],
+@@ -78,7 +81,7 @@
+         adapter="only",
+         ema_decay=CFG["ema_decay"],
+         microbatches_per_device=CFG["gradient_accumulation"] // jax.local_device_count(),
+-        selection_sha256=sha(PROJ / "config/selection_rule.json"),
++        selection_sha256=sha(config_file("selection_rule", METHOD)),
+         timing_trajectories=len(plan["traces"]),
+         train_demos=len({r["episode"] for r in plan["samples"] if r["split"] == "train"}),
+         val_demos=len({r["episode"] for r in plan["samples"] if r["split"] == "val"}),
+@@ -191,7 +194,7 @@
+ 
+ if __name__ == "__main__":
+     p = argparse.ArgumentParser()
+-    p.add_argument("--pairs", type=Path, default=PROJ / "config/pairs.json")
++    p.add_argument("--pairs", type=Path, default=config_file("pairs", METHOD))
+     p.add_argument("--output", type=Path, default=DEFAULT)
+     p.add_argument("--resume", action="store_true")
+     p.add_argument("--check-resume", action="store_true")
+--- a/robodojo/scripts/training_data.py
++++ b/robodojo/scripts/training_data.py
+@@ -22,7 +22,7 @@
+             assert arr["hidden"].dtype == np.uint16
+             h[i] = arr["hidden"]
+             m[i] = arr["attention_mask"]
+-            assert m[i].sum() == min(32, s["k"]) and np.array_equal(arr["token_ids"] >= 0, m[i])
++            assert m[i].sum() == (32 if s.get("kind") == "prefill" else min(32, s["k"])) and np.array_equal(arr["token_ids"] >= 0, m[i])
+             assert (h[i, ~m[i]] == 0).all() and (h[i, m[i]] != 0).any()
+ 
+     with ThreadPoolExecutor(8) as pool:

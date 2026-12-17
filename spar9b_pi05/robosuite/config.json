@@ -1,0 +1,16 @@
+{
+  "sim": "robosuite",
+  "checkpoint": "pi05_libero",
+  "pi_config": "pi05_libero",
+  "seeds": [
+    0,
+    1
+  ],
+  "batch": 256,
+  "updates": 30000,
+  "horizon": 10,
+  "action_dim": 7,
+  "hz": 20,
+  "trials": 10,
+  "replan": 5
+}

@@ -1,0 +1,46 @@
+{
+  "user_correction": "All pilots use normal reference settings; 200 updates is an acceptance threshold, never the total training budget.",
+  "training_reference": {
+    "repository_revision": "215abfb217dbac7d5f1273282331b9b1866c0479",
+    "recipe": "openpi/src/openpi/training/config.py:pi05_libero",
+    "global_batch": 256,
+    "microbatch": 8,
+    "data_parallel_devices": 1,
+    "gradient_accumulation": 32,
+    "planned_optimizer_updates": 30000,
+    "acceptance_updates": 200,
+    "warmup_steps": 10000,
+    "peak_lr": 5e-05,
+    "ema": 0.999
+  },
+  "evaluation_reference": {
+    "policy": "openpi/examples/libero/main.py",
+    "spatial_episode_limit": 220,
+    "episodes_per_task": 50,
+    "tasks": 10,
+    "replan_steps": 5,
+    "policy_render": 256,
+    "reasoner_render": 512
+  },
+  "reasoner_reference": {
+    "revision": "b8dbee647068c3e5bfec389e7236d0b29174e6ef",
+    "script": "examples/eval/eval_libero.sh",
+    "reasoning_effort": "default xhigh",
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": -1,
+    "max_prompt": 4096,
+    "response_token_budget": 256000
+  },
+  "architecture_changes_preserved": [
+    "Independent action expert; frozen visual/language encoder and System 2",
+    "No PEAR actions used as training labels",
+    "Causal prefix availability; empty path when no valid snapshot",
+    "Current-anchor-only history consistently across A/B/C/D"
+  ],
+  "invalidated_artifacts": "work_dirs/invalidated_low_batch1",
+  "completed_normal_experiments": 0,
+  "runtime_200_accepted_runs": 8,
+  "evaluation_reset_protocol": "Deterministic per-task/trial seed shared across conditions; paired simulator and camera hashes asserted equal.",
+  "reasoning_observation_schedule": "Round 0 uses episode step 0; later rounds use latest observation after previous inference ends. Current paired acceptance contains one round per episode."
+}

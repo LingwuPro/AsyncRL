@@ -1,0 +1,112 @@
+{
+  "experiment": "libero_spatial_normal_v2",
+  "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "seeds": [
+    0,
+    1
+  ],
+  "batch_size_per_device": 8,
+  "data_parallel_devices_per_run": 1,
+  "gradient_accumulation": 32,
+  "effective_batch_size_per_run": 256,
+  "optimizer_updates": 30000,
+  "learning_rate": 5e-05,
+  "action_horizon": 10,
+  "replan_steps": 5,
+  "control_period_seconds": 0.05,
+  "minimum_simulation_control_steps": 200,
+  "hidden_window": 32,
+  "hidden_size": 5120,
+  "adapter_width": 512,
+  "adapter_queries": 4,
+  "prefix_lengths": [
+    16,
+    64,
+    256
+  ],
+  "publish_interval": 16,
+  "max_reasoning_tokens": 256000,
+  "empty_condition_probability": 0.2,
+  "history": "current_anchor_only_for_all_conditions",
+  "prompt_version": "P0_pear_b8dbee64_default_xhigh",
+  "reasoning_effort": "xhigh",
+  "pear_repo": "mit-han-lab/Qwen3.8-27B-PEAR",
+  "pear_revision": "65176e435e5fa80a059ebfafaf8215e6ad00a83e",
+  "dataset_repo": "yifengzhu-hf/LIBERO-datasets",
+  "dataset_revision": "f13aa24a3da8c43c7225569f28c562979fa0e35a",
+  "data_alignment": "libero_post_action_obs_v1",
+  "pear_code_revision": "b8dbee647068c3e5bfec389e7236d0b29174e6ef",
+  "split": {
+    "train_demo_indices": [
+      0,
+      40
+    ],
+    "validation_demo_indices": [
+      40,
+      50
+    ]
+  },
+  "pilot_hidden_anchor_demo_indices": [
+    0,
+    10
+  ],
+  "train_trajectories": 400,
+  "cached_trajectories": 100,
+  "robotwin_status": "not_implemented",
+  "robodojo_status": "not_implemented",
+  "runtime_acceptance_updates": 200,
+  "warmup_steps": 10000,
+  "decay_steps": 1000000,
+  "decay_learning_rate": 5e-05,
+  "adam_b1": 0.9,
+  "adam_b2": 0.95,
+  "adam_eps": 1e-08,
+  "weight_decay": 1e-10,
+  "gradient_clip": 1.0,
+  "ema_decay": 0.999,
+  "save_interval": 1000,
+  "max_prompt_tokens": 4096,
+  "generation_temperature": 1.0,
+  "generation_top_p": 0.95,
+  "generation_top_k": -1,
+  "generation_seed": 7,
+  "policy_render_resolution": 256,
+  "reasoner_render_resolution": 512,
+  "policy_input_resolution": 224,
+  "evaluation_seed": 7,
+  "evaluation_episodes_per_task": 50,
+  "evaluation_tasks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "evaluation_max_control_steps": 220,
+  "settle_steps": 10,
+  "openpi_revision": "215abfb217dbac7d5f1273282331b9b1866c0479",
+  "reference_training_recipe": "openpi:pi05_libero",
+  "reference_evaluation_recipe": "openpi:examples/libero/main.py;pear:examples/eval/eval_libero.sh",
+  "system2_backend": {
+    "torch": "2.8.0+cu128",
+    "transformers": "5.10.4",
+    "attention": "sdpa",
+    "flash_linear_attention": "0.4.2",
+    "fla_core": "0.4.2",
+    "causal_conv1d": "1.7.0",
+    "dtype": "bfloat16"
+  },
+  "condition": "D",
+  "seed": 0,
+  "base_checkpoint": "/mnt/dolphinfs/ssd_pool/docker/user/hadoop-mlm-hlsc/hadoop-mlm/zhaochen/mr-starvla/work_dirs/astra_deploy/models/checkpoints/pi05_libero"
+}
